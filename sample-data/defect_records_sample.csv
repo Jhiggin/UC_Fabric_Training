@@ -1,0 +1,13 @@
+defect_id,heat_id,defect_type,severity,location,detected_by,event_timestamp
+DEF-000001,HT-20240115-0001,Surface Crack,Minor,Top Surface,Visual,2024-01-15 16:00:00
+DEF-000002,HT-20240115-0002,INCLUSION,Moderate,Center  ,Ultrasonic,2024-01-15 17:30:00
+DEF-000003,HT-20240122-0003,Porosity,major,Left Edge,X-Ray,2024-01-22 06:00:00
+DEF-000004,HT-99990101-9005,Scale,Minor,Bottom Surface,Automated Scanner,2024-02-01 10:00:00
+DEF-000005,HT-20240203-0004,surface crack,CRITICAL,Head End  ,Visual,2024-02-03 15:00:00
+DEF-000006,HT-20240210-0005,Lamination,Moderate,Cross Section,Ultrasonic,2024-02-10 23:45:00
+DEF-000007,HT-20240225-0006,Edge Crack,Minor,Right Edge,Magnetic Particle,2024-02-25 13:00:00
+DEF-000008,HT-20240301-0007,Decarburization,moderate,Top Surface  ,Visual,2024-03-01 09:00:00
+DEF-000009,HT-20240315-0008,SEGREGATION,Major,Center,X-Ray,2024-03-15 20:00:00
+DEF-000010,HT-20240320-0009,Porosity,MINOR,Tail End,Automated Scanner,2024-03-21 00:30:00
+DEF-000011,HT-99990101-9018,Inclusion,Critical,Left Edge  ,Ultrasonic,2024-04-05 11:00:00
+DEF-000012,HT-20240401-0010,Scale,Moderate,Bottom Surface,Visual,2024-04-01 17:00:00

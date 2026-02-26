@@ -1,0 +1,13 @@
+material_id,material_type,quantity_kg,supplier,received_date,lot_number,grade,cost_per_kg
+MAT-00001,Scrap Metal,45000.5,Global Metals Inc.,2024-01-10,LOT-54321,A36,0.85
+MAT-00002,Iron Ore,82000.0,Pacific Steel Supply  ,01/15/2024,LOT-67890,Industrial,1.20
+MAT-00003,Alloy - Chromium,1500.3,Midwest Alloys Corp.,2024-01-22,LOT-11234,304L,12.50
+MAT-00004,Alloy - Nickel,800.0,Atlantic Raw Materials,02/05/2024,LOT-22345,316L,
+MAT-00005,Limestone,25000.0,Summit Mining Co.  ,2024-02-15,LOT-33456,N/A,0.55
+MAT-00006,Coke,18000.7,Rio Ferro Ltd.,2024-03-01,LOT-44567,Industrial,2.10
+MAT-00007,Ferrosilicon,3200.0,Nordic Minerals AB,03/10/2024,LOT-55678,N/A,8.75
+MAT-00008,Alloy - Molybdenum,600.5,Midwest Alloys Corp.,2024-03-20,LOT-66789,2205,22.30
+MAT-00009,Aluminum Wire,950.0,Great Lakes Scrap Co.  ,2024-04-05,LOT-77890,N/A,3.40
+MAT-00010,Scrap Metal,52000.0,Global Metals Inc.,04/15/2024,LOT-88901,A36,0.82
+MAT-00011,Alloy - Manganese,2100.8,Atlantic Raw Materials,2024-05-01,LOT-99012,4140,
+MAT-00012,Iron Ore,71000.3,Pacific Steel Supply,05/10/2024,LOT-10123,Industrial,1.25

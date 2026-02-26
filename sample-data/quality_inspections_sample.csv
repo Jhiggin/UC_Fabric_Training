@@ -1,0 +1,13 @@
+inspection_id,heat_id,test_type,measurement,target_value,result,inspector,event_timestamp
+QI-000001,HT-20240115-0001,Tensile Strength,525.30,520.00,PASS,John Smith,2024-01-15 15:30:00
+QI-000002,HT-20240115-0001,Hardness  ,210.50,200.00,Pass,Maria Garcia,2024-01-15 15:45:00
+QI-000003,HT-20240115-0002,Impact Test,,150.00,FAIL,Robert Chen,2024-01-15 17:00:00
+QI-000004,HT-20240122-0003,Chemical Composition,98.20,98.50,pass,Sarah Johnson,2024-01-22 05:00:00
+QI-000005,HT-99990101-9001,Tensile Strength,480.10,520.00,FAIL,John Smith,2024-01-23 10:00:00
+QI-000006,HT-20240203-0004,Dimensional Check  ,25.02,25.00,PASS,David Lee,2024-02-03 14:00:00
+QI-000007,HT-20240210-0005,Surface Inspection,0.00,0.00,Pass,Maria Garcia,2024-02-10 23:30:00
+QI-000008,HT-20240225-0006,Ultrasonic Test,88.70,90.00,FAIL,Robert Chen,2024-02-25 12:15:00
+QI-000009,HT-20240301-0007,Magnetic Particle,,0.00,pass,Sarah Johnson,2024-03-01 08:00:00
+QI-000010,HT-20240315-0008,Tensile Strength  ,690.20,700.00,PASS,David Lee,2024-03-15 19:00:00
+QI-000011,HT-20240320-0009,Hardness,195.00,200.00,Pass,John Smith,2024-03-20 23:00:00
+QI-000012,HT-99990101-9042,Impact Test,145.80,150.00,fail,Maria Garcia,2024-04-02 09:30:00
