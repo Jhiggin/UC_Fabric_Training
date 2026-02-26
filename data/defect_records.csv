@@ -1,0 +1,1201 @@
+defect_id,heat_id,defect_type,severity,location,detected_by,event_timestamp
+DEF-000000,HT-20241001-0520,Scale,Critical,Right Edge,Automated Scanner,2024-06-29 20:37:52
+DEF-000001,HT-20240210-0811,Decarburization,Critical,Bottom Surface,X-Ray,2024-03-17 10:17:26
+DEF-000002,HT-20241006-0897,Inclusion,Major,Head End,Visual,2024-04-16 06:38:22
+DEF-000003,HT-20240828-0242,Lamination,Moderate,Center,Ultrasonic,2024-07-28 09:37:38
+DEF-000004,HT-20241005-1185,Scale,Major,Cross Section  ,X-Ray,2024-11-17 20:27:26
+DEF-000005,HT-20240225-0668,Surface Crack,Major,Right Edge,Automated Scanner,2024-10-16 23:56:58
+DEF-000006,HT-20241213-1569,Scale,Moderate,Cross Section,Magnetic Particle,2024-06-18 11:30:12
+DEF-000007,HT-20240502-0886,Porosity,Minor,Head End,Magnetic Particle,2024-04-04 23:02:31
+DEF-000008,HT-20241023-1747,Surface Crack,Moderate,Bottom Surface,X-Ray,2024-11-10 00:54:10
+DEF-000009,HT-20240220-0297,Segregation,Minor,Tail End,Automated Scanner,2024-03-25 15:59:28
+DEF-000010,HT-99990101-9990,Scale,Critical,Bottom Surface,X-Ray,2024-06-06 14:02:25
+DEF-000011,HT-20240418-1378,Porosity,Major,Cross Section,X-Ray,2024-09-22 21:09:26
+DEF-000012,HT-20240626-1964,Lamination,Moderate,Tail End,Ultrasonic,2024-08-14 07:08:56
+DEF-000013,HT-20240927-1590,Inclusion,Critical,Center,Visual,2024-04-17 23:51:17
+DEF-000014,HT-20240505-0774,Scale,Critical,Center,X-Ray,2024-05-10 18:13:53
+DEF-000015,HT-20241111-1468,Porosity,Moderate,Head End,Magnetic Particle,2024-07-08 12:35:06
+DEF-000016,HT-20240823-0794,Decarburization,Minor,Center,Visual,2024-07-20 07:45:27
+DEF-000017,HT-20241105-0749,Edge Crack,Major,Right Edge,Ultrasonic,2024-08-21 17:53:18
+DEF-000018,HT-20240417-0223,Edge Crack,Minor,Head End,Magnetic Particle,2024-08-17 05:13:53
+DEF-000019,HT-20240727-0776,Segregation,Minor,Cross Section,Ultrasonic,2024-05-31 17:30:31
+DEF-000020,HT-20240913-0340,Segregation,MAJOR,Right Edge,Ultrasonic,2024-01-02 06:14:30
+DEF-000021,HT-20240701-1570,Surface Crack,Moderate,Cross Section,Ultrasonic,2024-07-03 01:08:19
+DEF-000022,HT-20241123-0994,Edge Crack,Minor,Center,Automated Scanner,2024-03-26 10:11:21
+DEF-000023,HT-20241001-0386,Lamination,Minor,Left Edge,Visual,2024-12-19 05:50:08
+DEF-000024,HT-20240428-0751,Edge Crack,Major,Center,Ultrasonic,2024-08-01 16:04:15
+DEF-000025,HT-20240425-0044,Scale,Minor,Tail End,Visual,2024-05-03 18:55:36
+DEF-000026,HT-20240207-0778,Surface Crack,Minor,Tail End,Automated Scanner,2024-02-12 21:26:47
+DEF-000027,HT-20241112-0292,Surface Crack,Minor,Top Surface,X-Ray,2024-02-24 02:57:09
+DEF-000028,HT-20240318-1196,Scale,moderate,Head End,Visual,2024-05-26 12:26:15
+DEF-000029,HT-20240213-0526,Segregation,Critical,Bottom Surface,Magnetic Particle,2024-03-10 08:38:03
+DEF-000030,HT-20241224-1730,Surface Crack,Minor,Center,Magnetic Particle,2024-07-25 13:54:58
+DEF-000031,HT-20240831-0717,edge crack,Minor,Bottom Surface,X-Ray,2024-11-08 13:39:30
+DEF-000032,HT-20240813-1896,Surface Crack,Critical,Bottom Surface  ,Ultrasonic,2024-08-18 20:03:59
+DEF-000033,HT-20240828-0083,Decarburization,Critical,Cross Section,Magnetic Particle,2024-03-15 17:24:12
+DEF-000034,HT-20240413-1335,Scale,major,Right Edge,Magnetic Particle,2024-06-11 20:43:39
+DEF-000035,HT-20240330-0043,Surface Crack,Critical,Right Edge,Visual,2024-05-13 14:58:59
+DEF-000036,HT-20240309-1827,Inclusion,Major,Left Edge,Automated Scanner,2024-11-20 13:59:57
+DEF-000037,HT-20240816-0545,Scale,Moderate,Center,Ultrasonic,2024-04-02 13:28:21
+DEF-000038,HT-20240114-1503,Scale,Minor,Cross Section,Ultrasonic,2024-09-09 21:46:01
+DEF-000039,HT-20240213-0136,Inclusion,Critical,Tail End,X-Ray,2024-06-01 19:03:07
+DEF-000040,HT-20240226-0172,Surface Crack,Minor,Tail End,Automated Scanner,2024-12-29 20:21:41
+DEF-000041,HT-20241111-0271,Inclusion,Minor,Bottom Surface,Visual,2024-05-04 12:18:51
+DEF-000042,HT-20240222-1440,Surface Crack,Moderate,Tail End,Ultrasonic,2024-12-27 02:41:09
+DEF-000043,HT-20240305-0432,Porosity,Moderate,Head End,Visual,2024-02-22 03:26:56
+DEF-000044,HT-20240426-0752,Inclusion,Minor,Right Edge,Magnetic Particle,2024-07-04 12:54:02
+DEF-000045,HT-20240830-1027,Lamination,Minor,Head End,Visual,2024-09-11 23:34:34
+DEF-000046,HT-20240228-1543,Surface Crack,Major,Tail End,Automated Scanner,2024-10-05 23:20:31
+DEF-000047,HT-20240108-1097,Lamination,Critical,Top Surface,X-Ray,2024-05-07 07:40:03
+DEF-000048,HT-20240805-0788,Porosity,Moderate,Center,Magnetic Particle,2024-07-02 02:26:31
+DEF-000049,HT-20240323-0919,Inclusion,Moderate,Cross Section  ,Automated Scanner,2024-07-31 00:31:51
+DEF-000050,HT-20240706-0318,Segregation,CRITICAL,Center,Automated Scanner,2024-07-16 18:59:04
+DEF-000051,HT-20240926-1235,Inclusion,Minor,Center,Visual,2024-07-08 08:04:25
+DEF-000052,HT-20240221-1557,Segregation,Moderate,Left Edge,X-Ray,2024-12-04 06:33:02
+DEF-000053,HT-20240109-1013,SCALE,Moderate,Center,Visual,2024-05-23 09:11:24
+DEF-000054,HT-20241031-0278,Edge Crack,Critical,Head End,Magnetic Particle,2024-05-25 12:06:43
+DEF-000055,HT-20240721-0222,Surface Crack,Minor,Right Edge,Ultrasonic,2024-05-26 07:00:45
+DEF-000056,HT-20241125-0407,Decarburization,Critical,Left Edge,Magnetic Particle,2024-05-28 04:42:44
+DEF-000057,HT-20241228-1702,Scale,Minor,Center,X-Ray,2024-06-13 21:12:46
+DEF-000058,HT-20240926-1945,Scale,Critical,Right Edge,Automated Scanner,2024-03-11 00:36:36
+DEF-000059,HT-20240303-1093,Inclusion,Major,Right Edge,Visual,2024-01-28 13:52:43
+DEF-000060,HT-20240528-0198,Segregation,Minor,Right Edge,Visual,2024-05-07 13:46:11
+DEF-000061,HT-20240814-0119,Scale,Minor,Tail End,Magnetic Particle,2024-08-20 13:42:17
+DEF-000062,HT-20240219-0452,Lamination,Critical,Right Edge,Automated Scanner,2024-12-19 11:37:00
+DEF-000063,HT-20240223-1756,Segregation,Major,Center,Magnetic Particle,2024-01-28 09:40:53
+DEF-000064,HT-20240505-0774,Inclusion,Major,Left Edge,Automated Scanner,2024-06-28 09:46:56
+DEF-000065,HT-20240205-1501,Lamination,Critical,Head End,X-Ray,2024-07-06 00:06:33
+DEF-000066,HT-20240817-1632,Surface Crack,Critical,Top Surface,Ultrasonic,2024-03-14 10:05:58
+DEF-000067,HT-20240623-1953,Porosity,critical,Top Surface,Magnetic Particle,2024-11-22 19:21:51
+DEF-000068,HT-20240714-0130,Edge Crack,Critical,Left Edge,Visual,2024-12-19 22:15:58
+DEF-000069,HT-20240224-1733,Decarburization,Critical,Cross Section,Visual,2024-08-26 16:19:39
+DEF-000070,HT-20240302-1737,Decarburization,Moderate,Tail End,X-Ray,2024-04-30 19:19:44
+DEF-000071,HT-20240417-0055,Decarburization,Critical,Cross Section,Ultrasonic,2024-04-03 18:24:23
+DEF-000072,HT-20240627-0191,Surface Crack,Critical,Center,Visual,2024-11-01 16:53:55
+DEF-000073,HT-20241009-0103,Lamination,Major,Head End,Ultrasonic,2024-04-23 02:41:30
+DEF-000074,HT-20240225-1247,Surface Crack,Critical,Tail End,Magnetic Particle,2024-10-09 13:47:41
+DEF-000075,HT-20240503-1053,Scale,MAJOR,Center,Automated Scanner,2024-11-16 08:11:05
+DEF-000076,HT-20240516-0430,Lamination,Moderate,Center,X-Ray,2024-08-15 13:50:18
+DEF-000077,HT-20241221-1508,Segregation,Moderate,Left Edge,Automated Scanner,2024-02-08 02:07:26
+DEF-000078,HT-20240228-0291,Edge Crack,Moderate,Head End,Magnetic Particle,2024-09-01 03:55:20
+DEF-000079,HT-20240205-0070,Edge Crack,Major,Head End,Magnetic Particle,2024-11-08 09:27:28
+DEF-000080,HT-20241004-1087,Porosity,Major,Right Edge  ,Automated Scanner,2024-06-03 07:05:06
+DEF-000081,HT-20241119-0853,Segregation,Moderate,Top Surface,Automated Scanner,2024-11-28 07:00:54
+DEF-000082,HT-20240512-0972,Lamination,Critical,Cross Section,Visual,2024-11-28 22:12:18
+DEF-000083,HT-20240124-1089,LAMINATION,Major,Center,Magnetic Particle,2024-05-15 17:19:59
+DEF-000084,HT-20240617-1346,Scale,Major,Right Edge,Ultrasonic,2024-09-29 18:28:44
+DEF-000085,HT-20240706-1821,Decarburization,Major,Bottom Surface,Magnetic Particle,2024-10-15 07:33:18
+DEF-000086,HT-20240116-0327,Decarburization,Moderate,Cross Section,X-Ray,2024-09-22 19:28:20
+DEF-000087,HT-20240622-0784,Scale,Moderate,Left Edge,Magnetic Particle,2024-01-23 23:53:08
+DEF-000088,HT-20240525-0552,Decarburization,Moderate,Cross Section,Visual,2024-02-28 00:07:13
+DEF-000089,HT-20241129-1982,Surface Crack,Major,Right Edge,X-Ray,2024-11-19 13:06:01
+DEF-000090,HT-20240725-1656,Porosity,Minor,Center,X-Ray,2024-02-15 17:31:20
+DEF-000091,HT-20240701-1470,Decarburization,Minor,Top Surface,Visual,2024-02-23 22:19:06
+DEF-000092,HT-20240316-1617,Edge Crack,Minor,Left Edge,Ultrasonic,2024-11-18 02:19:15
+DEF-000093,HT-20240704-0688,Porosity,Critical,Left Edge  ,X-Ray,2024-03-22 05:59:05
+DEF-000094,HT-20240802-0056,Scale,Major,Tail End,Magnetic Particle,2024-12-08 01:00:32
+DEF-000095,HT-20241019-0085,Scale,Minor,Head End,X-Ray,2024-04-14 07:26:28
+DEF-000096,HT-20241210-0397,Scale,Moderate,Bottom Surface,Ultrasonic,2024-10-09 07:27:33
+DEF-000097,HT-20240113-0362,Lamination,Major,Head End,Magnetic Particle,2024-09-20 23:02:07
+DEF-000098,HT-20240821-0438,Decarburization,Major,Left Edge,Magnetic Particle,2024-03-23 07:25:48
+DEF-000099,HT-20240805-1908,Segregation,Major,Cross Section,Magnetic Particle,2024-06-09 15:24:14
+DEF-000100,HT-20240422-1644,Inclusion,Moderate,Head End,Ultrasonic,2024-06-23 07:59:30
+DEF-000101,HT-20240125-0280,LAMINATION,Moderate,Top Surface,Magnetic Particle,2024-09-13 16:31:42
+DEF-000102,HT-20240906-0112,inclusion,Major,Top Surface,Automated Scanner,2024-09-17 17:37:03
+DEF-000103,HT-20240717-0084,Surface Crack,Moderate,Bottom Surface,Magnetic Particle,2024-10-13 00:37:22
+DEF-000104,HT-20240212-0274,Porosity,Major,Center,Visual,2024-01-14 11:06:41
+DEF-000105,HT-20240417-0223,Surface Crack,Minor,Tail End,X-Ray,2024-01-01 07:57:39
+DEF-000106,HT-20240703-1684,Surface Crack,major,Right Edge  ,Visual,2024-02-23 07:51:34
+DEF-000107,HT-20241028-1767,Lamination,Critical,Tail End,Automated Scanner,2024-01-20 12:11:07
+DEF-000108,HT-20240219-1267,Lamination,Major,Right Edge,Automated Scanner,2024-02-05 08:35:55
+DEF-000109,HT-20240223-1064,Edge Crack,Major,Cross Section  ,Ultrasonic,2024-05-31 14:06:54
+DEF-000110,HT-20240806-0736,Decarburization,Minor,Tail End,Visual,2024-02-03 13:41:58
+DEF-000111,HT-20240219-1267,Inclusion,Major,Center,Automated Scanner,2024-05-10 03:00:40
+DEF-000112,HT-20241227-0019,Scale,Major,Head End,Ultrasonic,2024-11-05 14:12:09
+DEF-000113,HT-20240903-1213,Lamination,Moderate,Tail End,Visual,2024-06-23 11:10:31
+DEF-000114,HT-20240104-1680,Surface Crack,Minor,Left Edge,Magnetic Particle,2024-12-04 17:19:07
+DEF-000115,HT-20240226-1258,Porosity,Moderate,Right Edge,Visual,2024-11-08 06:54:16
+DEF-000116,HT-20240226-0419,Lamination,Moderate,Right Edge,Visual,2024-09-20 04:03:11
+DEF-000117,HT-20240623-0710,Edge Crack,Critical,Center,Ultrasonic,2024-08-09 06:04:11
+DEF-000118,HT-20240607-1017,Inclusion,Moderate,Head End,Automated Scanner,2024-09-10 23:32:22
+DEF-000119,HT-20240515-0162,Porosity,Moderate,Cross Section,Automated Scanner,2024-09-12 13:21:56
+DEF-000120,HT-20240930-0208,Edge Crack,minor,Right Edge,Visual,2024-06-10 03:30:34
+DEF-000121,HT-20240919-1884,Surface Crack,Minor,Tail End,Automated Scanner,2024-03-08 22:19:13
+DEF-000122,HT-20240126-0782,Inclusion,Minor,Right Edge,X-Ray,2024-09-14 16:01:06
+DEF-000123,HT-20240707-0927,Inclusion,Minor,Top Surface,Visual,2024-02-04 12:32:31
+DEF-000124,HT-20240912-0536,Segregation,Major,Bottom Surface,Magnetic Particle,2024-03-02 09:18:11
+DEF-000125,HT-20240921-1147,Inclusion,Moderate,Right Edge,X-Ray,2024-09-20 14:28:33
+DEF-000126,HT-20241230-0697,Scale,Minor,Bottom Surface,X-Ray,2024-09-01 12:24:31
+DEF-000127,HT-20240731-1044,Decarburization,Minor,Head End,Automated Scanner,2024-07-31 14:29:42
+DEF-000128,HT-20240410-1658,Lamination,Minor,Head End,Automated Scanner,2024-06-07 12:58:53
+DEF-000129,HT-20240427-1080,Edge Crack,Major,Head End  ,X-Ray,2024-03-04 12:45:02
+DEF-000130,HT-20241206-1273,Decarburization,Minor,Left Edge,X-Ray,2024-08-10 17:38:48
+DEF-000131,HT-20241212-0842,Surface Crack,Critical,Bottom Surface,Ultrasonic,2024-11-30 11:07:22
+DEF-000132,HT-20240805-1472,Scale,Major,Bottom Surface,Visual,2024-04-14 00:24:08
+DEF-000133,HT-20241022-1692,Surface Crack,Critical,Right Edge,X-Ray,2024-07-10 15:54:20
+DEF-000134,HT-20240601-1873,Porosity,Minor,Center,Magnetic Particle,2024-08-21 16:25:42
+DEF-000135,HT-20241007-1691,Lamination,Major,Bottom Surface,X-Ray,2024-10-29 02:11:37
+DEF-000136,HT-20240120-0063,Edge Crack,Moderate,Cross Section,Automated Scanner,2024-04-04 08:19:04
+DEF-000137,HT-20240414-1820,Segregation,Critical,Head End,Automated Scanner,2024-06-23 05:26:02
+DEF-000138,HT-20240920-1276,Surface Crack,Moderate,Right Edge,Visual,2024-03-14 11:38:47
+DEF-000139,HT-20240315-0374,Decarburization,Critical,Head End,Automated Scanner,2024-01-03 12:31:04
+DEF-000140,HT-20240410-1687,Surface Crack,Minor,Left Edge,Automated Scanner,2024-10-11 01:48:36
+DEF-000141,HT-20240416-1389,Edge Crack,Minor,Bottom Surface,Magnetic Particle,2024-05-19 16:10:50
+DEF-000142,HT-20240114-1503,Decarburization,Moderate,Cross Section,X-Ray,2024-11-17 22:32:17
+DEF-000143,HT-20240514-0025,Segregation,Major,Left Edge,Automated Scanner,2024-02-10 21:04:21
+DEF-000144,HT-20240225-1491,Edge Crack,Moderate,Top Surface,Automated Scanner,2024-12-09 16:55:28
+DEF-000145,HT-20240207-1545,Scale,Major,Bottom Surface,Visual,2024-11-14 10:30:11
+DEF-000146,HT-20240913-1103,Porosity,Critical,Bottom Surface,Magnetic Particle,2024-10-08 04:23:10
+DEF-000147,HT-20241206-0298,Surface Crack,Minor,Center,X-Ray,2024-02-13 01:33:46
+DEF-000148,HT-99990101-9927,Surface Crack,Major,Head End,Visual,2024-02-22 06:22:03
+DEF-000149,HT-20240813-1330,Scale,Moderate,Bottom Surface,Ultrasonic,2024-09-13 17:12:01
+DEF-000150,HT-20241004-0038,Segregation,Minor,Tail End,Automated Scanner,2024-09-15 18:32:36
+DEF-000151,HT-20240727-1667,Inclusion,Minor,Head End,Magnetic Particle,2024-03-18 20:58:29
+DEF-000152,HT-20241023-1747,Porosity,Moderate,Cross Section,Ultrasonic,2024-09-28 23:50:52
+DEF-000153,HT-99990101-9752,Segregation,Major,Cross Section,Magnetic Particle,2024-05-17 14:08:50
+DEF-000154,HT-20241102-1291,Scale,Minor,Bottom Surface,X-Ray,2024-09-19 16:11:32
+DEF-000155,HT-20240913-0233,Scale,Moderate,Left Edge,Visual,2024-06-01 07:09:29
+DEF-000156,HT-20240425-0539,Lamination,Major,Center  ,Visual,2024-06-21 06:44:29
+DEF-000157,HT-20240723-1879,Surface Crack,Critical,Right Edge,Automated Scanner,2024-05-17 07:39:26
+DEF-000158,HT-20240410-1108,Inclusion,Major,Right Edge,Automated Scanner,2024-07-08 22:48:12
+DEF-000159,HT-20241007-0092,Edge Crack,Moderate,Bottom Surface,X-Ray,2024-10-06 19:55:16
+DEF-000160,HT-20240317-0026,Segregation,Moderate,Tail End,Automated Scanner,2024-05-23 02:38:12
+DEF-000161,HT-20240802-0576,segregation,MINOR,Center,Visual,2024-03-08 22:59:59
+DEF-000162,HT-20240514-1984,Scale,Major,Bottom Surface,Magnetic Particle,2024-10-17 01:18:48
+DEF-000163,HT-20240702-0199,Segregation,Moderate,Right Edge,X-Ray,2024-06-05 01:12:21
+DEF-000164,HT-20240312-1948,Decarburization,Moderate,Head End,Visual,2024-02-25 09:56:49
+DEF-000165,HT-20240617-0824,Porosity,Major,Left Edge,Magnetic Particle,2024-04-19 20:16:14
+DEF-000166,HT-20240722-1949,EDGE CRACK,Moderate,Left Edge,X-Ray,2024-02-14 22:39:06
+DEF-000167,HT-20240406-0827,Porosity,Minor,Top Surface,Magnetic Particle,2024-05-03 07:38:00
+DEF-000168,HT-20240619-1609,Lamination,Minor,Top Surface,X-Ray,2024-02-11 07:41:06
+DEF-000169,HT-20240416-0443,Lamination,Critical,Right Edge,Visual,2024-04-23 15:37:14
+DEF-000170,HT-20241107-0952,Segregation,Critical,Right Edge,Automated Scanner,2024-07-06 09:56:01
+DEF-000171,HT-20240312-1210,Scale,Minor,Head End  ,X-Ray,2024-01-04 22:14:44
+DEF-000172,HT-20241124-0207,Lamination,Moderate,Right Edge,Ultrasonic,2024-04-26 01:37:42
+DEF-000173,HT-20240417-0223,Inclusion,Minor,Top Surface,X-Ray,2024-10-10 03:47:28
+DEF-000174,HT-20240213-0906,Edge Crack,Minor,Top Surface,Visual,2024-05-10 08:00:21
+DEF-000175,HT-20241204-0414,Inclusion,Moderate,Cross Section,Visual,2024-01-14 14:58:28
+DEF-000176,HT-20241012-0543,Segregation,Minor,Cross Section,Ultrasonic,2024-10-27 07:24:26
+DEF-000177,HT-20240921-1147,Scale,Minor,Top Surface,Ultrasonic,2024-05-30 07:57:05
+DEF-000178,HT-20240131-0702,Inclusion,Minor,Cross Section,Automated Scanner,2024-11-11 19:32:43
+DEF-000179,HT-20240505-0171,Decarburization,Moderate,Head End,Magnetic Particle,2024-08-22 09:14:20
+DEF-000180,HT-20241119-1721,Porosity,Critical,Tail End,Visual,2024-06-23 15:45:37
+DEF-000181,HT-20240518-0413,EDGE CRACK,Moderate,Top Surface,Ultrasonic,2024-12-24 05:13:25
+DEF-000182,HT-20240505-1634,Edge Crack,Critical,Center,X-Ray,2024-02-09 09:34:10
+DEF-000183,HT-20240116-0620,Inclusion,Moderate,Cross Section,Visual,2024-09-30 21:39:45
+DEF-000184,HT-20240622-0784,Scale,Minor,Tail End  ,Ultrasonic,2024-03-16 16:47:36
+DEF-000185,HT-20240816-1536,Scale,Moderate,Tail End,Ultrasonic,2024-05-12 08:05:29
+DEF-000186,HT-20240319-1287,Inclusion,Major,Bottom Surface,Ultrasonic,2024-10-17 15:03:21
+DEF-000187,HT-20240217-1299,Inclusion,MODERATE,Tail End,Automated Scanner,2024-06-25 20:49:14
+DEF-000188,HT-20240426-0752,Porosity,Major,Head End,Visual,2024-08-05 14:27:47
+DEF-000189,HT-20240504-1882,Surface Crack,Major,Right Edge,Magnetic Particle,2024-06-19 07:15:39
+DEF-000190,HT-20241005-0715,edge crack,Major,Right Edge,X-Ray,2024-04-29 02:48:11
+DEF-000191,HT-20241111-1468,Surface Crack,Critical,Cross Section,Automated Scanner,2024-06-29 13:53:30
+DEF-000192,HT-20240905-0294,Segregation,Critical,Bottom Surface,Magnetic Particle,2024-06-05 15:33:52
+DEF-000193,HT-20241031-1912,EDGE CRACK,Critical,Left Edge,Visual,2024-07-18 00:19:34
+DEF-000194,HT-20240305-0432,Edge Crack,Minor,Head End,Visual,2024-09-06 18:01:43
+DEF-000195,HT-20240202-0758,Scale,Minor,Right Edge  ,Automated Scanner,2024-07-06 07:57:41
+DEF-000196,HT-20241227-0019,SCALE,Critical,Center,X-Ray,2024-10-14 16:41:05
+DEF-000197,HT-20240425-1187,Segregation,Major,Tail End,Magnetic Particle,2024-07-14 16:59:51
+DEF-000198,HT-99990101-9097,Scale,Moderate,Tail End,X-Ray,2024-12-03 23:50:50
+DEF-000199,HT-20240212-0274,Surface Crack,Moderate,Top Surface,Automated Scanner,2024-03-14 14:43:19
+DEF-000200,HT-20240504-1401,Porosity,Moderate,Cross Section,Visual,2024-05-11 01:51:45
+DEF-000201,HT-20240929-0383,Inclusion,Critical,Cross Section,Automated Scanner,2024-05-22 05:13:08
+DEF-000202,HT-20240910-0643,Decarburization,Minor,Left Edge,Automated Scanner,2024-09-19 08:48:56
+DEF-000203,HT-20240719-0947,scale,Major,Tail End,Magnetic Particle,2024-08-20 23:19:06
+DEF-000204,HT-20240621-1713,Segregation,Moderate,Bottom Surface,X-Ray,2024-06-05 09:47:21
+DEF-000205,HT-20241206-1273,Lamination,Critical,Head End  ,Automated Scanner,2024-10-20 11:44:55
+DEF-000206,HT-20240616-1011,Scale,Major,Head End,Visual,2024-01-29 15:08:29
+DEF-000207,HT-20240127-1723,Decarburization,Moderate,Center,Ultrasonic,2024-07-12 20:44:00
+DEF-000208,HT-20240403-1764,Edge Crack,Critical,Top Surface,Ultrasonic,2024-01-18 03:24:51
+DEF-000209,HT-20240730-1782,Segregation,Major,Head End,Ultrasonic,2024-02-02 11:50:14
+DEF-000210,HT-20240416-0443,Lamination,Moderate,Head End,Automated Scanner,2024-06-25 18:42:54
+DEF-000211,HT-20241204-0226,Surface Crack,Minor,Tail End,Automated Scanner,2024-01-09 13:48:58
+DEF-000212,HT-20240531-0428,Edge Crack,Major,Cross Section,X-Ray,2024-08-06 06:28:33
+DEF-000213,HT-20240315-0799,Segregation,Moderate,Cross Section,Automated Scanner,2024-11-05 12:34:34
+DEF-000214,HT-20240703-1684,Lamination,Major,Head End,Automated Scanner,2024-12-29 23:37:36
+DEF-000215,HT-20240920-0093,Decarburization,Minor,Bottom Surface,X-Ray,2024-01-19 15:45:32
+DEF-000216,HT-20240117-0878,Lamination,Major,Bottom Surface,Automated Scanner,2024-11-29 22:19:09
+DEF-000217,HT-20240225-0336,Lamination,Minor,Bottom Surface,Magnetic Particle,2024-05-13 22:26:10
+DEF-000218,HT-20240706-0318,Segregation,Minor,Tail End,Magnetic Particle,2024-06-15 14:15:20
+DEF-000219,HT-20241109-1363,Decarburization,Major,Top Surface,Magnetic Particle,2024-04-02 18:11:47
+DEF-000220,HT-20240312-1686,Lamination,Major,Cross Section,Ultrasonic,2024-10-26 16:06:26
+DEF-000221,HT-20240718-0584,Porosity,Critical,Bottom Surface,Magnetic Particle,2024-04-11 11:37:20
+DEF-000222,HT-20241213-0871,Porosity,Critical,Left Edge,X-Ray,2024-06-29 15:36:11
+DEF-000223,HT-20240916-0255,Inclusion,Major,Tail End,Magnetic Particle,2024-09-30 22:07:31
+DEF-000224,HT-20240621-1781,Inclusion,Moderate,Head End,X-Ray,2024-01-06 15:29:39
+DEF-000225,HT-20240311-0591,Scale,Critical,Center,Automated Scanner,2024-12-19 04:56:43
+DEF-000226,HT-20240215-0598,Edge Crack,Minor,Center  ,Ultrasonic,2024-03-08 16:20:02
+DEF-000227,HT-20240222-1191,Segregation,Critical,Tail End,Automated Scanner,2024-06-20 16:46:00
+DEF-000228,HT-20240517-1431,Surface Crack,Minor,Left Edge,Magnetic Particle,2024-02-28 11:37:16
+DEF-000229,HT-20241021-0991,Lamination,Minor,Center,Automated Scanner,2024-06-08 00:53:44
+DEF-000230,HT-20241002-1963,Segregation,Moderate,Tail End,Magnetic Particle,2024-03-15 08:22:14
+DEF-000231,HT-20240511-1369,Decarburization,Critical,Center,Automated Scanner,2024-01-11 18:01:30
+DEF-000232,HT-20240727-1667,Porosity,Moderate,Right Edge,Visual,2024-07-21 23:00:54
+DEF-000233,HT-20240907-0160,Inclusion,moderate,Center,Visual,2024-02-29 06:48:51
+DEF-000234,HT-20240324-0724,Decarburization,Critical,Center,X-Ray,2024-01-29 08:04:19
+DEF-000235,HT-20240117-1462,Edge Crack,Critical,Center  ,Magnetic Particle,2024-11-01 12:33:05
+DEF-000236,HT-20240819-1825,Lamination,Minor,Center,Ultrasonic,2024-11-13 21:19:39
+DEF-000237,HT-20241109-0814,Decarburization,Minor,Bottom Surface  ,Automated Scanner,2024-07-23 07:52:48
+DEF-000238,HT-20240912-1215,Segregation,Critical,Left Edge,Automated Scanner,2024-05-21 19:31:29
+DEF-000239,HT-20240707-0927,Segregation,Critical,Head End,X-Ray,2024-08-16 08:47:49
+DEF-000240,HT-20240731-1799,Porosity,Critical,Left Edge,Magnetic Particle,2024-02-14 00:03:39
+DEF-000241,HT-20240719-0718,Decarburization,Minor,Tail End,Ultrasonic,2024-03-02 22:25:18
+DEF-000242,HT-20240823-0111,Lamination,Moderate,Right Edge,Magnetic Particle,2024-03-27 11:51:34
+DEF-000243,HT-20240121-1151,Inclusion,Major,Left Edge,Ultrasonic,2024-02-20 08:03:11
+DEF-000244,HT-20241109-0672,Lamination,Moderate,Bottom Surface,Magnetic Particle,2024-11-30 07:53:27
+DEF-000245,HT-20240425-1548,Surface Crack,Critical,Right Edge,X-Ray,2024-05-04 21:15:18
+DEF-000246,HT-20240214-1303,Decarburization,Major,Bottom Surface,Automated Scanner,2024-08-06 19:19:39
+DEF-000247,HT-20240512-1804,Surface Crack,Minor,Tail End,Visual,2024-09-05 02:40:05
+DEF-000248,HT-20240427-1080,Decarburization,minor,Bottom Surface,Visual,2024-03-03 03:31:27
+DEF-000249,HT-20240113-0362,Edge Crack,Major,Top Surface,Automated Scanner,2024-02-02 04:54:14
+DEF-000250,HT-20241202-1819,Inclusion,Moderate,Tail End,Ultrasonic,2024-11-06 21:20:00
+DEF-000251,HT-20240518-0553,Edge Crack,Critical,Right Edge,Magnetic Particle,2024-04-11 05:15:06
+DEF-000252,HT-20241123-0997,Lamination,Minor,Center,Ultrasonic,2024-09-01 07:43:04
+DEF-000253,HT-20240703-0883,Scale,Minor,Head End,Visual,2024-07-28 11:20:42
+DEF-000254,HT-20240827-1958,Decarburization,Moderate,Bottom Surface,Ultrasonic,2024-08-28 18:53:03
+DEF-000255,HT-20240131-0731,Surface Crack,Critical,Bottom Surface,Visual,2024-09-09 08:40:23
+DEF-000256,HT-20240615-1130,Segregation,Moderate,Left Edge,X-Ray,2024-09-29 16:55:02
+DEF-000257,HT-20241104-0258,Segregation,moderate,Head End,Visual,2024-10-20 05:58:08
+DEF-000258,HT-20240729-1481,Segregation,critical,Head End  ,Visual,2024-08-09 14:36:21
+DEF-000259,HT-20240505-0774,Lamination,Moderate,Bottom Surface,X-Ray,2024-08-08 08:06:37
+DEF-000260,HT-20240822-0275,Segregation,Critical,Center,X-Ray,2024-07-15 23:53:11
+DEF-000261,HT-20240724-0135,Decarburization,Minor,Cross Section,Ultrasonic,2024-10-26 08:29:43
+DEF-000262,HT-20240727-1642,Lamination,Major,Left Edge,X-Ray,2024-03-18 18:27:37
+DEF-000263,HT-20240325-0137,Porosity,Critical,Tail End  ,X-Ray,2024-11-05 20:42:01
+DEF-000264,HT-20241125-0699,Segregation,Major,Bottom Surface,Magnetic Particle,2024-07-05 00:23:40
+DEF-000265,HT-20240819-1275,Porosity,Major,Cross Section,X-Ray,2024-01-16 23:11:47
+DEF-000266,HT-20240117-1230,scale,Moderate,Top Surface,Ultrasonic,2024-01-01 01:51:40
+DEF-000267,HT-20240916-0341,Lamination,Major,Tail End,Automated Scanner,2024-07-09 15:45:13
+DEF-000268,HT-20240704-1217,Porosity,Major,Right Edge,Ultrasonic,2024-05-31 07:55:34
+DEF-000269,HT-20240106-1986,Lamination,Major,Left Edge,Magnetic Particle,2024-04-22 09:12:18
+DEF-000270,HT-99990101-9460,Segregation,CRITICAL,Tail End,Visual,2024-01-26 11:15:24
+DEF-000271,HT-20240419-1715,Edge Crack,Major,Cross Section  ,Automated Scanner,2024-05-02 13:31:23
+DEF-000272,HT-20241218-1641,Decarburization,Critical,Bottom Surface,Ultrasonic,2024-10-22 21:13:59
+DEF-000273,HT-20241111-1468,Lamination,Major,Cross Section,Magnetic Particle,2024-11-04 12:24:52
+DEF-000274,HT-20240517-1431,SCALE,Major,Left Edge,Magnetic Particle,2024-08-16 20:32:34
+DEF-000275,HT-20240915-0378,Segregation,Major,Right Edge,Automated Scanner,2024-01-04 02:07:36
+DEF-000276,HT-20241031-1289,INCLUSION,Moderate,Tail End,Visual,2024-07-28 21:10:04
+DEF-000277,HT-20240905-1514,Edge Crack,Critical,Left Edge,Magnetic Particle,2024-08-02 21:45:22
+DEF-000278,HT-20240320-1381,Inclusion,Major,Top Surface,Magnetic Particle,2024-09-09 13:54:47
+DEF-000279,HT-20241006-1391,Surface Crack,Moderate,Bottom Surface,Magnetic Particle,2024-09-14 17:19:42
+DEF-000280,HT-20240606-1863,Decarburization,Major,Cross Section,Ultrasonic,2024-05-09 17:27:34
+DEF-000281,HT-20240116-0372,Porosity,Major,Left Edge,Visual,2024-03-21 12:50:03
+DEF-000282,HT-20241109-0672,Lamination,Major,Head End  ,Magnetic Particle,2024-03-31 09:16:43
+DEF-000283,HT-20240304-0573,Segregation,Major,Left Edge,Magnetic Particle,2024-08-29 15:24:27
+DEF-000284,HT-20240614-0759,Lamination,Critical,Cross Section,Visual,2024-12-02 11:03:43
+DEF-000285,HT-20240701-0399,Decarburization,Critical,Head End,Visual,2024-10-11 02:07:46
+DEF-000286,HT-20240705-0819,Porosity,Major,Right Edge,X-Ray,2024-05-29 05:11:46
+DEF-000287,HT-20240628-1242,Porosity,Major,Tail End,Visual,2024-12-23 13:57:36
+DEF-000288,HT-20241010-0981,Scale,Moderate,Tail End,Automated Scanner,2024-06-23 16:01:33
+DEF-000289,HT-20240818-1390,Surface Crack,Major,Left Edge,Automated Scanner,2024-03-07 08:08:53
+DEF-000290,HT-20240222-1016,Decarburization,Minor,Top Surface,Ultrasonic,2024-06-29 18:01:29
+DEF-000291,HT-20240205-1178,Segregation,Moderate,Center,Visual,2024-05-03 13:58:38
+DEF-000292,HT-20241021-0991,Surface Crack,Critical,Center,Magnetic Particle,2024-05-13 18:50:51
+DEF-000293,HT-20240210-0530,Surface Crack,Critical,Head End,Visual,2024-03-01 14:47:18
+DEF-000294,HT-20240719-0476,Lamination,Moderate,Left Edge,Automated Scanner,2024-08-16 11:04:28
+DEF-000295,HT-20240730-1891,Inclusion,MINOR,Left Edge,Automated Scanner,2024-06-11 20:21:05
+DEF-000296,HT-20240106-1140,Surface Crack,Minor,Right Edge,Visual,2024-09-25 01:25:21
+DEF-000297,HT-20240723-1879,Surface Crack,Minor,Center,Ultrasonic,2024-10-02 08:46:43
+DEF-000298,HT-20240722-1310,Inclusion,Moderate,Top Surface,Visual,2024-06-22 01:41:11
+DEF-000299,HT-20240116-0372,Inclusion,Moderate,Tail End,Magnetic Particle,2024-01-04 16:14:30
+DEF-000300,HT-20240226-0172,Decarburization,Critical,Left Edge,X-Ray,2024-07-18 12:05:19
+DEF-000301,HT-20240508-1497,Porosity,Moderate,Center,Magnetic Particle,2024-07-25 11:52:36
+DEF-000302,HT-20240824-0184,Segregation,Critical,Top Surface,Ultrasonic,2024-06-11 07:07:05
+DEF-000303,HT-20240822-1915,Decarburization,Moderate,Right Edge,Visual,2024-01-27 15:40:52
+DEF-000304,HT-20241103-0564,Segregation,Critical,Center,X-Ray,2024-11-19 15:24:16
+DEF-000305,HT-20240816-0161,Surface Crack,Minor,Left Edge,Ultrasonic,2024-07-27 03:33:53
+DEF-000306,HT-20240609-1589,Edge Crack,Moderate,Left Edge,Automated Scanner,2024-04-24 21:41:01
+DEF-000307,HT-20241123-1262,Decarburization,Moderate,Right Edge,Ultrasonic,2024-01-16 14:12:33
+DEF-000308,HT-20240618-0757,Edge Crack,Major,Head End,X-Ray,2024-10-01 03:47:37
+DEF-000309,HT-20240330-1858,Scale,Minor,Right Edge,Visual,2024-12-13 03:26:46
+DEF-000310,HT-20240402-0267,Surface Crack,Moderate,Right Edge,Ultrasonic,2024-03-29 02:27:48
+DEF-000311,HT-20240314-0601,Segregation,Major,Bottom Surface,Ultrasonic,2024-09-22 00:49:38
+DEF-000312,HT-20240113-0349,Edge Crack,Minor,Cross Section,Ultrasonic,2024-04-12 07:37:14
+DEF-000313,HT-20240330-0043,Edge Crack,Minor,Cross Section,Magnetic Particle,2024-08-10 10:44:18
+DEF-000314,HT-20240604-0625,Scale,Moderate,Left Edge,Ultrasonic,2024-09-23 14:22:50
+DEF-000315,HT-20240625-1724,Edge Crack,Minor,Left Edge,Automated Scanner,2024-07-14 16:22:17
+DEF-000316,HT-20240307-0931,Surface Crack,Minor,Head End,Magnetic Particle,2024-08-15 02:14:20
+DEF-000317,HT-20241125-0407,Scale,Critical,Bottom Surface,X-Ray,2024-01-19 00:30:17
+DEF-000318,HT-20240705-1101,Inclusion,Major,Bottom Surface,Automated Scanner,2024-07-22 21:17:01
+DEF-000319,HT-20241030-1771,Porosity,Moderate,Right Edge,Visual,2024-10-07 06:39:05
+DEF-000320,HT-20241126-1341,Inclusion,Minor,Left Edge,Magnetic Particle,2024-10-26 01:10:01
+DEF-000321,HT-20241010-0599,Lamination,Minor,Right Edge  ,Visual,2024-06-12 14:42:27
+DEF-000322,HT-20240120-1236,Inclusion,Minor,Right Edge,X-Ray,2024-04-07 13:12:35
+DEF-000323,HT-20240221-0983,Lamination,Major,Bottom Surface,Visual,2024-09-13 12:30:15
+DEF-000324,HT-20240615-1340,Edge Crack,Moderate,Cross Section,Magnetic Particle,2024-11-20 10:12:27
+DEF-000325,HT-20240414-0652,Inclusion,Minor,Top Surface,Magnetic Particle,2024-12-08 14:41:37
+DEF-000326,HT-20240620-1068,Lamination,Moderate,Cross Section,Ultrasonic,2024-03-12 04:12:26
+DEF-000327,HT-20240213-0526,POROSITY,major,Head End,Ultrasonic,2024-04-25 00:08:36
+DEF-000328,HT-20241111-0271,Lamination,Major,Center,Visual,2024-08-10 20:00:02
+DEF-000329,HT-20240315-1484,Edge Crack,Minor,Right Edge,X-Ray,2024-10-04 03:22:28
+DEF-000330,HT-20241111-0100,Segregation,Moderate,Cross Section,Automated Scanner,2024-06-19 22:04:31
+DEF-000331,HT-20240612-0033,Porosity,Minor,Right Edge,Magnetic Particle,2024-06-23 23:27:36
+DEF-000332,HT-20240207-0778,Decarburization,Minor,Top Surface,Automated Scanner,2024-12-30 05:29:40
+DEF-000333,HT-20241215-1902,Segregation,Moderate,Cross Section,Automated Scanner,2024-06-18 00:16:42
+DEF-000334,HT-20240531-0428,Segregation,Major,Top Surface,X-Ray,2024-05-30 02:44:59
+DEF-000335,HT-20240825-1347,Inclusion,Minor,Left Edge,Ultrasonic,2024-09-19 03:31:41
+DEF-000336,HT-20240319-0234,Decarburization,Moderate,Center,X-Ray,2024-01-31 09:45:38
+DEF-000337,HT-20241028-0439,Decarburization,Major,Tail End,Automated Scanner,2024-02-27 21:31:56
+DEF-000338,HT-20240828-0996,Lamination,Minor,Top Surface,X-Ray,2024-12-10 19:28:10
+DEF-000339,HT-20240820-0903,Porosity,Minor,Tail End,Magnetic Particle,2024-07-14 07:49:21
+DEF-000340,HT-20240930-0208,Lamination,Major,Top Surface,Visual,2024-10-28 22:35:00
+DEF-000341,HT-20240927-1590,Edge Crack,Critical,Tail End,Automated Scanner,2024-11-06 11:43:14
+DEF-000342,HT-20240312-1948,Segregation,Moderate,Cross Section,Visual,2024-04-28 23:24:01
+DEF-000343,HT-20240731-1666,Lamination,Moderate,Tail End,X-Ray,2024-05-06 18:47:42
+DEF-000344,HT-20241202-0822,Surface Crack,Critical,Center,Visual,2024-10-16 03:46:06
+DEF-000345,HT-20240402-1880,Edge Crack,Major,Tail End,Automated Scanner,2024-08-23 03:33:22
+DEF-000346,HT-20240515-1869,Inclusion,Moderate,Cross Section,X-Ray,2024-10-16 21:46:39
+DEF-000347,HT-20240805-0738,Lamination,Critical,Center,Magnetic Particle,2024-09-08 18:02:39
+DEF-000348,HT-20241111-1439,Decarburization,moderate,Top Surface,Ultrasonic,2024-03-23 18:57:10
+DEF-000349,HT-20240617-1231,Inclusion,Minor,Bottom Surface,X-Ray,2024-04-19 13:21:50
+DEF-000350,HT-20240725-0079,Surface Crack,Critical,Right Edge  ,X-Ray,2024-08-04 22:50:14
+DEF-000351,HT-20241004-1141,Edge Crack,Minor,Bottom Surface,Ultrasonic,2024-11-04 11:36:03
+DEF-000352,HT-20240214-0462,Scale,Major,Left Edge,Automated Scanner,2024-12-29 07:06:02
+DEF-000353,HT-20240526-0446,Surface Crack,Moderate,Cross Section,X-Ray,2024-11-01 10:32:26
+DEF-000354,HT-20241019-1296,Lamination,Minor,Top Surface,Visual,2024-06-13 23:21:40
+DEF-000355,HT-20240522-1237,Porosity,Minor,Left Edge,Automated Scanner,2024-10-26 04:12:02
+DEF-000356,HT-20240229-1365,Porosity,Major,Bottom Surface,X-Ray,2024-08-08 10:12:26
+DEF-000357,HT-20240131-1649,Edge Crack,Moderate,Top Surface,Ultrasonic,2024-05-27 20:45:44
+DEF-000358,HT-20240505-0154,Surface Crack,Major,Cross Section,Ultrasonic,2024-08-27 04:32:37
+DEF-000359,HT-20241012-0770,Edge Crack,Minor,Cross Section,Magnetic Particle,2024-09-06 21:03:15
+DEF-000360,HT-20241109-1102,Porosity,Moderate,Center,Automated Scanner,2024-10-01 18:48:13
+DEF-000361,HT-20241118-0880,DECARBURIZATION,Minor,Tail End,Ultrasonic,2024-05-11 17:25:21
+DEF-000362,HT-20240105-0531,Inclusion,Moderate,Center,Visual,2024-05-02 21:01:08
+DEF-000363,HT-20240508-0687,Lamination,Major,Bottom Surface,Ultrasonic,2024-10-08 13:51:14
+DEF-000364,HT-20240706-0617,decarburization,Minor,Cross Section  ,X-Ray,2024-07-30 13:09:14
+DEF-000365,HT-20240616-0636,Edge Crack,Minor,Left Edge,X-Ray,2024-06-13 01:22:03
+DEF-000366,HT-20241211-1263,Segregation,Moderate,Top Surface,Automated Scanner,2024-12-08 20:51:35
+DEF-000367,HT-20240614-0030,Lamination,MODERATE,Left Edge,Automated Scanner,2024-07-15 21:39:13
+DEF-000368,HT-20240918-1265,Edge Crack,Critical,Head End  ,Visual,2024-04-20 06:43:15
+DEF-000369,HT-20240926-1125,Scale,Major,Cross Section,Ultrasonic,2024-07-22 22:54:48
+DEF-000370,HT-20240113-1999,Porosity,Critical,Head End,Ultrasonic,2024-06-25 16:25:41
+DEF-000371,HT-20240813-0412,Lamination,Critical,Cross Section,Visual,2024-11-09 21:55:44
+DEF-000372,HT-20241115-0801,Decarburization,Moderate,Right Edge,Visual,2024-08-30 03:11:46
+DEF-000373,HT-20240506-1327,surface crack,Major,Top Surface  ,Magnetic Particle,2024-08-16 23:38:40
+DEF-000374,HT-99990101-9271,Decarburization,Moderate,Right Edge,Ultrasonic,2024-09-17 07:32:14
+DEF-000375,HT-20240613-1524,Scale,MINOR,Cross Section,X-Ray,2024-05-26 17:00:12
+DEF-000376,HT-20240102-1897,Edge Crack,Minor,Top Surface,Ultrasonic,2024-02-09 04:37:46
+DEF-000377,HT-20241225-1757,Edge Crack,Critical,Left Edge,Automated Scanner,2024-11-05 18:35:02
+DEF-000378,HT-20241001-0829,Segregation,Minor,Top Surface,Magnetic Particle,2024-05-16 07:05:33
+DEF-000379,HT-20240723-0455,Scale,Moderate,Left Edge  ,X-Ray,2024-01-30 03:13:06
+DEF-000380,HT-20240505-1701,Inclusion,Critical,Center,Magnetic Particle,2024-06-29 16:33:45
+DEF-000381,HT-20240312-1686,Inclusion,Moderate,Center,Visual,2024-02-29 18:15:55
+DEF-000382,HT-20241021-0131,Porosity,Moderate,Head End,Automated Scanner,2024-08-08 20:57:53
+DEF-000383,HT-20241129-1982,Lamination,Critical,Head End,Ultrasonic,2024-12-19 12:16:16
+DEF-000384,HT-20241127-0624,Edge Crack,Minor,Cross Section,X-Ray,2024-08-07 03:48:36
+DEF-000385,HT-20240905-0294,Porosity,Minor,Head End,Magnetic Particle,2024-03-21 06:59:58
+DEF-000386,HT-20240515-0555,Scale,Major,Head End,Visual,2024-12-20 12:21:40
+DEF-000387,HT-20240203-1420,Lamination,moderate,Tail End,X-Ray,2024-07-22 03:15:15
+DEF-000388,HT-20241009-0103,Lamination,Critical,Bottom Surface,X-Ray,2024-06-15 13:04:45
+DEF-000389,HT-20240312-1210,surface crack,Moderate,Center,Ultrasonic,2024-08-11 18:27:46
+DEF-000390,HT-20241111-1855,Porosity,Critical,Bottom Surface,Visual,2024-11-24 03:01:35
+DEF-000391,HT-20241002-1577,Surface Crack,Minor,Head End,Automated Scanner,2024-11-26 01:24:39
+DEF-000392,HT-20240522-0105,Lamination,Major,Right Edge,Visual,2024-04-07 03:45:55
+DEF-000393,HT-20240717-0673,Surface Crack,major,Tail End,Ultrasonic,2024-05-02 10:01:24
+DEF-000394,HT-20240306-0385,Decarburization,Major,Tail End,Ultrasonic,2024-01-21 10:38:49
+DEF-000395,HT-20240705-1101,Decarburization,Minor,Center,Visual,2024-10-25 21:36:16
+DEF-000396,HT-20240122-0081,Inclusion,CRITICAL,Top Surface,Visual,2024-07-19 11:04:07
+DEF-000397,HT-20240420-0769,Inclusion,Critical,Tail End,Ultrasonic,2024-12-06 01:33:25
+DEF-000398,HT-20240811-0293,Porosity,Minor,Right Edge,X-Ray,2024-08-05 09:58:39
+DEF-000399,HT-20240314-0310,Scale,Critical,Head End,Magnetic Particle,2024-09-29 04:58:51
+DEF-000400,HT-20240717-0288,Segregation,Critical,Bottom Surface,Magnetic Particle,2024-10-19 10:38:33
+DEF-000401,HT-20241228-0094,Decarburization,Major,Top Surface,Magnetic Particle,2024-05-14 07:33:27
+DEF-000402,HT-20240417-0223,Segregation,Minor,Center  ,Automated Scanner,2024-01-26 19:44:05
+DEF-000403,HT-20240812-0433,decarburization,Major,Center,X-Ray,2024-11-08 03:46:39
+DEF-000404,HT-20240721-1605,Segregation,Minor,Bottom Surface,Automated Scanner,2024-02-14 10:32:56
+DEF-000405,HT-20240223-1756,Decarburization,Moderate,Cross Section,Magnetic Particle,2024-07-28 18:51:12
+DEF-000406,HT-20240118-1772,Scale,Moderate,Right Edge,X-Ray,2024-07-20 18:35:44
+DEF-000407,HT-20240808-1487,Edge Crack,Critical,Center,X-Ray,2024-02-15 15:08:48
+DEF-000408,HT-20240918-1476,Scale,major,Tail End,Automated Scanner,2024-08-16 11:16:56
+DEF-000409,HT-20240218-0725,Decarburization,Major,Cross Section,X-Ray,2024-02-13 04:29:41
+DEF-000410,HT-20240915-0475,Lamination,Critical,Center,Ultrasonic,2024-09-26 00:16:31
+DEF-000411,HT-20240110-0728,Scale,Major,Center,Magnetic Particle,2024-05-22 11:18:15
+DEF-000412,HT-20241028-0439,Scale,Critical,Tail End,Visual,2024-10-26 08:35:27
+DEF-000413,HT-20240927-1590,Segregation,Moderate,Top Surface,Magnetic Particle,2024-03-30 21:53:29
+DEF-000414,HT-20241126-1254,Lamination,Moderate,Left Edge,Automated Scanner,2024-08-29 08:59:43
+DEF-000415,HT-20240402-1025,Segregation,Major,Tail End  ,X-Ray,2024-10-12 04:04:18
+DEF-000416,HT-20240626-1841,Porosity,Minor,Left Edge  ,X-Ray,2024-11-08 21:06:16
+DEF-000417,HT-20240620-1190,Scale,Major,Head End,Ultrasonic,2024-09-10 18:46:22
+DEF-000418,HT-20241226-1119,Segregation,major,Bottom Surface,Automated Scanner,2024-05-29 01:09:28
+DEF-000419,HT-20240728-1159,Lamination,Critical,Left Edge,Visual,2024-09-16 09:56:34
+DEF-000420,HT-20240808-0262,LAMINATION,Minor,Top Surface,Ultrasonic,2024-05-25 03:54:33
+DEF-000421,HT-20240506-1853,Surface Crack,Minor,Right Edge,Automated Scanner,2024-01-18 18:13:26
+DEF-000422,HT-20241026-0472,Edge Crack,Minor,Right Edge,X-Ray,2024-06-16 18:53:28
+DEF-000423,HT-20241029-1008,Edge Crack,MINOR,Center,Automated Scanner,2024-09-13 20:15:24
+DEF-000424,HT-20240309-1657,Inclusion,Critical,Tail End,Magnetic Particle,2024-11-27 22:36:58
+DEF-000425,HT-20241026-0522,Decarburization,Minor,Top Surface,Automated Scanner,2024-07-03 04:41:01
+DEF-000426,HT-20240123-1654,Lamination,Moderate,Top Surface,Visual,2024-04-27 00:42:02
+DEF-000427,HT-20240621-0304,decarburization,Moderate,Top Surface,Ultrasonic,2024-11-21 17:48:21
+DEF-000428,HT-20241206-1228,Porosity,Moderate,Top Surface,Automated Scanner,2024-05-28 23:01:13
+DEF-000429,HT-20241111-1855,Edge Crack,Minor,Center  ,Magnetic Particle,2024-12-29 05:14:45
+DEF-000430,HT-20240105-0408,Inclusion,Minor,Cross Section,Magnetic Particle,2024-11-19 22:58:14
+DEF-000431,HT-20240823-0794,Segregation,MINOR,Right Edge,Magnetic Particle,2024-11-24 03:26:34
+DEF-000432,HT-20240228-0795,edge crack,Critical,Right Edge,Automated Scanner,2024-07-31 08:42:07
+DEF-000433,HT-20240417-0376,Inclusion,Minor,Bottom Surface,Magnetic Particle,2024-05-27 22:07:09
+DEF-000434,HT-20240314-0601,Edge Crack,Major,Right Edge,Visual,2024-09-24 07:58:15
+DEF-000435,HT-20240330-0043,Decarburization,Minor,Top Surface,Automated Scanner,2024-01-07 19:25:01
+DEF-000436,HT-20240913-1103,Scale,Minor,Head End,Magnetic Particle,2024-03-21 18:30:55
+DEF-000437,HT-20241018-1314,SCALE,Major,Top Surface,Magnetic Particle,2024-05-22 07:38:39
+DEF-000438,HT-20240206-1648,Segregation,Moderate,Center,Magnetic Particle,2024-03-28 14:00:55
+DEF-000439,HT-20240518-1186,INCLUSION,Moderate,Right Edge,X-Ray,2024-04-20 08:48:02
+DEF-000440,HT-20240829-0953,Scale,critical,Bottom Surface  ,Magnetic Particle,2024-11-08 08:00:29
+DEF-000441,HT-20240727-1642,Surface Crack,Minor,Tail End,Magnetic Particle,2024-05-28 11:19:07
+DEF-000442,HT-20240627-0191,Scale,Critical,Right Edge,Automated Scanner,2024-02-19 13:30:22
+DEF-000443,HT-20241105-0749,Porosity,Major,Right Edge,Magnetic Particle,2024-02-13 09:23:46
+DEF-000444,HT-20240520-1976,Edge Crack,Critical,Head End,Ultrasonic,2024-03-02 20:38:28
+DEF-000445,HT-20241215-1902,Decarburization,Major,Tail End,Automated Scanner,2024-10-09 23:00:15
+DEF-000446,HT-20240416-0440,Decarburization,Critical,Center,Automated Scanner,2024-08-12 18:16:38
+DEF-000447,HT-20241011-0785,Edge Crack,Critical,Top Surface,Automated Scanner,2024-03-29 21:12:11
+DEF-000448,HT-20241219-1485,Decarburization,Moderate,Center,Automated Scanner,2024-11-21 19:41:40
+DEF-000449,HT-20240222-1086,Decarburization,Minor,Bottom Surface,Magnetic Particle,2024-12-28 04:02:51
+DEF-000450,HT-20240309-1827,Segregation,Minor,Bottom Surface,Magnetic Particle,2024-11-05 19:55:32
+DEF-000451,HT-20241109-1102,Surface Crack,Moderate,Top Surface,Ultrasonic,2024-11-28 12:00:14
+DEF-000452,HT-20240602-1261,Scale,Major,Bottom Surface,Visual,2024-05-09 11:12:54
+DEF-000453,HT-20240626-1339,Decarburization,Critical,Cross Section,X-Ray,2024-04-21 03:39:08
+DEF-000454,HT-20240806-1024,Surface Crack,Major,Left Edge,Ultrasonic,2024-11-08 19:17:14
+DEF-000455,HT-20240828-0638,Decarburization,Moderate,Head End,Ultrasonic,2024-04-21 18:28:07
+DEF-000456,HT-20240811-0565,Porosity,Moderate,Bottom Surface,Magnetic Particle,2024-10-02 17:48:56
+DEF-000457,HT-20240705-0819,Scale,Critical,Head End,Magnetic Particle,2024-01-24 10:53:28
+DEF-000458,HT-20240423-1490,Lamination,Moderate,Tail End,Automated Scanner,2024-08-24 21:35:36
+DEF-000459,HT-20240716-1889,Surface Crack,Moderate,Head End,Magnetic Particle,2024-10-14 20:32:43
+DEF-000460,HT-20240822-0275,Lamination,Minor,Tail End,Ultrasonic,2024-05-04 02:44:18
+DEF-000461,HT-20241124-0207,Lamination,Critical,Tail End,Ultrasonic,2024-05-29 22:51:53
+DEF-000462,HT-20241029-1695,Surface Crack,Minor,Right Edge,Magnetic Particle,2024-01-04 08:24:28
+DEF-000463,HT-20240113-1999,Lamination,Critical,Top Surface,Ultrasonic,2024-12-16 15:59:05
+DEF-000464,HT-20240214-0977,Decarburization,Major,Right Edge,Magnetic Particle,2024-05-14 06:50:54
+DEF-000465,HT-20240803-0410,Surface Crack,Major,Center,Ultrasonic,2024-02-22 04:36:24
+DEF-000466,HT-20241013-0190,Inclusion,Moderate,Right Edge,Automated Scanner,2024-02-18 05:07:17
+DEF-000467,HT-20240512-1813,Porosity,Major,Center,Ultrasonic,2024-06-09 04:23:06
+DEF-000468,HT-20240116-0327,Surface Crack,Minor,Center,Automated Scanner,2024-03-29 21:17:31
+DEF-000469,HT-20241207-1248,Scale,major,Left Edge,Ultrasonic,2024-12-23 07:58:40
+DEF-000470,HT-20240114-1503,Inclusion,Major,Top Surface,Automated Scanner,2024-03-05 17:03:59
+DEF-000471,HT-20241122-0156,Inclusion,Critical,Head End,X-Ray,2024-02-26 13:34:17
+DEF-000472,HT-20241124-1443,Decarburization,Minor,Bottom Surface,Magnetic Particle,2024-05-25 01:37:29
+DEF-000473,HT-20240908-0806,Surface Crack,Minor,Bottom Surface,X-Ray,2024-10-20 14:33:58
+DEF-000474,HT-20240811-0468,Inclusion,CRITICAL,Bottom Surface,X-Ray,2024-11-30 23:34:13
+DEF-000475,HT-20241102-1174,Surface Crack,Critical,Cross Section,Magnetic Particle,2024-02-18 09:26:59
+DEF-000476,HT-20240811-1057,Segregation,Moderate,Head End,Automated Scanner,2024-08-08 18:14:40
+DEF-000477,HT-20240207-1768,LAMINATION,Minor,Bottom Surface,Magnetic Particle,2024-08-06 18:42:34
+DEF-000478,HT-20240505-1701,Segregation,Minor,Tail End,Visual,2024-09-04 13:48:18
+DEF-000479,HT-20240922-1904,Scale,Minor,Bottom Surface,Ultrasonic,2024-01-03 01:47:45
+DEF-000480,HT-20240118-0695,Segregation,Major,Tail End,Automated Scanner,2024-03-04 04:09:02
+DEF-000481,HT-20240325-0137,Segregation,Minor,Left Edge,Ultrasonic,2024-10-16 22:25:45
+DEF-000482,HT-20240210-0077,Lamination,Major,Top Surface,X-Ray,2024-08-07 22:48:27
+DEF-000483,HT-20240927-1590,Porosity,Critical,Head End,Automated Scanner,2024-01-30 17:25:40
+DEF-000484,HT-20240422-0540,Surface Crack,Minor,Top Surface,Automated Scanner,2024-12-17 13:58:30
+DEF-000485,HT-20240116-1312,LAMINATION,Minor,Tail End,Ultrasonic,2024-02-12 17:01:15
+DEF-000486,HT-20241202-1819,Decarburization,Minor,Head End,X-Ray,2024-03-24 11:33:20
+DEF-000487,HT-20241109-1415,Inclusion,Minor,Center,X-Ray,2024-07-13 10:42:04
+DEF-000488,HT-20240530-1574,Decarburization,Critical,Left Edge,Automated Scanner,2024-03-21 10:20:37
+DEF-000489,HT-20240820-1445,Lamination,Critical,Head End,X-Ray,2024-09-07 09:26:25
+DEF-000490,HT-20240220-0297,Lamination,Moderate,Center,Automated Scanner,2024-03-22 15:57:43
+DEF-000491,HT-20241014-0264,Edge Crack,Critical,Tail End,Visual,2024-04-19 23:07:34
+DEF-000492,HT-20240312-0670,Edge Crack,Minor,Tail End,X-Ray,2024-06-16 14:00:46
+DEF-000493,HT-20240914-1871,Scale,Moderate,Head End,Ultrasonic,2024-10-09 08:08:24
+DEF-000494,HT-20241019-1296,Decarburization,MINOR,Head End,X-Ray,2024-09-02 22:40:10
+DEF-000495,HT-20240226-1258,Surface Crack,Minor,Head End,X-Ray,2024-01-19 00:39:53
+DEF-000496,HT-20241017-0027,Porosity,Major,Tail End,Ultrasonic,2024-12-10 08:50:49
+DEF-000497,HT-20240215-0236,Surface Crack,Critical,Head End,X-Ray,2024-05-04 08:52:10
+DEF-000498,HT-20240423-0168,Lamination,Minor,Right Edge,Automated Scanner,2024-08-16 07:49:09
+DEF-000499,HT-20240607-0745,Inclusion,Minor,Top Surface,Automated Scanner,2024-05-14 02:12:41
+DEF-000500,HT-20240516-0661,Inclusion,Minor,Bottom Surface,Ultrasonic,2024-08-19 01:55:07
+DEF-000501,HT-20240731-0405,Porosity,Minor,Tail End,Visual,2024-06-26 04:16:47
+DEF-000502,HT-20240323-1601,Porosity,Moderate,Tail End,X-Ray,2024-01-09 22:17:10
+DEF-000503,HT-20241204-1959,Porosity,Moderate,Bottom Surface,Magnetic Particle,2024-12-14 15:25:19
+DEF-000504,HT-20240221-1557,Decarburization,Moderate,Tail End,Ultrasonic,2024-01-23 07:53:01
+DEF-000505,HT-20240505-0154,Decarburization,Major,Tail End,X-Ray,2024-06-07 06:17:11
+DEF-000506,HT-20240428-0662,Surface Crack,Major,Center,Ultrasonic,2024-12-10 23:12:14
+DEF-000507,HT-20240321-0909,Porosity,Critical,Top Surface,Magnetic Particle,2024-07-18 01:16:50
+DEF-000508,HT-20240106-0603,Inclusion,Major,Top Surface,Ultrasonic,2024-11-20 00:15:45
+DEF-000509,HT-20240713-1544,Lamination,Critical,Left Edge,X-Ray,2024-11-19 02:54:25
+DEF-000510,HT-20240501-1450,Scale,Moderate,Bottom Surface,Automated Scanner,2024-03-01 20:53:15
+DEF-000511,HT-20240209-1851,Decarburization,Moderate,Bottom Surface,Visual,2024-02-01 03:05:35
+DEF-000512,HT-20240619-1293,Segregation,Minor,Cross Section,Ultrasonic,2024-07-09 20:55:47
+DEF-000513,HT-20240330-1722,Porosity,Critical,Head End,X-Ray,2024-01-04 20:14:27
+DEF-000514,HT-20241227-1866,Lamination,Critical,Head End  ,Automated Scanner,2024-04-17 00:40:12
+DEF-000515,HT-20241029-1446,Scale,Minor,Bottom Surface,Visual,2024-12-21 19:52:58
+DEF-000516,HT-20241215-1077,Edge Crack,Critical,Top Surface,Ultrasonic,2024-09-15 18:21:59
+DEF-000517,HT-20240107-0708,Segregation,Minor,Head End,Automated Scanner,2024-11-17 04:10:07
+DEF-000518,HT-20241130-0177,Inclusion,Major,Tail End,Automated Scanner,2024-05-02 05:47:43
+DEF-000519,HT-20240601-0320,Decarburization,Minor,Cross Section,X-Ray,2024-06-15 07:37:41
+DEF-000520,HT-20240805-0738,Porosity,Major,Left Edge,Visual,2024-09-06 05:25:52
+DEF-000521,HT-20241224-0323,Surface Crack,Major,Right Edge,Ultrasonic,2024-02-02 12:31:45
+DEF-000522,HT-20240606-1469,Lamination,MAJOR,Bottom Surface,Visual,2024-11-27 04:58:04
+DEF-000523,HT-99990101-9121,Surface Crack,Moderate,Bottom Surface,Magnetic Particle,2024-08-13 20:12:41
+DEF-000524,HT-20240514-0151,Scale,Minor,Right Edge,Magnetic Particle,2024-01-18 01:00:42
+DEF-000525,HT-20240509-0474,Porosity,Major,Right Edge,Ultrasonic,2024-10-18 01:18:08
+DEF-000526,HT-20240207-0296,Inclusion,Critical,Top Surface,Magnetic Particle,2024-04-17 02:34:34
+DEF-000527,HT-20241018-0342,Scale,Moderate,Bottom Surface,Ultrasonic,2024-02-04 17:49:19
+DEF-000528,HT-20240102-1623,Segregation,Minor,Bottom Surface,Magnetic Particle,2024-10-11 15:02:51
+DEF-000529,HT-20240915-1106,Lamination,Moderate,Right Edge  ,Visual,2024-07-06 05:52:30
+DEF-000530,HT-20240414-0185,Edge Crack,MINOR,Left Edge,Ultrasonic,2024-04-13 15:09:45
+DEF-000531,HT-20240513-0299,Porosity,Major,Top Surface,Automated Scanner,2024-10-14 21:01:51
+DEF-000532,HT-20240615-1130,Porosity,Critical,Left Edge,Visual,2024-12-30 00:01:48
+DEF-000533,HT-20240913-0233,Decarburization,Moderate,Center,Ultrasonic,2024-01-14 22:06:28
+DEF-000534,HT-20240428-1214,segregation,Minor,Left Edge,Magnetic Particle,2024-10-23 08:35:23
+DEF-000535,HT-20240428-1214,Decarburization,Moderate,Tail End,Visual,2024-05-03 20:14:54
+DEF-000536,HT-20240314-0465,Lamination,Moderate,Bottom Surface,Automated Scanner,2024-06-10 05:49:25
+DEF-000537,HT-20240729-1631,Inclusion,Critical,Cross Section,Automated Scanner,2024-04-18 00:38:23
+DEF-000538,HT-20240820-1249,Decarburization,Major,Head End,Ultrasonic,2024-01-23 13:11:14
+DEF-000539,HT-20241022-1805,Decarburization,MAJOR,Head End,Magnetic Particle,2024-09-11 15:24:41
+DEF-000540,HT-20241013-0398,Segregation,MINOR,Center,Visual,2024-08-19 22:17:48
+DEF-000541,HT-20240704-0688,Segregation,Major,Left Edge,Ultrasonic,2024-08-28 00:59:30
+DEF-000542,HT-20240826-0435,Inclusion,Critical,Tail End  ,Magnetic Particle,2024-08-23 11:46:16
+DEF-000543,HT-20240421-0852,Edge Crack,Critical,Right Edge,Ultrasonic,2024-12-04 04:29:47
+DEF-000544,HT-20240106-1122,Porosity,Critical,Bottom Surface,X-Ray,2024-07-17 00:10:30
+DEF-000545,HT-20240404-1665,Porosity,Major,Top Surface,Visual,2024-12-19 19:24:01
+DEF-000546,HT-20240302-0175,Lamination,Critical,Center,Automated Scanner,2024-06-18 02:20:43
+DEF-000547,HT-20240214-0977,Segregation,Critical,Head End,Ultrasonic,2024-06-01 20:47:10
+DEF-000548,HT-20240512-0972,Scale,Minor,Bottom Surface,Ultrasonic,2024-12-09 20:29:36
+DEF-000549,HT-20241110-1290,Lamination,Moderate,Cross Section,Ultrasonic,2024-01-17 04:22:16
+DEF-000550,HT-20240808-1526,Segregation,Major,Bottom Surface,Visual,2024-01-19 13:07:16
+DEF-000551,HT-20240516-0495,Segregation,Moderate,Left Edge,Ultrasonic,2024-12-16 06:00:42
+DEF-000552,HT-20241220-0936,Porosity,Critical,Left Edge,X-Ray,2024-04-07 22:23:08
+DEF-000553,HT-20240108-1098,Segregation,Minor,Bottom Surface,Magnetic Particle,2024-02-03 13:15:18
+DEF-000554,HT-20240119-1559,Decarburization,moderate,Right Edge,Ultrasonic,2024-06-12 19:14:09
+DEF-000555,HT-20240125-1599,Scale,Critical,Left Edge,Visual,2024-12-02 22:36:40
+DEF-000556,HT-20241013-0190,Decarburization,Moderate,Cross Section,Visual,2024-09-12 07:39:56
+DEF-000557,HT-20240618-0040,Edge Crack,Moderate,Top Surface,X-Ray,2024-07-23 18:50:38
+DEF-000558,HT-20241126-0506,Lamination,Major,Center,Ultrasonic,2024-11-21 07:08:08
+DEF-000559,HT-20240103-1393,Lamination,Critical,Head End,Ultrasonic,2024-01-31 02:28:01
+DEF-000560,HT-20240528-1563,Edge Crack,MODERATE,Head End,Magnetic Particle,2024-01-14 19:52:20
+DEF-000561,HT-20240223-1474,Surface Crack,MINOR,Head End,X-Ray,2024-11-08 15:44:31
+DEF-000562,HT-20240727-1566,Edge Crack,Major,Left Edge,X-Ray,2024-10-25 14:12:01
+DEF-000563,HT-20240526-1117,Porosity,Major,Tail End,Visual,2024-02-07 12:29:27
+DEF-000564,HT-20240314-1435,Lamination,Moderate,Bottom Surface,X-Ray,2024-02-15 17:22:29
+DEF-000565,HT-20240514-0025,Inclusion,Major,Head End,Magnetic Particle,2024-01-17 10:49:16
+DEF-000566,HT-20240718-0920,Lamination,Critical,Cross Section,Visual,2024-12-14 13:53:47
+DEF-000567,HT-20241213-0871,Lamination,Moderate,Head End,X-Ray,2024-08-25 00:25:40
+DEF-000568,HT-20240229-0058,Segregation,Minor,Tail End,Automated Scanner,2024-04-20 15:50:00
+DEF-000569,HT-20240615-1784,Edge Crack,Moderate,Cross Section  ,Automated Scanner,2024-01-12 03:24:09
+DEF-000570,HT-20240626-1964,Surface Crack,Moderate,Head End,Ultrasonic,2024-02-14 04:20:42
+DEF-000571,HT-20240905-1613,Segregation,Major,Head End,Visual,2024-11-12 19:05:16
+DEF-000572,HT-20240427-0180,Segregation,Major,Right Edge,Visual,2024-01-16 06:32:50
+DEF-000573,HT-20241010-0981,Surface Crack,Major,Tail End,Automated Scanner,2024-12-16 18:55:02
+DEF-000574,HT-20240511-1789,Surface Crack,Moderate,Center,X-Ray,2024-12-06 09:08:57
+DEF-000575,HT-20241130-1259,Decarburization,Major,Head End,Visual,2024-08-30 05:39:31
+DEF-000576,HT-20241024-1676,Surface Crack,Minor,Left Edge,Visual,2024-07-15 00:09:50
+DEF-000577,HT-20240224-0265,edge crack,CRITICAL,Center,X-Ray,2024-08-15 18:02:09
+DEF-000578,HT-20240912-1215,Porosity,Critical,Tail End,Ultrasonic,2024-12-06 05:08:09
+DEF-000579,HT-20240725-1991,Lamination,Moderate,Left Edge,Visual,2024-01-03 08:41:00
+DEF-000580,HT-20240815-1659,Surface Crack,Critical,Tail End,X-Ray,2024-08-30 06:53:42
+DEF-000581,HT-20240102-1581,Lamination,Minor,Tail End,Ultrasonic,2024-06-13 02:05:02
+DEF-000582,HT-20240422-1744,Porosity,Major,Top Surface,X-Ray,2024-06-05 12:17:04
+DEF-000583,HT-20240119-0650,Edge Crack,Major,Top Surface  ,Ultrasonic,2024-08-29 12:36:47
+DEF-000584,HT-20240111-1527,INCLUSION,Minor,Top Surface,Ultrasonic,2024-10-10 18:00:28
+DEF-000585,HT-20241028-0170,Lamination,Moderate,Right Edge,Visual,2024-09-14 18:17:27
+DEF-000586,HT-20241215-1432,Segregation,Critical,Cross Section,X-Ray,2024-05-18 16:05:24
+DEF-000587,HT-20241126-0089,Inclusion,Minor,Center,Automated Scanner,2024-11-01 16:15:33
+DEF-000588,HT-20240117-1230,Scale,MODERATE,Top Surface,Automated Scanner,2024-02-22 21:04:03
+DEF-000589,HT-20240108-1748,Segregation,Moderate,Left Edge  ,X-Ray,2024-04-26 17:15:36
+DEF-000590,HT-20240508-0140,Surface Crack,Critical,Top Surface,Magnetic Particle,2024-03-14 13:31:58
+DEF-000591,HT-20240229-0329,Segregation,Minor,Center,X-Ray,2024-05-01 19:34:18
+DEF-000592,HT-20240718-0920,Decarburization,Moderate,Top Surface,X-Ray,2024-07-10 11:23:14
+DEF-000593,HT-20241019-0696,Segregation,Minor,Head End,Visual,2024-06-24 18:17:02
+DEF-000594,HT-20241219-0221,Segregation,Critical,Bottom Surface,Magnetic Particle,2024-03-26 14:11:08
+DEF-000595,HT-20240315-0381,Lamination,Critical,Top Surface,Automated Scanner,2024-05-04 21:18:28
+DEF-000596,HT-20240916-0341,Edge Crack,Minor,Tail End,Visual,2024-02-05 10:18:25
+DEF-000597,HT-20240421-0852,Segregation,MAJOR,Cross Section,Magnetic Particle,2024-01-24 20:47:21
+DEF-000598,HT-20240813-1418,Lamination,Critical,Left Edge,Visual,2024-06-04 17:22:04
+DEF-000599,HT-20240827-0680,Porosity,Major,Tail End,Ultrasonic,2024-06-13 22:59:06
+DEF-000600,HT-20241014-1392,Inclusion,Moderate,Center,X-Ray,2024-06-08 01:56:41
+DEF-000601,HT-20240907-0792,POROSITY,Major,Cross Section,Visual,2024-12-25 22:04:42
+DEF-000602,HT-20240427-1080,Surface Crack,Critical,Left Edge,Visual,2024-09-14 02:46:02
+DEF-000603,HT-20240725-1741,Edge Crack,Moderate,Head End,Magnetic Particle,2024-01-25 22:26:46
+DEF-000604,HT-20240313-1738,Porosity,Major,Left Edge,Visual,2024-09-27 03:36:58
+DEF-000605,HT-20240918-1766,Edge Crack,Moderate,Tail End,Magnetic Particle,2024-07-05 00:51:50
+DEF-000606,HT-20240116-0620,Lamination,Moderate,Tail End,Visual,2024-05-06 07:11:53
+DEF-000607,HT-20240822-0034,Inclusion,Critical,Tail End,Visual,2024-12-16 10:53:51
+DEF-000608,HT-20240805-0615,Inclusion,Minor,Head End,Visual,2024-12-08 12:57:02
+DEF-000609,HT-20240425-1515,Porosity,Major,Cross Section,Ultrasonic,2024-06-02 18:41:13
+DEF-000610,HT-20240116-1384,Scale,Major,Right Edge,X-Ray,2024-10-20 06:42:04
+DEF-000611,HT-20240411-1090,Inclusion,Major,Bottom Surface,Visual,2024-11-24 07:04:55
+DEF-000612,HT-20240625-1859,Decarburization,Major,Center,Ultrasonic,2024-12-06 13:17:29
+DEF-000613,HT-20241225-1970,Inclusion,CRITICAL,Top Surface,Ultrasonic,2024-12-10 07:33:46
+DEF-000614,HT-20240208-0047,Decarburization,Minor,Top Surface,Ultrasonic,2024-07-22 20:18:08
+DEF-000615,HT-20240328-1456,Scale,Major,Cross Section,X-Ray,2024-02-13 05:28:57
+DEF-000616,HT-20241029-0939,Decarburization,Moderate,Tail End,X-Ray,2024-09-07 02:33:29
+DEF-000617,HT-20241221-0361,Decarburization,Critical,Left Edge,Automated Scanner,2024-10-23 03:36:18
+DEF-000618,HT-20240121-1731,Surface Crack,Critical,Center,Visual,2024-04-19 07:24:27
+DEF-000619,HT-20240823-0596,Scale,Critical,Left Edge  ,Automated Scanner,2024-11-25 11:00:08
+DEF-000620,HT-20240412-0309,Edge Crack,Moderate,Cross Section,Automated Scanner,2024-11-05 06:36:12
+DEF-000621,HT-20240303-0163,Lamination,Moderate,Left Edge,Visual,2024-10-24 09:55:26
+DEF-000622,HT-20240112-0895,Inclusion,Minor,Center,Visual,2024-10-08 15:00:41
+DEF-000623,HT-20240723-0957,Edge Crack,Minor,Left Edge,Automated Scanner,2024-06-25 17:44:44
+DEF-000624,HT-20241130-1700,Scale,Critical,Tail End,Visual,2024-09-06 19:52:00
+DEF-000625,HT-20240203-0098,Porosity,Critical,Bottom Surface,X-Ray,2024-01-18 11:44:17
+DEF-000626,HT-20241001-0520,Porosity,Critical,Tail End,Automated Scanner,2024-09-06 15:55:52
+DEF-000627,HT-20241005-1932,Inclusion,Critical,Top Surface,Automated Scanner,2024-12-12 10:15:13
+DEF-000628,HT-20240126-0876,Surface Crack,Major,Cross Section,Automated Scanner,2024-01-27 09:47:51
+DEF-000629,HT-20241105-1370,Surface Crack,Moderate,Center,Visual,2024-08-04 18:39:47
+DEF-000630,HT-20240310-1728,Surface Crack,Minor,Tail End,Magnetic Particle,2024-11-25 02:47:40
+DEF-000631,HT-20240924-0988,Edge Crack,Major,Tail End,X-Ray,2024-11-17 19:51:37
+DEF-000632,HT-20240901-1842,Edge Crack,Critical,Left Edge,X-Ray,2024-05-27 06:45:41
+DEF-000633,HT-20240324-0724,Lamination,Critical,Tail End,X-Ray,2024-10-27 19:20:34
+DEF-000634,HT-20240823-1923,lamination,Major,Cross Section,Ultrasonic,2024-09-01 06:39:07
+DEF-000635,HT-20240830-0434,Edge Crack,Minor,Top Surface,Ultrasonic,2024-10-07 02:11:32
+DEF-000636,HT-20240727-0776,Segregation,Major,Bottom Surface,X-Ray,2024-01-15 06:07:38
+DEF-000637,HT-20240425-1515,Porosity,Moderate,Center,Automated Scanner,2024-01-18 14:56:45
+DEF-000638,HT-20240320-0692,Inclusion,Moderate,Top Surface,Magnetic Particle,2024-04-22 19:34:50
+DEF-000639,HT-20241114-0416,Porosity,Major,Tail End,Magnetic Particle,2024-09-24 04:06:40
+DEF-000640,HT-20240916-1199,Decarburization,Minor,Cross Section,X-Ray,2024-09-29 05:24:50
+DEF-000641,HT-20240612-1670,Decarburization,Moderate,Center,Automated Scanner,2024-09-06 14:33:42
+DEF-000642,HT-20240202-0762,Inclusion,Minor,Center,Ultrasonic,2024-02-19 10:24:53
+DEF-000643,HT-20240422-1585,Lamination,Critical,Tail End,Automated Scanner,2024-12-08 11:12:24
+DEF-000644,HT-20240311-0238,Decarburization,Critical,Center,X-Ray,2024-11-03 07:58:15
+DEF-000645,HT-20240317-0026,Inclusion,Moderate,Bottom Surface,Visual,2024-10-09 10:44:09
+DEF-000646,HT-20240309-1029,Decarburization,Minor,Head End,Ultrasonic,2024-12-19 19:10:19
+DEF-000647,HT-20241009-1985,Lamination,Moderate,Left Edge,Automated Scanner,2024-08-17 11:54:12
+DEF-000648,HT-20240116-1384,LAMINATION,critical,Tail End,X-Ray,2024-03-01 11:45:06
+DEF-000649,HT-20240731-1666,Scale,Minor,Head End,Ultrasonic,2024-02-13 21:32:26
+DEF-000650,HT-20241021-0991,Edge Crack,MODERATE,Tail End,Automated Scanner,2024-09-16 12:53:14
+DEF-000651,HT-20240205-0220,Segregation,Minor,Center,Automated Scanner,2024-10-02 05:36:28
+DEF-000652,HT-20241129-1595,Scale,Major,Top Surface,X-Ray,2024-08-26 21:13:26
+DEF-000653,HT-20240109-1668,surface crack,Major,Right Edge,Automated Scanner,2024-04-03 12:50:16
+DEF-000654,HT-20240419-1606,Inclusion,Critical,Right Edge,X-Ray,2024-02-04 17:05:42
+DEF-000655,HT-20240119-0650,Inclusion,Critical,Left Edge,Magnetic Particle,2024-08-22 14:39:50
+DEF-000656,HT-20241004-1454,Scale,Critical,Bottom Surface,Ultrasonic,2024-05-31 16:49:38
+DEF-000657,HT-20240509-0396,Porosity,Moderate,Cross Section,Ultrasonic,2024-04-10 23:04:59
+DEF-000658,HT-20240926-1422,Edge Crack,Major,Left Edge,Ultrasonic,2024-01-27 22:40:24
+DEF-000659,HT-20241130-1700,Edge Crack,Moderate,Bottom Surface,Visual,2024-05-08 15:27:01
+DEF-000660,HT-20240711-1903,Scale,Moderate,Bottom Surface,X-Ray,2024-04-16 07:39:03
+DEF-000661,HT-20241208-0201,Porosity,Minor,Top Surface,X-Ray,2024-12-01 18:29:12
+DEF-000662,HT-20240305-0932,Inclusion,Moderate,Right Edge,X-Ray,2024-09-05 11:38:08
+DEF-000663,HT-20240814-0704,Segregation,Major,Cross Section,Ultrasonic,2024-06-20 18:40:07
+DEF-000664,HT-20240411-0266,Segregation,Minor,Top Surface,X-Ray,2024-12-23 11:39:39
+DEF-000665,HT-20241213-0087,Segregation,Critical,Tail End,Automated Scanner,2024-10-26 09:51:07
+DEF-000666,HT-20240607-1017,Lamination,Major,Head End,Automated Scanner,2024-02-16 20:33:07
+DEF-000667,HT-20240917-0921,Segregation,Minor,Left Edge,Magnetic Particle,2024-11-15 23:44:34
+DEF-000668,HT-20240314-0971,Segregation,critical,Bottom Surface,Ultrasonic,2024-05-01 13:50:16
+DEF-000669,HT-20240828-0083,Segregation,Major,Right Edge,Visual,2024-06-08 05:31:28
+DEF-000670,HT-20240120-0063,Porosity,Moderate,Head End,Magnetic Particle,2024-01-30 12:24:45
+DEF-000671,HT-20240630-1773,Edge Crack,Moderate,Right Edge,X-Ray,2024-06-21 13:54:39
+DEF-000672,HT-20240415-1283,Porosity,Major,Left Edge,Automated Scanner,2024-03-10 05:13:05
+DEF-000673,HT-20240602-0451,Surface Crack,Minor,Head End,Magnetic Particle,2024-05-08 08:07:06
+DEF-000674,HT-20240921-0848,Porosity,Major,Head End,Visual,2024-01-10 16:53:23
+DEF-000675,HT-20240102-1408,Edge Crack,Major,Head End,Automated Scanner,2024-05-18 03:34:17
+DEF-000676,HT-20240210-0482,Segregation,Minor,Head End,Ultrasonic,2024-04-20 09:33:52
+DEF-000677,HT-20240518-1645,Surface Crack,Critical,Center,Visual,2024-09-16 00:13:34
+DEF-000678,HT-20241023-0990,Surface Crack,Critical,Cross Section,Visual,2024-05-11 06:57:59
+DEF-000679,HT-20240202-0102,Segregation,Moderate,Right Edge,Visual,2024-06-01 07:23:48
+DEF-000680,HT-20240128-0872,Surface Crack,Major,Tail End,Ultrasonic,2024-01-13 05:50:00
+DEF-000681,HT-20240321-0684,Inclusion,Major,Top Surface,Magnetic Particle,2024-02-09 00:51:33
+DEF-000682,HT-20241014-0479,segregation,Critical,Right Edge,X-Ray,2024-10-18 17:33:49
+DEF-000683,HT-20241021-0131,Edge Crack,Major,Bottom Surface,Ultrasonic,2024-12-05 18:30:57
+DEF-000684,HT-20240224-1146,Decarburization,Critical,Center,X-Ray,2024-05-03 01:19:57
+DEF-000685,HT-20241007-1691,Surface Crack,Critical,Center,Ultrasonic,2024-01-30 17:30:59
+DEF-000686,HT-20240104-1325,Lamination,Minor,Cross Section,Magnetic Particle,2024-06-24 20:54:11
+DEF-000687,HT-20241022-1464,Inclusion,Major,Cross Section,X-Ray,2024-10-26 13:03:35
+DEF-000688,HT-20240810-0485,Edge Crack,Critical,Center,Ultrasonic,2024-06-11 18:22:49
+DEF-000689,HT-20240723-1137,Edge Crack,minor,Tail End,X-Ray,2024-07-23 03:40:34
+DEF-000690,HT-20240706-0318,Inclusion,Major,Cross Section,Magnetic Particle,2024-07-02 10:12:46
+DEF-000691,HT-20240715-0716,Surface Crack,Minor,Top Surface,X-Ray,2024-08-16 08:09:38
+DEF-000692,HT-20240401-1207,Decarburization,Minor,Cross Section,Automated Scanner,2024-04-17 17:59:07
+DEF-000693,HT-20240207-1973,Porosity,Major,Top Surface,Magnetic Particle,2024-11-27 18:43:07
+DEF-000694,HT-20240126-1823,Porosity,Minor,Cross Section,Automated Scanner,2024-05-26 13:18:04
+DEF-000695,HT-20240904-0453,Surface Crack,Moderate,Top Surface,Visual,2024-12-06 22:53:33
+DEF-000696,HT-20240723-0455,Porosity,Moderate,Cross Section,X-Ray,2024-08-13 20:02:07
+DEF-000697,HT-20240515-1380,Inclusion,Moderate,Left Edge,Magnetic Particle,2024-06-11 05:16:37
+DEF-000698,HT-20241030-0473,Scale,Critical,Tail End,X-Ray,2024-12-21 16:54:59
+DEF-000699,HT-20241022-1692,Lamination,Moderate,Left Edge,Ultrasonic,2024-06-03 23:11:00
+DEF-000700,HT-20240828-0638,Decarburization,Major,Cross Section,Magnetic Particle,2024-09-30 06:02:54
+DEF-000701,HT-20240226-0172,Surface Crack,Minor,Tail End,X-Ray,2024-03-22 08:25:48
+DEF-000702,HT-20240623-0710,Scale,Minor,Bottom Surface,X-Ray,2024-07-19 04:30:23
+DEF-000703,HT-20240201-0312,Lamination,Critical,Head End,Visual,2024-09-23 15:06:27
+DEF-000704,HT-20240303-1349,Lamination,Critical,Center,Visual,2024-03-22 13:28:58
+DEF-000705,HT-20240318-0062,Porosity,Critical,Right Edge,Magnetic Particle,2024-11-01 13:56:49
+DEF-000706,HT-20240717-1779,POROSITY,Critical,Tail End,Ultrasonic,2024-08-07 11:44:38
+DEF-000707,HT-20241031-1289,Lamination,Major,Cross Section,Ultrasonic,2024-01-17 11:26:20
+DEF-000708,HT-20240709-1637,Segregation,Moderate,Head End,Ultrasonic,2024-05-25 04:35:24
+DEF-000709,HT-20241126-0506,Scale,Major,Bottom Surface,Magnetic Particle,2024-07-31 22:41:19
+DEF-000710,HT-20240427-1080,Inclusion,Moderate,Head End,Magnetic Particle,2024-10-20 01:39:43
+DEF-000711,HT-20240321-1542,SCALE,Moderate,Cross Section,Ultrasonic,2024-06-02 08:55:00
+DEF-000712,HT-20241126-1341,Edge Crack,Moderate,Right Edge,Visual,2024-10-23 07:41:09
+DEF-000713,HT-20240421-0400,scale,minor,Tail End,Automated Scanner,2024-03-09 09:29:33
+DEF-000714,HT-20241029-0939,Porosity,minor,Tail End,X-Ray,2024-08-05 23:08:13
+DEF-000715,HT-20240603-0458,scale,Minor,Left Edge,Automated Scanner,2024-03-28 09:58:07
+DEF-000716,HT-20240406-0114,Surface Crack,Minor,Left Edge,Ultrasonic,2024-06-15 23:37:29
+DEF-000717,HT-20240717-1175,Scale,Moderate,Bottom Surface,Ultrasonic,2024-11-09 10:51:47
+DEF-000718,HT-20240729-0859,Scale,Major,Head End,X-Ray,2024-09-09 23:14:02
+DEF-000719,HT-20241129-1994,Segregation,Major,Cross Section,X-Ray,2024-05-28 15:11:22
+DEF-000720,HT-20240809-0317,Decarburization,Moderate,Top Surface,Visual,2024-10-31 02:56:10
+DEF-000721,HT-20240103-0734,SEGREGATION,Major,Right Edge,X-Ray,2024-05-01 21:06:20
+DEF-000722,HT-20241130-0177,Segregation,Major,Cross Section,X-Ray,2024-05-21 03:49:40
+DEF-000723,HT-20240422-1585,Decarburization,Critical,Top Surface,Visual,2024-02-03 00:24:54
+DEF-000724,HT-20240108-1098,SEGREGATION,Major,Cross Section,Magnetic Particle,2024-06-03 08:29:34
+DEF-000725,HT-20240516-1709,Surface Crack,Moderate,Head End,Automated Scanner,2024-04-09 00:42:50
+DEF-000726,HT-20240122-1035,Inclusion,Major,Left Edge,X-Ray,2024-03-03 06:04:27
+DEF-000727,HT-20240611-0609,Decarburization,critical,Right Edge,X-Ray,2024-02-10 04:21:18
+DEF-000728,HT-20241015-0217,Lamination,Critical,Center,Ultrasonic,2024-04-09 20:45:49
+DEF-000729,HT-20241111-0271,Inclusion,Major,Cross Section,Automated Scanner,2024-09-25 10:39:17
+DEF-000730,HT-20241206-0477,Inclusion,Moderate,Center,Visual,2024-09-14 19:03:08
+DEF-000731,HT-20240921-1987,Inclusion,Critical,Top Surface,Ultrasonic,2024-09-21 07:30:35
+DEF-000732,HT-20240320-0164,Inclusion,Critical,Top Surface,Ultrasonic,2024-05-09 07:04:51
+DEF-000733,HT-20240311-0591,Segregation,Major,Head End,Ultrasonic,2024-05-25 04:08:26
+DEF-000734,HT-20241008-1935,Surface Crack,Minor,Cross Section,Ultrasonic,2024-05-23 10:05:06
+DEF-000735,HT-20241007-1843,Scale,Major,Center,Visual,2024-04-04 21:30:11
+DEF-000736,HT-20241024-1676,Lamination,Moderate,Top Surface,Ultrasonic,2024-01-08 17:25:33
+DEF-000737,HT-20240608-1307,Inclusion,critical,Center,X-Ray,2024-09-05 04:20:33
+DEF-000738,HT-20240509-1176,Scale,Minor,Center,Automated Scanner,2024-05-02 19:09:49
+DEF-000739,HT-20240403-0529,Edge Crack,Minor,Bottom Surface,Ultrasonic,2024-03-20 15:14:41
+DEF-000740,HT-20240211-0984,Porosity,Moderate,Center,Magnetic Particle,2024-02-21 04:57:53
+DEF-000741,HT-20240717-1509,Inclusion,Minor,Left Edge,Ultrasonic,2024-12-13 22:33:13
+DEF-000742,HT-20240803-1075,Inclusion,Moderate,Center  ,Visual,2024-02-09 09:34:33
+DEF-000743,HT-20241206-1228,Scale,Minor,Bottom Surface,X-Ray,2024-08-22 09:04:03
+DEF-000744,HT-99990101-9077,Surface Crack,Critical,Head End,Ultrasonic,2024-10-12 11:53:57
+DEF-000745,HT-20240108-0532,Scale,Minor,Head End,Visual,2024-11-15 17:47:38
+DEF-000746,HT-20240406-0982,Surface Crack,Major,Left Edge,Magnetic Particle,2024-12-06 15:38:49
+DEF-000747,HT-20240329-1881,Edge Crack,Moderate,Cross Section,Automated Scanner,2024-01-28 02:53:57
+DEF-000748,HT-20240517-0348,Edge Crack,Major,Tail End,X-Ray,2024-06-27 15:33:19
+DEF-000749,HT-20240413-1413,Lamination,Critical,Left Edge,Automated Scanner,2024-05-03 20:37:57
+DEF-000750,HT-20240906-0078,Inclusion,Moderate,Head End,Visual,2024-06-25 05:25:13
+DEF-000751,HT-20241029-0939,Porosity,Moderate,Cross Section,Automated Scanner,2024-07-11 17:04:28
+DEF-000752,HT-20240928-1778,Porosity,Moderate,Tail End,Magnetic Particle,2024-08-23 09:21:01
+DEF-000753,HT-20240322-0496,Porosity,Minor,Top Surface,Visual,2024-02-02 00:06:06
+DEF-000754,HT-20241004-1087,Lamination,Moderate,Tail End,X-Ray,2024-03-04 19:00:32
+DEF-000755,HT-20241023-1983,Decarburization,Critical,Top Surface,X-Ray,2024-03-03 18:20:12
+DEF-000756,HT-20240403-1177,Edge Crack,Major,Left Edge,Magnetic Particle,2024-05-06 08:47:02
+DEF-000757,HT-20240122-1424,Porosity,Minor,Cross Section,Magnetic Particle,2024-04-28 22:40:39
+DEF-000758,HT-20240325-0137,Surface Crack,Minor,Top Surface,X-Ray,2024-12-10 22:13:03
+DEF-000759,HT-20240403-1350,lamination,Major,Bottom Surface,Automated Scanner,2024-02-25 09:27:14
+DEF-000760,HT-20240703-0883,Segregation,Moderate,Tail End,Visual,2024-08-04 14:13:55
+DEF-000761,HT-20241007-0948,Porosity,Minor,Bottom Surface,Automated Scanner,2024-11-25 09:01:14
+DEF-000762,HT-99990101-9781,Scale,Major,Right Edge,Magnetic Particle,2024-04-06 17:42:15
+DEF-000763,HT-20240723-0483,Inclusion,minor,Cross Section,Magnetic Particle,2024-11-06 13:03:24
+DEF-000764,HT-20240217-1062,Scale,Critical,Head End,Ultrasonic,2024-06-23 21:57:16
+DEF-000765,HT-20240627-0527,porosity,Moderate,Bottom Surface,Visual,2024-04-06 09:44:36
+DEF-000766,HT-20240330-1722,Edge Crack,Critical,Left Edge,X-Ray,2024-04-08 14:56:52
+DEF-000767,HT-20240122-1424,Lamination,Minor,Cross Section,Visual,2024-08-30 10:21:45
+DEF-000768,HT-20240624-1368,Inclusion,Major,Cross Section,X-Ray,2024-08-13 10:16:51
+DEF-000769,HT-20241119-0889,Inclusion,Major,Right Edge,X-Ray,2024-07-12 15:44:53
+DEF-000770,HT-20240811-1198,Decarburization,MINOR,Bottom Surface,Automated Scanner,2024-08-17 03:32:49
+DEF-000771,HT-20240806-1981,POROSITY,Major,Bottom Surface,Automated Scanner,2024-07-09 02:33:14
+DEF-000772,HT-20240127-1600,Edge Crack,Moderate,Left Edge,Ultrasonic,2024-07-19 11:40:37
+DEF-000773,HT-20240712-0685,INCLUSION,Minor,Right Edge  ,Automated Scanner,2024-05-29 18:51:50
+DEF-000774,HT-20241024-0671,Decarburization,Critical,Cross Section,X-Ray,2024-08-09 18:14:46
+DEF-000775,HT-20240127-0178,Surface Crack,Major,Right Edge,Visual,2024-10-18 08:20:38
+DEF-000776,HT-20240316-1914,Edge Crack,Critical,Right Edge,Automated Scanner,2024-02-23 11:20:27
+DEF-000777,HT-20240717-1142,Lamination,Moderate,Left Edge,Ultrasonic,2024-12-03 22:21:25
+DEF-000778,HT-20240924-1812,segregation,Critical,Tail End,Magnetic Particle,2024-12-11 21:13:07
+DEF-000779,HT-20240701-1909,Decarburization,Minor,Right Edge,Ultrasonic,2024-02-29 05:57:23
+DEF-000780,HT-20241029-1695,Surface Crack,Moderate,Tail End,X-Ray,2024-02-19 04:02:00
+DEF-000781,HT-20240314-0971,Decarburization,Critical,Top Surface,Visual,2024-09-15 06:12:30
+DEF-000782,HT-20241102-1291,Surface Crack,Major,Head End,Magnetic Particle,2024-01-25 14:50:24
+DEF-000783,HT-20240821-0438,Segregation,Major,Center,Visual,2024-11-19 01:31:09
+DEF-000784,HT-20241226-0557,Scale,Moderate,Bottom Surface,Ultrasonic,2024-10-13 07:19:50
+DEF-000785,HT-20240919-1268,Inclusion,Major,Left Edge  ,Visual,2024-08-10 01:31:27
+DEF-000786,HT-20240501-1450,surface crack,Major,Tail End,Visual,2024-06-28 10:29:22
+DEF-000787,HT-20240416-0735,Edge Crack,Major,Left Edge,Visual,2024-10-23 18:59:42
+DEF-000788,HT-20240311-1280,Lamination,Critical,Top Surface,Automated Scanner,2024-08-19 11:46:49
+DEF-000789,HT-20240803-1385,Edge Crack,Moderate,Bottom Surface,X-Ray,2024-07-13 08:18:45
+DEF-000790,HT-20240224-1496,Surface Crack,Major,Cross Section,Visual,2024-07-04 16:54:29
+DEF-000791,HT-20241230-0740,Scale,Moderate,Bottom Surface,Automated Scanner,2024-04-25 22:50:52
+DEF-000792,HT-20241127-1628,Porosity,Moderate,Head End,X-Ray,2024-12-11 08:23:32
+DEF-000793,HT-20240212-0587,Scale,Major,Top Surface,Ultrasonic,2024-12-09 17:45:53
+DEF-000794,HT-20241227-0019,Porosity,major,Tail End,Automated Scanner,2024-12-14 14:33:52
+DEF-000795,HT-20241130-0678,Porosity,Critical,Center,Automated Scanner,2024-04-10 08:19:46
+DEF-000796,HT-20240625-0928,Scale,Critical,Bottom Surface,Magnetic Particle,2024-10-29 05:35:43
+DEF-000797,HT-20240627-0191,Surface Crack,Minor,Left Edge,Automated Scanner,2024-11-22 12:22:12
+DEF-000798,HT-20241103-1504,Inclusion,Moderate,Bottom Surface,Ultrasonic,2024-12-23 12:20:24
+DEF-000799,HT-20240826-0910,Porosity,Moderate,Top Surface,Automated Scanner,2024-05-18 14:53:36
+DEF-000800,HT-20241130-0874,Decarburization,Moderate,Tail End,Visual,2024-01-23 12:29:29
+DEF-000801,HT-20240325-0137,Scale,MAJOR,Tail End,Automated Scanner,2024-05-09 07:44:28
+DEF-000802,HT-20240822-0574,Segregation,Moderate,Tail End,Ultrasonic,2024-10-28 05:22:04
+DEF-000803,HT-20240115-1014,Surface Crack,Critical,Top Surface,X-Ray,2024-10-09 09:47:14
+DEF-000804,HT-20240602-0176,Inclusion,Minor,Right Edge,Automated Scanner,2024-08-25 14:07:28
+DEF-000805,HT-20240921-0658,Porosity,Major,Top Surface,Automated Scanner,2024-03-26 02:09:03
+DEF-000806,HT-20241001-0386,Edge Crack,Minor,Right Edge,X-Ray,2024-11-30 21:21:13
+DEF-000807,HT-20240413-0023,Decarburization,Critical,Left Edge,Ultrasonic,2024-07-22 03:24:07
+DEF-000808,HT-20241104-0908,Lamination,Moderate,Cross Section,X-Ray,2024-03-25 06:00:29
+DEF-000809,HT-20241211-1336,Porosity,Critical,Bottom Surface,Automated Scanner,2024-07-06 00:51:52
+DEF-000810,HT-20240215-0786,Edge Crack,Minor,Head End,Visual,2024-10-08 00:53:35
+DEF-000811,HT-20240722-1949,Edge Crack,Critical,Right Edge,X-Ray,2024-01-07 17:07:11
+DEF-000812,HT-20240601-1449,Segregation,Moderate,Bottom Surface,Magnetic Particle,2024-02-23 06:33:47
+DEF-000813,HT-20240412-1717,Surface Crack,MINOR,Top Surface,Visual,2024-01-19 07:55:33
+DEF-000814,HT-20240929-0383,Decarburization,Minor,Top Surface,Visual,2024-05-16 05:22:14
+DEF-000815,HT-20240604-1922,Segregation,Minor,Head End,X-Ray,2024-02-20 03:12:46
+DEF-000816,HT-20240727-0132,Edge Crack,Critical,Right Edge,X-Ray,2024-07-20 04:06:13
+DEF-000817,HT-20240425-0539,Scale,Major,Right Edge,Ultrasonic,2024-07-14 04:56:07
+DEF-000818,HT-20240706-0318,Decarburization,Minor,Center,Ultrasonic,2024-04-09 06:20:24
+DEF-000819,HT-20240821-0561,Edge Crack,Moderate,Left Edge,X-Ray,2024-03-27 19:48:44
+DEF-000820,HT-20240803-0011,Scale,Moderate,Top Surface,Visual,2024-03-13 20:07:13
+DEF-000821,HT-20240127-1405,Scale,Major,Head End,Visual,2024-03-19 07:15:38
+DEF-000822,HT-20241203-0813,inclusion,Major,Right Edge  ,Magnetic Particle,2024-02-15 04:48:14
+DEF-000823,HT-20240113-0898,DECARBURIZATION,Major,Head End,X-Ray,2024-08-15 21:51:14
+DEF-000824,HT-20240321-1716,Decarburization,Moderate,Center,X-Ray,2024-06-29 03:45:19
+DEF-000825,HT-20240214-0977,Decarburization,Critical,Tail End,Automated Scanner,2024-03-10 05:31:23
+DEF-000826,HT-20240914-1172,Surface Crack,Moderate,Center,Automated Scanner,2024-12-22 16:16:34
+DEF-000827,HT-20241023-1776,Edge Crack,Minor,Bottom Surface,X-Ray,2024-03-10 18:50:57
+DEF-000828,HT-20240425-0044,Edge Crack,Major,Tail End,Visual,2024-09-04 21:45:48
+DEF-000829,HT-20240531-1256,Edge Crack,Critical,Top Surface  ,X-Ray,2024-03-26 02:07:05
+DEF-000830,HT-20240507-0515,surface crack,Moderate,Left Edge,Magnetic Particle,2024-02-21 14:36:59
+DEF-000831,HT-20240307-0273,Segregation,Major,Bottom Surface  ,X-Ray,2024-07-25 19:41:33
+DEF-000832,HT-20240502-0802,Decarburization,Major,Bottom Surface,Ultrasonic,2024-10-14 01:39:35
+DEF-000833,HT-20241004-0038,decarburization,Critical,Cross Section,Visual,2024-04-24 10:40:06
+DEF-000834,HT-20240222-1952,Inclusion,Moderate,Left Edge,X-Ray,2024-02-07 08:26:27
+DEF-000835,HT-20240915-0404,Scale,Moderate,Center,Automated Scanner,2024-04-07 11:14:34
+DEF-000836,HT-20240414-1993,Surface Crack,Major,Cross Section,X-Ray,2024-02-26 00:12:40
+DEF-000837,HT-20240330-0619,Surface Crack,Minor,Tail End,Ultrasonic,2024-08-13 04:32:19
+DEF-000838,HT-20241220-1571,Porosity,Critical,Left Edge,Ultrasonic,2024-05-17 00:47:55
+DEF-000839,HT-20240612-1670,Lamination,Minor,Right Edge,Magnetic Particle,2024-02-16 10:13:03
+DEF-000840,HT-20240811-0239,decarburization,Major,Tail End,Ultrasonic,2024-06-09 15:51:13
+DEF-000841,HT-20241206-1228,Scale,Critical,Top Surface,X-Ray,2024-02-20 09:33:26
+DEF-000842,HT-20240412-0808,Lamination,Moderate,Left Edge,Ultrasonic,2024-09-26 21:44:07
+DEF-000843,HT-20240623-1861,Surface Crack,Critical,Top Surface,X-Ray,2024-12-01 05:21:20
+DEF-000844,HT-20240725-1991,DECARBURIZATION,Critical,Bottom Surface,X-Ray,2024-02-05 11:59:42
+DEF-000845,HT-20240514-1984,Porosity,Minor,Right Edge,Automated Scanner,2024-07-09 10:51:57
+DEF-000846,HT-20240701-1082,Segregation,Moderate,Top Surface,X-Ray,2024-04-20 00:52:04
+DEF-000847,HT-20240620-1190,Porosity,Moderate,Tail End,Magnetic Particle,2024-10-01 08:12:03
+DEF-000848,HT-20241009-1985,POROSITY,Major,Top Surface  ,Ultrasonic,2024-04-24 07:05:18
+DEF-000849,HT-20240213-0906,Porosity,Minor,Right Edge,Ultrasonic,2024-01-03 09:05:02
+DEF-000850,HT-20240616-1852,Inclusion,Critical,Tail End,Automated Scanner,2024-06-16 16:38:24
+DEF-000851,HT-20241113-0567,decarburization,Minor,Center,Automated Scanner,2024-05-12 09:21:05
+DEF-000852,HT-20240103-1393,Segregation,Moderate,Top Surface,X-Ray,2024-09-29 04:15:19
+DEF-000853,HT-20241101-1179,Surface Crack,Critical,Bottom Surface,Automated Scanner,2024-12-12 18:30:26
+DEF-000854,HT-20240926-1463,Surface Crack,Critical,Head End,Ultrasonic,2024-06-22 17:08:45
+DEF-000855,HT-20240428-0751,Lamination,Moderate,Tail End,Magnetic Particle,2024-09-03 19:16:12
+DEF-000856,HT-20240818-1390,Inclusion,MAJOR,Tail End,Automated Scanner,2024-03-06 20:46:48
+DEF-000857,HT-20240411-1090,Lamination,Major,Left Edge,X-Ray,2024-08-06 13:48:20
+DEF-000858,HT-20240202-0758,Edge Crack,Major,Center,Automated Scanner,2024-03-06 19:20:45
+DEF-000859,HT-20240302-1737,Edge Crack,Major,Left Edge,Ultrasonic,2024-11-05 21:53:42
+DEF-000860,HT-20240410-0614,Scale,Major,Left Edge  ,Automated Scanner,2024-04-06 17:50:21
+DEF-000861,HT-20240830-0511,Porosity,moderate,Bottom Surface,X-Ray,2024-12-23 21:42:36
+DEF-000862,HT-20240330-1828,Segregation,Minor,Head End,Magnetic Particle,2024-05-19 11:19:22
+DEF-000863,HT-20240528-0198,Surface Crack,Minor,Bottom Surface,Automated Scanner,2024-10-23 05:13:32
+DEF-000864,HT-20241028-1807,Scale,Minor,Center,Automated Scanner,2024-03-10 16:33:49
+DEF-000865,HT-20240924-0572,Lamination,Major,Bottom Surface,Ultrasonic,2024-12-04 01:44:27
+DEF-000866,HT-20240128-0263,Scale,Moderate,Tail End,Automated Scanner,2024-07-07 05:11:33
+DEF-000867,HT-20240529-1729,Inclusion,MODERATE,Center,Visual,2024-10-11 22:47:00
+DEF-000868,HT-20241202-1819,Inclusion,Critical,Right Edge,Automated Scanner,2024-10-28 12:39:15
+DEF-000869,HT-20240925-1205,Lamination,Major,Head End,Automated Scanner,2024-01-14 17:06:42
+DEF-000870,HT-20240319-1287,Lamination,Moderate,Right Edge,X-Ray,2024-04-04 23:15:29
+DEF-000871,HT-20241217-1572,Decarburization,Major,Bottom Surface,Visual,2024-06-15 10:47:40
+DEF-000872,HT-20240210-1375,Lamination,Minor,Center,Automated Scanner,2024-05-17 14:53:13
+DEF-000873,HT-20240722-1783,Scale,Major,Head End,Ultrasonic,2024-01-21 19:43:38
+DEF-000874,HT-20240404-1218,Segregation,Critical,Center,X-Ray,2024-05-06 01:24:20
+DEF-000875,HT-20240519-1394,Inclusion,Major,Head End,Visual,2024-07-28 20:38:26
+DEF-000876,HT-20240925-1950,Segregation,Major,Bottom Surface,X-Ray,2024-12-03 04:25:21
+DEF-000877,HT-20240217-1041,Lamination,Major,Top Surface,X-Ray,2024-05-09 00:31:22
+DEF-000878,HT-20240416-0735,Edge Crack,Major,Tail End,X-Ray,2024-08-30 03:59:52
+DEF-000879,HT-20240319-1890,Inclusion,Critical,Cross Section,Magnetic Particle,2024-01-11 16:19:12
+DEF-000880,HT-20240724-0402,Scale,Moderate,Cross Section  ,Magnetic Particle,2024-11-12 17:29:49
+DEF-000881,HT-20240718-0920,Edge Crack,Major,Left Edge,Visual,2024-04-30 05:13:00
+DEF-000882,HT-20240330-1822,Decarburization,Minor,Left Edge,Magnetic Particle,2024-08-01 15:02:10
+DEF-000883,HT-20240328-1194,Inclusion,Critical,Top Surface,Automated Scanner,2024-01-06 19:04:44
+DEF-000884,HT-20241109-1698,Decarburization,Minor,Left Edge  ,Magnetic Particle,2024-06-03 03:58:26
+DEF-000885,HT-20240902-0228,POROSITY,Critical,Center,Automated Scanner,2024-08-22 16:06:33
+DEF-000886,HT-20240407-1161,Scale,Moderate,Center,Visual,2024-03-28 10:13:45
+DEF-000887,HT-20240626-1048,Segregation,Major,Right Edge,Magnetic Particle,2024-02-02 12:19:46
+DEF-000888,HT-20240405-1437,Lamination,Major,Head End,X-Ray,2024-04-04 02:08:09
+DEF-000889,HT-20240122-0081,Surface Crack,Minor,Top Surface,Visual,2024-01-16 12:39:18
+DEF-000890,HT-99990101-9132,Lamination,Minor,Head End,Automated Scanner,2024-12-29 07:45:39
+DEF-000891,HT-20240104-1288,Porosity,Moderate,Center,Ultrasonic,2024-06-06 15:29:24
+DEF-000892,HT-20240214-0165,Surface Crack,Critical,Left Edge,Automated Scanner,2024-04-03 16:30:00
+DEF-000893,HT-20240717-1142,Porosity,Minor,Head End,Magnetic Particle,2024-02-05 23:19:53
+DEF-000894,HT-20240414-0970,Edge Crack,Moderate,Tail End,Ultrasonic,2024-06-06 22:02:20
+DEF-000895,HT-20241026-0823,Decarburization,Major,Bottom Surface,Visual,2024-03-24 03:13:13
+DEF-000896,HT-20240210-1591,Scale,Major,Top Surface,Visual,2024-03-26 04:58:03
+DEF-000897,HT-20240211-0916,Inclusion,Moderate,Bottom Surface,Magnetic Particle,2024-05-07 14:38:00
+DEF-000898,HT-20240222-1016,Inclusion,Major,Right Edge,Magnetic Particle,2024-01-26 18:33:06
+DEF-000899,HT-20240708-1765,Inclusion,CRITICAL,Center,Visual,2024-07-14 12:54:32
+DEF-000900,HT-20240325-1913,Porosity,Moderate,Left Edge,X-Ray,2024-03-01 13:47:56
+DEF-000901,HT-20241210-1377,Segregation,Major,Top Surface,Magnetic Particle,2024-06-11 06:37:06
+DEF-000902,HT-20240721-1605,Segregation,Critical,Top Surface,Visual,2024-01-22 00:13:11
+DEF-000903,HT-20240918-1476,Segregation,Minor,Right Edge,Ultrasonic,2024-06-24 17:03:10
+DEF-000904,HT-20240809-1430,Inclusion,Moderate,Center,Automated Scanner,2024-12-21 11:53:09
+DEF-000905,HT-20240913-0340,Scale,CRITICAL,Top Surface,Ultrasonic,2024-04-26 11:50:58
+DEF-000906,HT-20240207-1973,Edge Crack,Moderate,Cross Section,Ultrasonic,2024-08-24 21:27:40
+DEF-000907,HT-20240905-0294,Decarburization,Moderate,Center,Ultrasonic,2024-06-04 21:13:25
+DEF-000908,HT-20240429-0491,Edge Crack,Moderate,Tail End,Magnetic Particle,2024-10-22 15:41:20
+DEF-000909,HT-20240604-0625,Lamination,Moderate,Tail End,Automated Scanner,2024-06-28 18:15:53
+DEF-000910,HT-20241224-1056,Surface Crack,Minor,Tail End,X-Ray,2024-06-17 03:46:13
+DEF-000911,HT-20240210-0530,Inclusion,Minor,Top Surface,X-Ray,2024-02-18 07:28:19
+DEF-000912,HT-20241115-0219,Lamination,Moderate,Cross Section,Automated Scanner,2024-08-03 12:31:59
+DEF-000913,HT-20240924-1313,Scale,Critical,Top Surface,X-Ray,2024-11-08 11:30:19
+DEF-000914,HT-20240908-0806,Lamination,Critical,Center,Magnetic Particle,2024-04-09 07:14:18
+DEF-000915,HT-20240827-0449,Scale,Moderate,Left Edge,Visual,2024-10-30 03:38:21
+DEF-000916,HT-20240729-1481,Lamination,Critical,Tail End,X-Ray,2024-04-15 09:23:44
+DEF-000917,HT-20240715-1549,Edge Crack,Minor,Left Edge  ,Automated Scanner,2024-01-01 08:43:44
+DEF-000918,HT-20240725-1741,decarburization,Minor,Center  ,Automated Scanner,2024-02-11 19:22:32
+DEF-000919,HT-20240816-0230,Porosity,Major,Top Surface,X-Ray,2024-06-17 20:56:29
+DEF-000920,HT-20240627-1500,Edge Crack,Minor,Tail End,Visual,2024-07-30 19:16:23
+DEF-000921,HT-20240712-1202,Decarburization,Critical,Center,X-Ray,2024-12-17 15:18:38
+DEF-000922,HT-20240623-0324,inclusion,Critical,Top Surface,Automated Scanner,2024-07-10 06:34:27
+DEF-000923,HT-20241204-0010,Scale,Major,Left Edge,Magnetic Particle,2024-11-08 15:02:08
+DEF-000924,HT-20240109-1013,Decarburization,Major,Head End,Visual,2024-04-13 20:22:19
+DEF-000925,HT-20240101-1145,Decarburization,Minor,Cross Section,Automated Scanner,2024-12-16 02:39:26
+DEF-000926,HT-20240325-0737,Decarburization,Major,Left Edge,Automated Scanner,2024-11-16 05:09:30
+DEF-000927,HT-20240923-1735,Decarburization,Minor,Right Edge,X-Ray,2024-11-27 08:02:29
+DEF-000928,HT-20240828-0242,Scale,Critical,Left Edge,Visual,2024-11-26 21:25:29
+DEF-000929,HT-20240728-1294,Lamination,Moderate,Bottom Surface,Magnetic Particle,2024-04-19 11:41:15
+DEF-000930,HT-20241021-0213,Porosity,Major,Bottom Surface,Magnetic Particle,2024-06-24 18:25:01
+DEF-000931,HT-20241029-0939,Scale,Minor,Bottom Surface,Ultrasonic,2024-12-11 06:49:29
+DEF-000932,HT-20240315-1933,Segregation,Critical,Head End,X-Ray,2024-09-11 05:07:50
+DEF-000933,HT-20240205-1178,Segregation,Major,Tail End,X-Ray,2024-08-03 17:05:42
+DEF-000934,HT-20240723-0455,Porosity,Critical,Left Edge,Automated Scanner,2024-03-30 08:18:23
+DEF-000935,HT-20240215-0786,Decarburization,Minor,Tail End,Magnetic Particle,2024-09-17 02:38:58
+DEF-000936,HT-20241107-0952,Decarburization,minor,Center,Magnetic Particle,2024-11-05 03:23:50
+DEF-000937,HT-20240426-0641,Lamination,Critical,Tail End,Magnetic Particle,2024-03-06 05:02:23
+DEF-000938,HT-20240122-1424,Lamination,Critical,Cross Section,Ultrasonic,2024-10-25 18:36:05
+DEF-000939,HT-20241113-0866,Decarburization,CRITICAL,Bottom Surface,Magnetic Particle,2024-05-17 18:39:56
+DEF-000940,HT-20240630-1930,Inclusion,Minor,Right Edge,Automated Scanner,2024-12-19 17:34:44
+DEF-000941,HT-20241103-0564,Surface Crack,Major,Cross Section,X-Ray,2024-11-17 07:29:42
+DEF-000942,HT-20241105-0749,Scale,Moderate,Center,Magnetic Particle,2024-08-03 01:42:00
+DEF-000943,HT-20241106-1061,Edge Crack,Minor,Right Edge,Automated Scanner,2024-02-16 16:30:21
+DEF-000944,HT-20240926-1622,Surface Crack,Moderate,Tail End,Automated Scanner,2024-03-31 08:12:57
+DEF-000945,HT-20241028-1688,Segregation,Moderate,Head End,X-Ray,2024-02-14 14:44:41
+DEF-000946,HT-20240830-1027,Inclusion,Minor,Tail End,Visual,2024-08-20 04:08:15
+DEF-000947,HT-20241119-1274,Lamination,Critical,Top Surface,Visual,2024-01-26 06:30:52
+DEF-000948,HT-20240928-1778,Edge Crack,Minor,Cross Section,X-Ray,2024-05-30 18:03:42
+DEF-000949,HT-20240627-0632,Scale,Moderate,Tail End,Automated Scanner,2024-06-16 18:27:56
+DEF-000950,HT-20240706-0350,Porosity,Moderate,Tail End  ,Automated Scanner,2024-04-26 11:49:58
+DEF-000951,HT-20240418-0069,Scale,Critical,Cross Section,X-Ray,2024-03-07 08:58:24
+DEF-000952,HT-20240415-1283,Edge Crack,major,Cross Section  ,Ultrasonic,2024-09-26 05:45:51
+DEF-000953,HT-20240307-0420,Lamination,Moderate,Head End,X-Ray,2024-04-19 12:01:28
+DEF-000954,HT-20240303-0403,Segregation,Critical,Bottom Surface,Visual,2024-07-24 08:52:36
+DEF-000955,HT-20240113-0349,Scale,Critical,Tail End,Visual,2024-09-20 03:31:01
+DEF-000956,HT-20240406-1829,Decarburization,Moderate,Right Edge,X-Ray,2024-06-07 06:11:33
+DEF-000957,HT-20240721-1028,Surface Crack,Major,Center,Automated Scanner,2024-03-04 19:49:56
+DEF-000958,HT-20240102-1581,Edge Crack,Minor,Right Edge,Automated Scanner,2024-01-16 04:37:51
+DEF-000959,HT-20240125-0280,Lamination,Moderate,Center,Magnetic Particle,2024-03-14 14:32:40
+DEF-000960,HT-20240707-1833,Porosity,Minor,Cross Section,Visual,2024-02-28 19:03:48
+DEF-000961,HT-20240301-0347,Segregation,Critical,Bottom Surface,Visual,2024-02-22 05:35:44
+DEF-000962,HT-20240310-1728,Edge Crack,Major,Left Edge,Visual,2024-09-05 14:01:19
+DEF-000963,HT-20241018-1314,Segregation,Moderate,Center,Automated Scanner,2024-06-12 02:59:37
+DEF-000964,HT-20240819-1281,Segregation,Moderate,Cross Section,Magnetic Particle,2024-12-13 06:01:40
+DEF-000965,HT-20241126-0506,Decarburization,Moderate,Bottom Surface,Ultrasonic,2024-10-20 13:25:35
+DEF-000966,HT-20241013-0466,Lamination,Minor,Head End,X-Ray,2024-05-28 03:29:20
+DEF-000967,HT-20240102-1581,Edge Crack,Moderate,Bottom Surface,Visual,2024-07-08 14:57:12
+DEF-000968,HT-20241118-0096,Scale,Critical,Tail End,Automated Scanner,2024-05-21 11:41:32
+DEF-000969,HT-20240718-0920,Lamination,Minor,Bottom Surface,X-Ray,2024-09-23 00:05:12
+DEF-000970,HT-20241222-1297,SEGREGATION,Major,Left Edge,Visual,2024-06-30 03:07:59
+DEF-000971,HT-20240625-1859,Surface Crack,Major,Top Surface,Ultrasonic,2024-01-06 15:42:05
+DEF-000972,HT-20241104-1848,Decarburization,Critical,Tail End,Automated Scanner,2024-12-12 02:52:22
+DEF-000973,HT-20240514-0151,Decarburization,Moderate,Head End,Visual,2024-11-30 14:43:01
+DEF-000974,HT-20240703-0883,Decarburization,Major,Left Edge,Visual,2024-08-15 15:20:42
+DEF-000975,HT-20240501-0334,Decarburization,Major,Left Edge,X-Ray,2024-09-17 06:59:43
+DEF-000976,HT-20240123-1654,Edge Crack,Moderate,Right Edge,Automated Scanner,2024-12-23 18:49:25
+DEF-000977,HT-20240708-1615,Inclusion,Critical,Center  ,Automated Scanner,2024-02-27 07:16:10
+DEF-000978,HT-20241007-1253,Scale,Moderate,Top Surface,Magnetic Particle,2024-08-11 09:16:26
+DEF-000979,HT-20240510-0925,Surface Crack,moderate,Left Edge,Ultrasonic,2024-01-08 20:24:09
+DEF-000980,HT-20240718-0868,Segregation,Critical,Bottom Surface,Ultrasonic,2024-03-15 07:51:03
+DEF-000981,HT-20241006-0897,Decarburization,Minor,Center,Automated Scanner,2024-02-21 14:05:51
+DEF-000982,HT-20241030-1360,Inclusion,Critical,Bottom Surface,X-Ray,2024-02-07 11:18:05
+DEF-000983,HT-20240812-0748,Scale,MAJOR,Tail End  ,Ultrasonic,2024-01-19 16:17:34
+DEF-000984,HT-20240906-0078,Edge Crack,Major,Right Edge,Visual,2024-01-28 23:45:31
+DEF-000985,HT-20240110-0728,Surface Crack,Critical,Center,Visual,2024-09-04 08:21:40
+DEF-000986,HT-20240620-1190,Edge Crack,minor,Head End,Magnetic Particle,2024-05-13 22:44:38
+DEF-000987,HT-20241013-0190,Segregation,Critical,Tail End  ,Magnetic Particle,2024-07-10 20:07:50
+DEF-000988,HT-20241110-0394,Scale,Major,Tail End,Magnetic Particle,2024-02-07 08:53:21
+DEF-000989,HT-20241014-1331,Decarburization,MAJOR,Right Edge,Visual,2024-04-03 23:38:20
+DEF-000990,HT-20240302-0186,lamination,Moderate,Cross Section,Automated Scanner,2024-01-11 11:27:40
+DEF-000991,HT-20241013-0466,Segregation,critical,Tail End,Visual,2024-09-28 02:37:18
+DEF-000992,HT-20241119-0853,Inclusion,moderate,Cross Section,Visual,2024-08-19 19:13:21
+DEF-000993,HT-20240317-0244,Porosity,Minor,Cross Section,Visual,2024-06-04 15:58:40
+DEF-000994,HT-20240730-1891,Segregation,Major,Top Surface,Automated Scanner,2024-07-21 15:38:31
+DEF-000995,HT-20240331-1066,Lamination,Moderate,Head End,Automated Scanner,2024-02-19 07:41:32
+DEF-000996,HT-20240515-1380,Lamination,Moderate,Tail End,Magnetic Particle,2024-12-24 07:29:52
+DEF-000997,HT-20240516-1709,Surface Crack,Minor,Top Surface,Visual,2024-02-28 14:09:47
+DEF-000998,HT-20241227-1429,porosity,Minor,Head End,Magnetic Particle,2024-07-29 06:00:57
+DEF-000999,HT-20240907-1423,Decarburization,Critical,Left Edge,Magnetic Particle,2024-03-18 19:45:40
+DEF-001000,HT-20240921-0836,Porosity,Major,Cross Section,X-Ray,2024-02-19 16:20:22
+DEF-001001,HT-20240505-1701,Scale,Moderate,Cross Section,Magnetic Particle,2024-11-26 10:05:17
+DEF-001002,HT-20241015-0821,Surface Crack,Major,Tail End,Automated Scanner,2024-09-20 11:17:39
+DEF-001003,HT-20240812-0748,Inclusion,Critical,Head End,Visual,2024-06-22 08:44:22
+DEF-001004,HT-20240116-1651,Edge Crack,Major,Right Edge,Magnetic Particle,2024-05-12 20:22:06
+DEF-001005,HT-20241023-0990,Inclusion,Moderate,Tail End,Magnetic Particle,2024-06-10 13:18:23
+DEF-001006,HT-20240116-1384,Lamination,Critical,Right Edge,Magnetic Particle,2024-03-25 14:16:09
+DEF-001007,HT-20240815-0756,Segregation,Minor,Top Surface,Visual,2024-06-30 13:12:57
+DEF-001008,HT-20240211-0984,Segregation,Minor,Left Edge,Automated Scanner,2024-03-27 22:56:24
+DEF-001009,HT-20240325-1073,Inclusion,Minor,Tail End,Magnetic Particle,2024-11-29 11:55:34
+DEF-001010,HT-20241214-0618,Inclusion,Moderate,Center,Automated Scanner,2024-11-07 16:10:12
+DEF-001011,HT-20240623-0710,Surface Crack,Moderate,Cross Section,X-Ray,2024-09-01 23:31:59
+DEF-001012,HT-20240612-0648,Surface Crack,Critical,Right Edge  ,Visual,2024-03-22 12:08:10
+DEF-001013,HT-20240711-1870,Lamination,Critical,Left Edge,Ultrasonic,2024-06-23 11:02:39
+DEF-001014,HT-20240303-0279,Lamination,Moderate,Tail End,Automated Scanner,2024-03-29 12:34:03
+DEF-001015,HT-20241220-0593,inclusion,Minor,Cross Section,Automated Scanner,2024-09-21 23:29:39
+DEF-001016,HT-20241119-1721,Surface Crack,Major,Right Edge,Ultrasonic,2024-05-19 04:43:41
+DEF-001017,HT-20240604-1528,Decarburization,CRITICAL,Tail End,Automated Scanner,2024-02-01 22:28:50
+DEF-001018,HT-20241129-0048,Surface Crack,Critical,Left Edge,Magnetic Particle,2024-03-25 10:24:57
+DEF-001019,HT-20240604-1922,Inclusion,Minor,Center,Ultrasonic,2024-02-16 09:38:05
+DEF-001020,HT-20241206-0109,Surface Crack,Major,Top Surface,X-Ray,2024-09-28 22:52:35
+DEF-001021,HT-20240504-1359,Porosity,Moderate,Top Surface,Magnetic Particle,2024-01-09 07:03:08
+DEF-001022,HT-20240602-0954,Lamination,Moderate,Head End,X-Ray,2024-03-01 14:08:01
+DEF-001023,HT-20240729-1631,Decarburization,Minor,Top Surface,Visual,2024-01-09 00:59:01
+DEF-001024,HT-20240928-1486,Scale,Critical,Right Edge,Automated Scanner,2024-07-18 15:06:59
+DEF-001025,HT-20240823-1921,Surface Crack,Major,Bottom Surface,Automated Scanner,2024-06-29 16:05:39
+DEF-001026,HT-20241220-1571,Segregation,Major,Head End,Magnetic Particle,2024-06-25 08:53:54
+DEF-001027,HT-20241006-1391,Inclusion,Major,Right Edge,Automated Scanner,2024-11-23 15:20:11
+DEF-001028,HT-20240316-1039,Segregation,Moderate,Bottom Surface  ,X-Ray,2024-04-13 15:28:34
+DEF-001029,HT-20240817-0035,Edge Crack,Major,Head End,Visual,2024-12-21 16:40:48
+DEF-001030,HT-20240523-1149,Porosity,Major,Top Surface,Automated Scanner,2024-09-25 13:29:25
+DEF-001031,HT-20240623-1953,Inclusion,Moderate,Head End,Magnetic Particle,2024-07-27 14:30:32
+DEF-001032,HT-20240514-1755,Surface Crack,Critical,Right Edge,Magnetic Particle,2024-11-05 17:35:32
+DEF-001033,HT-20240718-0421,Edge Crack,Moderate,Head End,Ultrasonic,2024-03-12 12:46:28
+DEF-001034,HT-20240705-1101,Decarburization,Major,Cross Section,Ultrasonic,2024-05-29 09:53:23
+DEF-001035,HT-20240730-1782,Scale,Critical,Center,Ultrasonic,2024-12-21 10:56:13
+DEF-001036,HT-20241112-0535,Lamination,Moderate,Tail End,Magnetic Particle,2024-06-26 12:42:19
+DEF-001037,HT-20240118-0695,Porosity,Critical,Cross Section,Magnetic Particle,2024-09-14 05:00:50
+DEF-001038,HT-20240116-0372,Porosity,Major,Center,Ultrasonic,2024-05-12 11:23:07
+DEF-001039,HT-20240921-0836,Segregation,Moderate,Head End  ,X-Ray,2024-10-25 13:59:36
+DEF-001040,HT-20240128-1980,Segregation,Major,Left Edge,Visual,2024-04-21 01:58:06
+DEF-001041,HT-20240412-0411,Decarburization,Major,Head End,X-Ray,2024-06-13 02:16:36
+DEF-001042,HT-20241012-0335,Surface Crack,Major,Tail End,Visual,2024-07-15 12:07:40
+DEF-001043,HT-20240921-0992,Scale,Minor,Center,Visual,2024-09-01 16:06:21
+DEF-001044,HT-20240705-0819,Lamination,Moderate,Tail End,Ultrasonic,2024-12-14 04:13:01
+DEF-001045,HT-20240512-1804,scale,Minor,Right Edge,Magnetic Particle,2024-11-12 19:19:01
+DEF-001046,HT-20240229-1365,Scale,Major,Center,Ultrasonic,2024-05-09 13:15:25
+DEF-001047,HT-20240916-0341,Scale,Major,Left Edge,Magnetic Particle,2024-01-21 04:59:04
+DEF-001048,HT-20240322-1893,LAMINATION,Major,Center,Ultrasonic,2024-12-16 22:29:31
+DEF-001049,HT-20240517-0082,Inclusion,Moderate,Head End,X-Ray,2024-01-21 17:42:27
+DEF-001050,HT-20241130-0874,Scale,Minor,Head End,Ultrasonic,2024-05-26 20:00:07
+DEF-001051,HT-20240414-0301,Segregation,MAJOR,Cross Section,Visual,2024-07-26 05:25:46
+DEF-001052,HT-20241206-1228,Surface Crack,Major,Bottom Surface,Magnetic Particle,2024-07-17 21:37:48
+DEF-001053,HT-20240420-0110,Lamination,Minor,Left Edge,Visual,2024-11-10 08:58:15
+DEF-001054,HT-20240317-1309,Inclusion,Critical,Cross Section,X-Ray,2024-03-27 13:15:12
+DEF-001055,HT-20240413-0023,Inclusion,Moderate,Cross Section,Ultrasonic,2024-10-17 02:58:10
+DEF-001056,HT-20240414-0835,Segregation,Moderate,Right Edge,Ultrasonic,2024-08-02 13:57:42
+DEF-001057,HT-20240518-1725,Porosity,Major,Bottom Surface,X-Ray,2024-01-27 22:57:21
+DEF-001058,HT-20241221-1419,Segregation,Minor,Top Surface,Ultrasonic,2024-04-20 12:56:39
+DEF-001059,HT-20240716-0469,EDGE CRACK,Critical,Center,Automated Scanner,2024-09-15 15:04:37
+DEF-001060,HT-20240415-1224,Lamination,Critical,Bottom Surface,X-Ray,2024-12-10 07:21:33
+DEF-001061,HT-20240317-1815,Scale,Moderate,Bottom Surface,X-Ray,2024-01-13 07:18:07
+DEF-001062,HT-20241014-0479,Segregation,Minor,Left Edge,Magnetic Particle,2024-10-10 19:05:21
+DEF-001063,HT-20241130-0678,Edge Crack,Major,Cross Section,X-Ray,2024-01-12 03:16:23
+DEF-001064,HT-20240412-1306,Edge Crack,Critical,Left Edge  ,X-Ray,2024-08-27 21:08:03
+DEF-001065,HT-20240102-1408,Segregation,Moderate,Right Edge,Automated Scanner,2024-07-21 22:25:11
+DEF-001066,HT-20241211-1802,Surface Crack,Moderate,Center,Magnetic Particle,2024-03-14 14:16:13
+DEF-001067,HT-20241004-0733,Segregation,Minor,Center,Visual,2024-07-28 16:38:35
+DEF-001068,HT-20240831-0850,Inclusion,Critical,Left Edge,Automated Scanner,2024-04-18 21:44:02
+DEF-001069,HT-20240212-0550,Segregation,critical,Head End,X-Ray,2024-10-09 08:09:19
+DEF-001070,HT-20240821-0561,Segregation,Moderate,Cross Section,Visual,2024-08-06 18:03:28
+DEF-001071,HT-20240227-1081,surface crack,Minor,Left Edge,X-Ray,2024-05-01 23:18:51
+DEF-001072,HT-20241110-1290,Surface Crack,critical,Tail End,X-Ray,2024-09-20 15:49:24
+DEF-001073,HT-20240805-0615,Surface Crack,Minor,Left Edge,X-Ray,2024-09-13 14:56:25
+DEF-001074,HT-20241229-1163,Edge Crack,Major,Left Edge,Magnetic Particle,2024-09-24 15:27:37
+DEF-001075,HT-20240611-0732,Segregation,Moderate,Bottom Surface,Magnetic Particle,2024-08-30 05:12:52
+DEF-001076,HT-20240826-0787,Segregation,Minor,Bottom Surface,Magnetic Particle,2024-02-23 14:25:15
+DEF-001077,HT-20240405-0542,Lamination,Minor,Right Edge,Automated Scanner,2024-12-20 06:33:37
+DEF-001078,HT-20240106-1986,Lamination,Moderate,Center,Automated Scanner,2024-05-13 10:00:22
+DEF-001079,HT-20241109-1415,Decarburization,Minor,Bottom Surface,X-Ray,2024-01-23 16:20:52
+DEF-001080,HT-20240312-1948,Surface Crack,Moderate,Head End,Ultrasonic,2024-03-28 10:51:19
+DEF-001081,HT-20241118-1395,Scale,Major,Right Edge,Ultrasonic,2024-04-12 22:25:36
+DEF-001082,HT-20240422-0721,Lamination,Critical,Cross Section,Ultrasonic,2024-08-12 05:32:12
+DEF-001083,HT-20241129-1232,Segregation,CRITICAL,Tail End,Ultrasonic,2024-02-05 02:00:48
+DEF-001084,HT-20241119-0853,Porosity,Moderate,Tail End,Ultrasonic,2024-05-03 16:32:46
+DEF-001085,HT-20240915-1212,Inclusion,Major,Tail End,Magnetic Particle,2024-07-22 03:34:22
+DEF-001086,HT-20241208-1383,Scale,Minor,Tail End,X-Ray,2024-02-27 17:24:26
+DEF-001087,HT-20241002-1963,Lamination,Major,Center,Visual,2024-08-30 10:33:26
+DEF-001088,HT-20240811-1057,Porosity,Minor,Head End  ,Visual,2024-01-31 10:07:14
+DEF-001089,HT-20240630-1773,Scale,CRITICAL,Center,X-Ray,2024-07-28 16:50:08
+DEF-001090,HT-20240718-0868,Inclusion,Minor,Cross Section,X-Ray,2024-02-11 05:14:27
+DEF-001091,HT-20240805-0615,Edge Crack,Minor,Head End,Automated Scanner,2024-09-24 08:47:58
+DEF-001092,HT-20241206-1228,Edge Crack,Moderate,Bottom Surface,Ultrasonic,2024-05-27 19:03:08
+DEF-001093,HT-20241111-1625,Edge Crack,Minor,Right Edge,Visual,2024-03-13 04:01:15
+DEF-001094,HT-20240817-1553,Edge Crack,Moderate,Bottom Surface  ,Visual,2024-04-15 08:14:30
+DEF-001095,HT-20240219-1618,Segregation,Critical,Top Surface,Ultrasonic,2024-08-24 02:53:25
+DEF-001096,HT-99990101-9592,Edge Crack,Critical,Cross Section,Visual,2024-12-14 04:07:22
+DEF-001097,HT-20240630-1083,Inclusion,Major,Tail End,Automated Scanner,2024-11-01 08:25:56
+DEF-001098,HT-20240706-0350,Segregation,MODERATE,Center,Magnetic Particle,2024-01-03 00:51:40
+DEF-001099,HT-20241022-0588,Segregation,Major,Bottom Surface,X-Ray,2024-10-24 15:53:56
+DEF-001100,HT-20240913-1103,Scale,Minor,Center,Automated Scanner,2024-09-16 12:07:09
+DEF-001101,HT-20240301-1580,Edge Crack,Minor,Left Edge,Visual,2024-04-27 13:56:01
+DEF-001102,HT-20241105-0158,Edge Crack,Moderate,Top Surface,X-Ray,2024-02-16 22:08:53
+DEF-001103,HT-20240617-1346,Scale,Major,Right Edge  ,X-Ray,2024-06-07 17:43:07
+DEF-001104,HT-20240328-1200,Edge Crack,Moderate,Center,X-Ray,2024-03-15 01:45:58
+DEF-001105,HT-20240826-0435,Inclusion,Critical,Head End,Automated Scanner,2024-04-09 09:42:20
+DEF-001106,HT-20241223-0775,Decarburization,Critical,Right Edge,Magnetic Particle,2024-01-26 15:14:43
+DEF-001107,HT-20241228-1201,Scale,Critical,Right Edge,Magnetic Particle,2024-01-21 13:48:35
+DEF-001108,HT-20240604-1010,surface crack,Minor,Cross Section,Ultrasonic,2024-03-28 16:23:35
+DEF-001109,HT-20240614-0759,Segregation,Critical,Bottom Surface,Visual,2024-11-11 22:53:22
+DEF-001110,HT-20241223-0775,Surface Crack,Minor,Left Edge,X-Ray,2024-11-07 05:54:01
+DEF-001111,HT-20240414-1820,Scale,Critical,Right Edge,Visual,2024-07-24 22:22:49
+DEF-001112,HT-20241016-1847,Scale,Major,Bottom Surface,Visual,2024-07-03 13:48:31
+DEF-001113,HT-20240807-1785,Edge Crack,MINOR,Top Surface,Automated Scanner,2024-03-01 03:35:31
+DEF-001114,HT-20240621-1513,Segregation,Critical,Bottom Surface,Automated Scanner,2024-03-21 14:14:20
+DEF-001115,HT-20240815-0750,decarburization,Minor,Top Surface,Magnetic Particle,2024-11-20 18:49:53
+DEF-001116,HT-20240919-1697,Edge Crack,Minor,Right Edge,Visual,2024-07-18 17:03:29
+DEF-001117,HT-20240129-1814,Segregation,Critical,Center,X-Ray,2024-05-06 11:09:54
+DEF-001118,HT-20240821-0464,Decarburization,Minor,Center  ,Magnetic Particle,2024-01-16 02:56:28
+DEF-001119,HT-20240616-1277,SCALE,Critical,Center,Visual,2024-08-17 02:31:56
+DEF-001120,HT-20240411-1564,Lamination,Major,Head End,Ultrasonic,2024-09-19 01:33:54
+DEF-001121,HT-20240306-1806,Segregation,Moderate,Head End,X-Ray,2024-12-18 17:44:54
+DEF-001122,HT-20240808-1526,Surface Crack,Minor,Center,Magnetic Particle,2024-03-31 15:27:51
+DEF-001123,HT-20240125-0155,Surface Crack,Critical,Cross Section,Ultrasonic,2024-03-26 08:12:15
+DEF-001124,HT-20240606-1469,Edge Crack,Critical,Head End,X-Ray,2024-10-13 21:37:12
+DEF-001125,HT-20240129-0450,Surface Crack,Minor,Right Edge,Magnetic Particle,2024-04-19 15:25:00
+DEF-001126,HT-20240714-1466,Scale,Major,Center,Magnetic Particle,2024-12-07 23:22:08
+DEF-001127,HT-20240819-1281,Scale,Critical,Center,Magnetic Particle,2024-10-29 12:10:26
+DEF-001128,HT-20240720-0121,Surface Crack,Minor,Bottom Surface,Automated Scanner,2024-09-01 03:53:38
+DEF-001129,HT-20240615-1784,Decarburization,Moderate,Bottom Surface,X-Ray,2024-07-01 19:48:44
+DEF-001130,HT-20240121-1875,Decarburization,Moderate,Top Surface,Magnetic Particle,2024-12-21 16:55:10
+DEF-001131,HT-20240922-1904,Scale,Minor,Left Edge,Automated Scanner,2024-06-11 17:43:06
+DEF-001132,HT-20240729-0859,Inclusion,major,Center,Automated Scanner,2024-07-05 22:33:34
+DEF-001133,HT-20241209-0108,Edge Crack,Critical,Top Surface  ,Visual,2024-03-26 06:40:47
+DEF-001134,HT-20240309-0359,Edge Crack,Minor,Left Edge,X-Ray,2024-07-24 01:45:21
+DEF-001135,HT-20240822-1788,Edge Crack,Moderate,Bottom Surface,Automated Scanner,2024-04-13 06:52:33
+DEF-001136,HT-20240125-1774,Surface Crack,Moderate,Right Edge,X-Ray,2024-01-23 02:28:51
+DEF-001137,HT-20241126-0506,Decarburization,Minor,Bottom Surface,X-Ray,2024-01-06 11:46:44
+DEF-001138,HT-20240822-1788,Porosity,Minor,Top Surface,Ultrasonic,2024-11-07 06:50:12
+DEF-001139,HT-20240114-0187,Decarburization,Critical,Bottom Surface,Automated Scanner,2024-09-29 22:40:18
+DEF-001140,HT-20240504-0767,Decarburization,Moderate,Top Surface,Visual,2024-10-12 04:16:49
+DEF-001141,HT-20241203-0813,Decarburization,Minor,Head End,X-Ray,2024-10-10 15:37:25
+DEF-001142,HT-20240629-1071,Surface Crack,Critical,Tail End  ,Ultrasonic,2024-07-12 11:35:28
+DEF-001143,HT-20241220-0973,Lamination,Moderate,Right Edge  ,Automated Scanner,2024-03-27 02:25:34
+DEF-001144,HT-20240816-0373,Lamination,Major,Tail End,Automated Scanner,2024-04-03 11:01:24
+DEF-001145,HT-20240328-1200,Inclusion,Minor,Center,Ultrasonic,2024-12-21 17:26:13
+DEF-001146,HT-20240722-1783,Porosity,Minor,Head End,Automated Scanner,2024-05-01 17:14:56
+DEF-001147,HT-20240615-1784,Decarburization,Critical,Right Edge,Visual,2024-07-06 20:48:22
+DEF-001148,HT-20240731-0907,Scale,Critical,Left Edge,Visual,2024-03-30 10:11:20
+DEF-001149,HT-20240825-1347,Inclusion,Major,Head End,Visual,2024-06-29 10:06:09
+DEF-001150,HT-20241202-1819,Porosity,Minor,Center,X-Ray,2024-06-28 07:41:39
+DEF-001151,HT-20240210-0482,Segregation,MODERATE,Bottom Surface,X-Ray,2024-12-02 22:39:54
+DEF-001152,HT-20240922-1904,Decarburization,Major,Center,Ultrasonic,2024-08-21 04:45:35
+DEF-001153,HT-20240608-1307,Decarburization,Critical,Head End,X-Ray,2024-08-14 09:03:17
+DEF-001154,HT-20240216-1105,Inclusion,Critical,Bottom Surface,Automated Scanner,2024-09-12 21:52:48
+DEF-001155,HT-20240708-0270,Segregation,Critical,Top Surface,X-Ray,2024-04-23 10:24:44
+DEF-001156,HT-20240517-0200,SEGREGATION,Moderate,Top Surface,Magnetic Particle,2024-10-02 18:08:01
+DEF-001157,HT-20241229-1163,Scale,Minor,Center,Visual,2024-10-13 07:01:05
+DEF-001158,HT-20241010-1720,Surface Crack,Major,Tail End  ,Visual,2024-11-25 15:25:50
+DEF-001159,HT-20240814-0119,Scale,Moderate,Cross Section,X-Ray,2024-03-04 12:55:52
+DEF-001160,HT-20240214-0165,Edge Crack,Moderate,Right Edge,Visual,2024-07-10 05:25:46
+DEF-001161,HT-20240811-0239,Inclusion,Moderate,Cross Section,X-Ray,2024-02-02 05:05:37
+DEF-001162,HT-20240504-0560,Segregation,Major,Head End,Visual,2024-11-19 05:03:41
+DEF-001163,HT-20241029-1695,Edge Crack,Minor,Center,Visual,2024-11-26 06:04:19
+DEF-001164,HT-20240504-1882,Edge Crack,Critical,Right Edge,Automated Scanner,2024-08-21 12:36:37
+DEF-001165,HT-20240226-1887,lamination,Major,Tail End,Automated Scanner,2024-06-15 22:15:20
+DEF-001166,HT-20241012-0629,SCALE,Major,Head End,Visual,2024-03-16 07:37:04
+DEF-001167,HT-20240611-0609,Scale,Moderate,Top Surface,X-Ray,2024-05-14 12:22:24
+DEF-001168,HT-20240812-1127,Surface Crack,Major,Bottom Surface,Ultrasonic,2024-02-22 07:47:26
+DEF-001169,HT-20241113-0866,Scale,Minor,Center,Ultrasonic,2024-03-28 04:38:05
+DEF-001170,HT-20241108-0633,Decarburization,Moderate,Cross Section,Visual,2024-09-30 07:36:10
+DEF-001171,HT-20241017-0027,Surface Crack,Major,Bottom Surface,Magnetic Particle,2024-07-25 04:13:54
+DEF-001172,HT-20240623-1681,Surface Crack,Critical,Tail End,Magnetic Particle,2024-10-09 12:35:13
+DEF-001173,HT-99990101-9299,Decarburization,Moderate,Left Edge,X-Ray,2024-10-17 01:49:49
+DEF-001174,HT-20240403-1764,Decarburization,Critical,Center,Automated Scanner,2024-09-18 07:20:40
+DEF-001175,HT-20240117-0878,Surface Crack,Minor,Left Edge,X-Ray,2024-01-14 03:41:36
+DEF-001176,HT-20240128-0872,Scale,Minor,Bottom Surface,X-Ray,2024-09-09 17:12:27
+DEF-001177,HT-20241130-0013,Porosity,Critical,Center,X-Ray,2024-01-24 20:35:09
+DEF-001178,HT-20240808-1487,Edge Crack,Moderate,Tail End,Visual,2024-04-08 21:31:04
+DEF-001179,HT-20240116-0620,Inclusion,Minor,Center,X-Ray,2024-06-16 23:13:42
+DEF-001180,HT-20240715-1269,Scale,Moderate,Cross Section,Ultrasonic,2024-10-08 17:20:59
+DEF-001181,HT-20240330-1828,Segregation,Minor,Tail End,Magnetic Particle,2024-08-09 03:33:45
+DEF-001182,HT-20240617-1761,Decarburization,Minor,Right Edge,Magnetic Particle,2024-01-13 13:07:05
+DEF-001183,HT-20241112-1775,Inclusion,Minor,Left Edge,Magnetic Particle,2024-08-06 07:56:58
+DEF-001184,HT-20241212-0842,decarburization,Minor,Tail End,Magnetic Particle,2024-03-03 08:37:50
+DEF-001185,HT-20240316-1617,Inclusion,Minor,Bottom Surface,Visual,2024-08-28 13:57:22
+DEF-001186,HT-20240213-0906,Inclusion,Major,Center,X-Ray,2024-04-03 17:29:08
+DEF-001187,HT-20240827-0937,Scale,Minor,Right Edge,Ultrasonic,2024-01-09 18:03:53
+DEF-001188,HT-20240725-0079,Decarburization,Minor,Top Surface,Automated Scanner,2024-01-24 23:41:28
+DEF-001189,HT-20240130-0691,Lamination,Minor,Head End,Magnetic Particle,2024-11-27 13:09:09
+DEF-001190,HT-20240725-0863,Segregation,Critical,Tail End,Ultrasonic,2024-09-11 03:17:16
+DEF-001191,HT-20240912-1442,Segregation,Minor,Right Edge,Ultrasonic,2024-09-16 13:16:22
+DEF-001192,HT-20240621-0803,Porosity,Critical,Head End,Visual,2024-08-27 01:10:22
+DEF-001193,HT-20240225-1491,Inclusion,Critical,Center,X-Ray,2024-11-18 12:53:46
+DEF-001194,HT-20240924-0988,Decarburization,Critical,Head End,Automated Scanner,2024-05-05 05:36:30
+DEF-001195,HT-20240604-0625,Segregation,Critical,Head End,Ultrasonic,2024-05-23 08:47:20
+DEF-001196,HT-20240616-0636,Edge Crack,Moderate,Center,Ultrasonic,2024-05-12 10:49:45
+DEF-001197,HT-20241013-0467,Decarburization,Major,Right Edge,Magnetic Particle,2024-04-01 17:49:53
+DEF-001198,HT-20240307-1043,Lamination,Critical,Bottom Surface,Automated Scanner,2024-01-22 04:09:21
+DEF-001199,HT-20240415-1224,Edge Crack,Critical,Cross Section,Automated Scanner,2024-04-14 17:51:53

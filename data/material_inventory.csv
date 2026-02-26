@@ -1,0 +1,501 @@
+material_id,material_type,quantity_kg,supplier,received_date,lot_number,grade,cost_per_kg
+MAT-00000,Iron Ore,63963.4,Atlantic Raw Materials,2024-06-27,LOT-87178,17-4PH,17.66
+MAT-00001,Scrap Metal,17614.8,Great Lakes Scrap Co.,2024-02-26,LOT-59369,N/A,2.96
+MAT-00002,Coke,58515.9,Global Metals Inc.,2024-05-13,LOT-92871,430,22.61
+MAT-00003,Alloy - Chromium,80429.4,Summit Mining Co.,07/05/2024,LOT-10122,1018,17.5
+MAT-00004,Limestone,74969.5,Summit Mining Co.,2024-11-10,LOT-15772,Industrial,21.4
+MAT-00005,Scrap Metal,18733.8,Global Metals Inc.,2024-09-27,LOT-56395,410,4.22
+MAT-00006,Ferrosilicon,93129.6,Pacific Steel Supply,2024-08-24,LOT-71166,A36,13.95
+MAT-00007,Alloy - Chromium,13688.1,Summit Mining Co.,2024-09-06,LOT-67354,N/A,12.77
+MAT-00008,Limestone,59312.7,Rio Ferro Ltd.,2024-08-12,LOT-10991,N/A,16.94
+MAT-00009,Alloy - Nickel,29694.0,Global Metals Inc.,2024-01-02,LOT-92876,17-4PH,12.09
+MAT-00010,Alloy - Molybdenum,20014.9,Summit Mining Co.,2024-02-14,LOT-30566,410,19.61
+MAT-00011,Iron Ore,83512.1,Nordic Minerals AB,2024-10-22,LOT-42210,420,1.66
+MAT-00012,Limestone,71681.7,Rio Ferro Ltd.  ,2024-05-25,LOT-84752,Industrial,17.57
+MAT-00013,Aluminum Wire,8283.2,Summit Mining Co.,2024-09-01,LOT-45376,316L,1.17
+MAT-00014,Limestone,28681.0,Atlantic Raw Materials,2024-03-07,LOT-20989,1018,22.28
+MAT-00015,Coke,88873.3,Great Lakes Scrap Co.,2024-09-24,LOT-28703,4140,13.88
+MAT-00016,Aluminum Wire,91203.6,Midwest Alloys Corp.,2024-01-27,LOT-21093,2205,13.36
+MAT-00017,Alloy - Nickel,63061.6,Great Lakes Scrap Co.,2024-06-01,LOT-18468,A36,23.64
+MAT-00018,Alloy - Chromium,41375.4,Atlantic Raw Materials,2024-10-22,LOT-90753,410,8.29
+MAT-00019,Alloy - Molybdenum,63722.8,Atlantic Raw Materials,2024-12-25,LOT-76623,410,11.47
+MAT-00020,Scrap Metal,25756.8,Great Lakes Scrap Co.,2024-08-30,LOT-27432,1018,18.16
+MAT-00021,Coke,49358.4,Nordic Minerals AB,2024-11-01,LOT-45812,A36,1.64
+MAT-00022,Aluminum Wire,87299.5,Midwest Alloys Corp.,2024-10-10,LOT-79454,410,10.58
+MAT-00023,Aluminum Wire,23147.7,Atlantic Raw Materials,2024-02-15,LOT-60940,410,15.31
+MAT-00024,Iron Ore,48594.4,Nordic Minerals AB,2024-12-19,LOT-12917,420,9.52
+MAT-00025,Limestone,59978.3,Nordic Minerals AB,2024-02-16,LOT-43455,A36,11.74
+MAT-00026,Limestone,39290.1,Summit Mining Co.,2024-05-02,LOT-19370,A36,10.03
+MAT-00027,Coke,13228.1,Global Metals Inc.  ,2024-11-22,LOT-48968,304L,12.1
+MAT-00028,Limestone,88819.8,Summit Mining Co.,2024-08-04,LOT-15056,2205,2.12
+MAT-00029,Alloy - Chromium,46455.5,Midwest Alloys Corp.,2024-06-16,LOT-80616,4140,7.52
+MAT-00030,Coke,31161.3,Rio Ferro Ltd.,2024-11-20,LOT-24787,420,6.21
+MAT-00031,Alloy - Manganese,89242.8,Great Lakes Scrap Co.,2024-11-16,LOT-69101,4140,6.29
+MAT-00032,Iron Ore,79624.5,Great Lakes Scrap Co.,2024-06-08,LOT-91567,430,9.55
+MAT-00033,Alloy - Chromium,15913.9,Pacific Steel Supply,2024-12-08,LOT-53709,N/A,20.46
+MAT-00034,Alloy - Manganese,73450.5,Midwest Alloys Corp.,2024-01-11,LOT-32546,1018,5.7
+MAT-00035,Limestone,25595.1,Midwest Alloys Corp.  ,2024-03-15,LOT-62378,4140,13.89
+MAT-00036,Iron Ore,95876.4,Pacific Steel Supply,2024-10-26,LOT-34578,1018,3.66
+MAT-00037,Alloy - Molybdenum,82657.7,Nordic Minerals AB,2024-08-24,LOT-27499,Industrial,19.48
+MAT-00038,Iron Ore,12486.9,Great Lakes Scrap Co.,2024-01-30,LOT-75501,A36,5.73
+MAT-00039,Alloy - Nickel,1386.1,Great Lakes Scrap Co.,2024-05-03,LOT-28249,1018,24.04
+MAT-00040,Alloy - Manganese,49848.0,Rio Ferro Ltd.,2024-01-23,LOT-26504,304L,15.41
+MAT-00041,Alloy - Chromium,28598.0,Global Metals Inc.,2024-08-30,LOT-49492,420,20.55
+MAT-00042,Aluminum Wire,34902.3,Summit Mining Co.,2024-10-04,LOT-21380,4140,
+MAT-00043,Iron Ore,17581.1,Atlantic Raw Materials,2024-12-21,LOT-88866,1018,10.23
+MAT-00044,Alloy - Nickel,36923.5,Atlantic Raw Materials,2024-12-02,LOT-35069,Industrial,22.89
+MAT-00045,Limestone,82642.2,Midwest Alloys Corp.,2024-05-23,LOT-22015,4140,0.82
+MAT-00046,Alloy - Nickel,38395.0,Great Lakes Scrap Co.,2024-05-20,LOT-48955,420,10.31
+MAT-00047,Limestone,1597.6,Rio Ferro Ltd.,2024-10-02,LOT-80370,316L,13.33
+MAT-00048,Ferrosilicon,73380.2,Great Lakes Scrap Co.,2024-11-19,LOT-90623,N/A,2.56
+MAT-00049,Alloy - Nickel,40133.8,Great Lakes Scrap Co.,2024-05-08,LOT-58291,17-4PH,22.79
+MAT-00050,Alloy - Manganese,60641.4,Global Metals Inc.,2024-06-01,LOT-57033,2205,3.23
+MAT-00051,Aluminum Wire,38080.2,Great Lakes Scrap Co.,2024-12-23,LOT-29899,Industrial,17.39
+MAT-00052,Alloy - Molybdenum,55822.2,Rio Ferro Ltd.,2024-11-01,LOT-49696,1018,5.45
+MAT-00053,Alloy - Molybdenum,36484.8,Nordic Minerals AB,2024-09-16,LOT-57858,430,17.86
+MAT-00054,Alloy - Chromium,12245.5,Rio Ferro Ltd.,2024-08-11,LOT-46891,A36,
+MAT-00055,Iron Ore,52525.3,Global Metals Inc.,2024-07-16,LOT-35946,4140,18.75
+MAT-00056,Alloy - Chromium,93268.2,Midwest Alloys Corp.,2024-12-27,LOT-11155,2205,3.79
+MAT-00057,Aluminum Wire,29865.8,Rio Ferro Ltd.  ,2024-10-18,LOT-59532,430,24.64
+MAT-00058,Coke,31463.9,Pacific Steel Supply,2024-10-17,LOT-73380,1018,10.04
+MAT-00059,Alloy - Molybdenum,29911.0,Great Lakes Scrap Co.,2024-10-04,LOT-96988,1018,16.74
+MAT-00060,Ferrosilicon,93370.6,Pacific Steel Supply,2024-02-18,LOT-71959,1018,4.17
+MAT-00061,Alloy - Nickel,27257.3,Nordic Minerals AB,2024-12-02,LOT-65168,430,15.11
+MAT-00062,Alloy - Nickel,87391.7,Atlantic Raw Materials,2024-08-05,LOT-27816,420,16.52
+MAT-00063,Scrap Metal,49687.1,Global Metals Inc.,2024-08-21,LOT-74102,410,3.5
+MAT-00064,Alloy - Chromium,95687.6,Midwest Alloys Corp.,2024-09-27,LOT-33189,A36,5.37
+MAT-00065,Alloy - Chromium,28556.9,Global Metals Inc.,2024-10-30,LOT-37102,N/A,7.08
+MAT-00066,Alloy - Nickel,72557.0,Rio Ferro Ltd.,2024-01-31,LOT-15348,316L,0.94
+MAT-00067,Coke,19788.7,Midwest Alloys Corp.,2024-02-28,LOT-45792,304L,6.66
+MAT-00068,Limestone,24133.0,Pacific Steel Supply,2024-07-27,LOT-80437,17-4PH,3.15
+MAT-00069,Limestone,37290.7,Pacific Steel Supply,2024-11-22,LOT-77274,Industrial,13.31
+MAT-00070,Alloy - Molybdenum,40748.7,Global Metals Inc.,07/06/2024,LOT-46269,410,22.7
+MAT-00071,Aluminum Wire,70211.2,Midwest Alloys Corp.,2024-05-19,LOT-99220,316L,7.86
+MAT-00072,Limestone,64585.5,Midwest Alloys Corp.,2024-07-06,LOT-70470,420,21.3
+MAT-00073,Aluminum Wire,94837.6,Summit Mining Co.  ,2024-02-24,LOT-90267,17-4PH,21.98
+MAT-00074,Coke,86310.2,Global Metals Inc.,2024-11-27,LOT-97833,1018,22.46
+MAT-00075,Alloy - Chromium,6428.9,Rio Ferro Ltd.  ,2024-01-04,LOT-20183,Industrial,12.5
+MAT-00076,Alloy - Chromium,35268.4,Midwest Alloys Corp.,2024-07-19,LOT-85621,420,11.82
+MAT-00077,Alloy - Molybdenum,45905.7,Nordic Minerals AB,2024-09-28,LOT-20665,4140,11.26
+MAT-00078,Alloy - Manganese,35075.2,Midwest Alloys Corp.,2024-07-07,LOT-23639,304L,
+MAT-00079,Alloy - Nickel,63743.4,Atlantic Raw Materials,2024-05-30,LOT-23613,1018,24.3
+MAT-00080,Scrap Metal,3793.9,Summit Mining Co.,2024-01-18,LOT-28363,17-4PH,16.28
+MAT-00081,Coke,78732.7,Pacific Steel Supply,2024-02-18,LOT-16131,304L,13.2
+MAT-00082,Alloy - Manganese,80072.4,Summit Mining Co.,2024-09-16,LOT-80039,1018,18.34
+MAT-00083,Ferrosilicon,70942.8,Rio Ferro Ltd.,2024-10-28,LOT-45700,420,23.91
+MAT-00084,Aluminum Wire,96760.2,Global Metals Inc.,2024-05-27,LOT-24852,304L,8.9
+MAT-00085,Limestone,38806.5,Midwest Alloys Corp.,2024-03-23,LOT-91220,316L,7.43
+MAT-00086,Scrap Metal,36050.1,Atlantic Raw Materials,2024-08-26,LOT-29072,A36,4.56
+MAT-00087,Scrap Metal,96206.4,Atlantic Raw Materials,2024-06-15,LOT-26570,420,24.12
+MAT-00088,Alloy - Molybdenum,30971.9,Global Metals Inc.,2024-11-19,LOT-41481,430,4.41
+MAT-00089,Limestone,94223.3,Rio Ferro Ltd.,2024-05-14,LOT-58411,N/A,13.4
+MAT-00090,Scrap Metal,73047.4,Pacific Steel Supply,04/30/2024,LOT-30964,316L,9.7
+MAT-00091,Ferrosilicon,23868.5,Atlantic Raw Materials,2024-05-24,LOT-59770,Industrial,14.6
+MAT-00092,Alloy - Chromium,79049.7,Nordic Minerals AB,2024-04-08,LOT-74894,420,9.23
+MAT-00093,Limestone,88513.5,Nordic Minerals AB,2024-03-09,LOT-22847,N/A,24.42
+MAT-00094,Alloy - Manganese,4144.0,Midwest Alloys Corp.,12/29/2024,LOT-40909,17-4PH,16.16
+MAT-00095,Alloy - Chromium,92241.6,Rio Ferro Ltd.,2024-02-09,LOT-56009,420,21.79
+MAT-00096,Alloy - Chromium,32168.9,Summit Mining Co.,2024-07-01,LOT-67453,304L,15.05
+MAT-00097,Coke,74827.5,Rio Ferro Ltd.,2024-06-26,LOT-82431,A36,22.54
+MAT-00098,Alloy - Manganese,78493.6,Atlantic Raw Materials,2024-08-24,LOT-18727,A36,21.45
+MAT-00099,Aluminum Wire,60294.9,Midwest Alloys Corp.,2024-11-19,LOT-67798,Industrial,23.37
+MAT-00100,Scrap Metal,40449.9,Nordic Minerals AB,2024-08-12,LOT-64976,316L,10.52
+MAT-00101,Alloy - Manganese,64902.0,Summit Mining Co.,2024-12-02,LOT-91480,A36,19.03
+MAT-00102,Ferrosilicon,91505.7,Atlantic Raw Materials  ,2024-09-18,LOT-72674,316L,22.81
+MAT-00103,Coke,68596.0,Summit Mining Co.,2024-04-05,LOT-67130,420,15.48
+MAT-00104,Alloy - Nickel,5059.2,Midwest Alloys Corp.,2024-01-13,LOT-59097,410,8.81
+MAT-00105,Aluminum Wire,9154.2,Global Metals Inc.,2024-04-20,LOT-57255,316L,17.82
+MAT-00106,Alloy - Chromium,6937.3,Atlantic Raw Materials,2024-10-17,LOT-66793,410,17.3
+MAT-00107,Ferrosilicon,32612.4,Rio Ferro Ltd.  ,2024-05-09,LOT-47693,304L,1.97
+MAT-00108,Limestone,9418.6,Atlantic Raw Materials,2024-03-14,LOT-90408,410,12.05
+MAT-00109,Iron Ore,6155.7,Atlantic Raw Materials,2024-01-09,LOT-57627,Industrial,24.22
+MAT-00110,Alloy - Chromium,89014.4,Pacific Steel Supply,11/19/2024,LOT-26832,420,18.23
+MAT-00111,Alloy - Manganese,4320.9,Midwest Alloys Corp.,2024-07-19,LOT-75734,N/A,13.85
+MAT-00112,Alloy - Molybdenum,50183.4,Summit Mining Co.,2024-09-24,LOT-90249,1018,23.09
+MAT-00113,Alloy - Manganese,49427.8,Nordic Minerals AB,2024-08-09,LOT-93040,A36,23.31
+MAT-00114,Alloy - Manganese,98424.7,Midwest Alloys Corp.,2024-04-25,LOT-66071,17-4PH,22.96
+MAT-00115,Limestone,1916.1,Atlantic Raw Materials,2024-10-30,LOT-81128,Industrial,6.67
+MAT-00116,Alloy - Manganese,31551.2,Atlantic Raw Materials,2024-06-14,LOT-24307,Industrial,16.69
+MAT-00117,Limestone,12008.3,Nordic Minerals AB,2024-07-27,LOT-45232,4140,21.78
+MAT-00118,Alloy - Chromium,49101.7,Midwest Alloys Corp.,2024-02-01,LOT-19067,420,12.72
+MAT-00119,Aluminum Wire,60826.1,Atlantic Raw Materials,2024-07-31,LOT-84903,N/A,11.42
+MAT-00120,Ferrosilicon,77795.2,Pacific Steel Supply,2024-03-27,LOT-76003,2205,16.11
+MAT-00121,Alloy - Chromium,80822.2,Pacific Steel Supply,2024-06-29,LOT-65505,17-4PH,20.37
+MAT-00122,Alloy - Manganese,91709.3,Summit Mining Co.,2024-09-04,LOT-43787,17-4PH,15.62
+MAT-00123,Scrap Metal,10480.6,Atlantic Raw Materials,2024-03-18,LOT-10963,Industrial,11.04
+MAT-00124,Aluminum Wire,99598.7,Midwest Alloys Corp.,2024-05-08,LOT-14932,304L,23.22
+MAT-00125,Ferrosilicon,27057.1,Midwest Alloys Corp.,2024-10-05,LOT-15232,4140,9.94
+MAT-00126,Coke,55715.3,Pacific Steel Supply,2024-07-24,LOT-92029,1018,12.48
+MAT-00127,Iron Ore,66485.3,Summit Mining Co.,2024-07-18,LOT-75138,1018,15.4
+MAT-00128,Alloy - Chromium,19214.1,Nordic Minerals AB,2024-03-27,LOT-46334,1018,7.02
+MAT-00129,Scrap Metal,7192.5,Pacific Steel Supply,2024-09-07,LOT-81810,420,4.81
+MAT-00130,Alloy - Manganese,54369.0,Rio Ferro Ltd.,2024-10-25,LOT-71243,17-4PH,0.89
+MAT-00131,Alloy - Molybdenum,33952.4,Atlantic Raw Materials,2024-08-21,LOT-96803,A36,8.51
+MAT-00132,Coke,21939.4,Summit Mining Co.,2024-12-28,LOT-92122,17-4PH,3.3
+MAT-00133,Scrap Metal,57342.9,Midwest Alloys Corp.,05/03/2024,LOT-20957,A36,22.94
+MAT-00134,Alloy - Molybdenum,1918.5,Global Metals Inc.,2024-10-07,LOT-39394,4140,22.96
+MAT-00135,Alloy - Nickel,66459.0,Nordic Minerals AB,2024-02-15,LOT-63930,430,15.13
+MAT-00136,Ferrosilicon,86247.1,Atlantic Raw Materials,2024-08-21,LOT-78914,1018,24.85
+MAT-00137,Alloy - Molybdenum,1833.5,Nordic Minerals AB,2024-09-02,LOT-22105,4140,19.39
+MAT-00138,Alloy - Chromium,52424.2,Atlantic Raw Materials,2024-05-14,LOT-62704,410,20.22
+MAT-00139,Alloy - Manganese,8989.8,Nordic Minerals AB,2024-12-29,LOT-77776,1018,23.66
+MAT-00140,Alloy - Chromium,77417.5,Atlantic Raw Materials,2024-07-24,LOT-50887,17-4PH,18.0
+MAT-00141,Alloy - Molybdenum,56203.2,Summit Mining Co.,2024-06-15,LOT-72984,430,1.61
+MAT-00142,Aluminum Wire,74395.7,Atlantic Raw Materials,2024-03-31,LOT-44189,410,15.99
+MAT-00143,Alloy - Molybdenum,93076.8,Pacific Steel Supply,2024-05-20,LOT-92988,Industrial,
+MAT-00144,Aluminum Wire,43594.9,Rio Ferro Ltd.,2024-04-12,LOT-95038,N/A,1.89
+MAT-00145,Limestone,96151.6,Global Metals Inc.,2024-10-09,LOT-64013,A36,9.88
+MAT-00146,Scrap Metal,58267.9,Rio Ferro Ltd.  ,2024-07-16,LOT-40715,420,16.31
+MAT-00147,Iron Ore,41929.4,Global Metals Inc.,2024-10-10,LOT-12542,4140,14.87
+MAT-00148,Aluminum Wire,28040.4,Global Metals Inc.,2024-11-03,LOT-97759,N/A,3.75
+MAT-00149,Alloy - Manganese,49114.9,Nordic Minerals AB,2024-12-08,LOT-23016,N/A,5.69
+MAT-00150,Alloy - Manganese,56994.2,Summit Mining Co.,2024-07-30,LOT-77029,316L,18.94
+MAT-00151,Ferrosilicon,84483.3,Summit Mining Co.,2024-04-14,LOT-12155,Industrial,4.59
+MAT-00152,Iron Ore,54295.9,Midwest Alloys Corp.  ,2024-06-01,LOT-24627,A36,6.62
+MAT-00153,Alloy - Molybdenum,22072.1,Global Metals Inc.,2024-01-24,LOT-28922,4140,24.9
+MAT-00154,Iron Ore,23361.5,Summit Mining Co.  ,2024-12-25,LOT-64143,430,11.35
+MAT-00155,Alloy - Molybdenum,84815.0,Pacific Steel Supply,2024-02-03,LOT-59564,420,24.58
+MAT-00156,Iron Ore,27631.0,Atlantic Raw Materials,2024-07-11,LOT-33102,Industrial,3.2
+MAT-00157,Alloy - Chromium,48863.9,Rio Ferro Ltd.,2024-09-19,LOT-92168,430,3.01
+MAT-00158,Ferrosilicon,15734.8,Summit Mining Co.,2024-05-03,LOT-33151,N/A,6.52
+MAT-00159,Scrap Metal,53962.7,Pacific Steel Supply,2024-06-11,LOT-13285,430,10.27
+MAT-00160,Alloy - Nickel,17636.5,Midwest Alloys Corp.,2024-05-06,LOT-86036,304L,10.76
+MAT-00161,Alloy - Nickel,38434.5,Pacific Steel Supply,2024-05-10,LOT-68753,316L,9.3
+MAT-00162,Alloy - Molybdenum,56965.1,Rio Ferro Ltd.,2024-05-05,LOT-54579,420,8.57
+MAT-00163,Ferrosilicon,78272.1,Pacific Steel Supply,2024-10-09,LOT-56459,304L,23.82
+MAT-00164,Ferrosilicon,87068.3,Pacific Steel Supply,2024-02-07,LOT-87629,2205,14.55
+MAT-00165,Iron Ore,41387.0,Summit Mining Co.,2024-06-09,LOT-28914,A36,6.3
+MAT-00166,Iron Ore,77776.5,Pacific Steel Supply,2024-11-01,LOT-49718,Industrial,3.5
+MAT-00167,Alloy - Molybdenum,58767.5,Global Metals Inc.,2024-12-15,LOT-52954,17-4PH,15.93
+MAT-00168,Alloy - Chromium,31512.2,Atlantic Raw Materials,2024-09-03,LOT-50221,Industrial,17.99
+MAT-00169,Alloy - Chromium,73607.1,Atlantic Raw Materials,2024-09-16,LOT-53590,4140,17.81
+MAT-00170,Alloy - Molybdenum,55688.5,Atlantic Raw Materials,2024-05-03,LOT-37814,Industrial,8.04
+MAT-00171,Aluminum Wire,44381.9,Summit Mining Co.,2024-06-10,LOT-71005,420,11.73
+MAT-00172,Iron Ore,93806.5,Rio Ferro Ltd.,2024-11-30,LOT-16632,Industrial,10.65
+MAT-00173,Scrap Metal,72835.1,Pacific Steel Supply,2024-06-11,LOT-79529,430,4.55
+MAT-00174,Alloy - Nickel,89974.2,Great Lakes Scrap Co.,2024-11-17,LOT-35069,316L,11.72
+MAT-00175,Limestone,79651.0,Atlantic Raw Materials,2024-03-18,LOT-82847,A36,7.75
+MAT-00176,Alloy - Manganese,46445.9,Atlantic Raw Materials  ,2024-05-19,LOT-80373,430,16.55
+MAT-00177,Alloy - Manganese,24389.1,Midwest Alloys Corp.,2024-10-10,LOT-21011,410,8.28
+MAT-00178,Alloy - Molybdenum,48877.1,Summit Mining Co.,2024-05-28,LOT-46999,4140,20.14
+MAT-00179,Scrap Metal,7664.3,Great Lakes Scrap Co.,2024-09-06,LOT-55419,410,15.0
+MAT-00180,Iron Ore,2867.3,Pacific Steel Supply,2024-07-18,LOT-15466,4140,5.09
+MAT-00181,Alloy - Molybdenum,51259.5,Summit Mining Co.,2024-11-08,LOT-19680,A36,9.43
+MAT-00182,Alloy - Chromium,12281.7,Great Lakes Scrap Co.,2024-08-10,LOT-78843,420,18.86
+MAT-00183,Aluminum Wire,18960.1,Rio Ferro Ltd.  ,2024-09-01,LOT-97837,1018,14.89
+MAT-00184,Ferrosilicon,86259.2,Midwest Alloys Corp.,2024-11-10,LOT-95749,4140,15.09
+MAT-00185,Iron Ore,96275.2,Pacific Steel Supply,2024-06-07,LOT-60325,410,3.67
+MAT-00186,Alloy - Chromium,76256.4,Rio Ferro Ltd.,2024-05-11,LOT-64438,430,7.64
+MAT-00187,Ferrosilicon,79781.8,Great Lakes Scrap Co.,2024-03-03,LOT-70394,1018,1.1
+MAT-00188,Alloy - Manganese,55059.0,Nordic Minerals AB,2024-02-24,LOT-66600,420,6.03
+MAT-00189,Alloy - Manganese,37337.1,Nordic Minerals AB,2024-03-25,LOT-72449,Industrial,2.99
+MAT-00190,Aluminum Wire,61395.1,Pacific Steel Supply,2024-05-13,LOT-91420,1018,8.85
+MAT-00191,Alloy - Nickel,45966.6,Atlantic Raw Materials,2024-05-27,LOT-24622,4140,5.82
+MAT-00192,Aluminum Wire,74280.6,Midwest Alloys Corp.,2024-06-08,LOT-88217,2205,23.28
+MAT-00193,Limestone,40079.0,Global Metals Inc.,2024-10-06,LOT-26889,17-4PH,2.36
+MAT-00194,Alloy - Manganese,11883.8,Global Metals Inc.,2024-02-18,LOT-98092,1018,1.43
+MAT-00195,Limestone,58758.1,Rio Ferro Ltd.,2024-07-15,LOT-46365,N/A,12.78
+MAT-00196,Alloy - Nickel,98448.7,Atlantic Raw Materials,2024-12-20,LOT-36376,2205,15.22
+MAT-00197,Aluminum Wire,59732.9,Nordic Minerals AB,2024-03-24,LOT-25074,316L,13.26
+MAT-00198,Alloy - Molybdenum,27521.4,Pacific Steel Supply,2024-08-27,LOT-92475,Industrial,13.72
+MAT-00199,Coke,43626.9,Great Lakes Scrap Co.  ,2024-11-19,LOT-49600,A36,2.9
+MAT-00200,Ferrosilicon,79501.5,Great Lakes Scrap Co.,2024-07-05,LOT-70673,Industrial,11.2
+MAT-00201,Alloy - Manganese,9383.1,Global Metals Inc.,2024-12-12,LOT-96145,430,18.93
+MAT-00202,Scrap Metal,43837.6,Summit Mining Co.,2024-08-16,LOT-95289,2205,21.76
+MAT-00203,Alloy - Nickel,78950.8,Nordic Minerals AB,2024-04-19,LOT-91515,A36,7.38
+MAT-00204,Iron Ore,32928.2,Great Lakes Scrap Co.,2024-08-23,LOT-74187,1018,22.92
+MAT-00205,Scrap Metal,1772.7,Global Metals Inc.,2024-01-27,LOT-38293,316L,2.75
+MAT-00206,Alloy - Manganese,97468.8,Atlantic Raw Materials,2024-07-24,LOT-88647,316L,8.9
+MAT-00207,Coke,16099.3,Midwest Alloys Corp.,2024-09-21,LOT-65251,420,13.35
+MAT-00208,Alloy - Manganese,85364.2,Midwest Alloys Corp.,2024-07-18,LOT-15895,420,7.89
+MAT-00209,Limestone,14017.1,Summit Mining Co.,2024-10-15,LOT-23477,4140,13.5
+MAT-00210,Alloy - Molybdenum,54134.7,Summit Mining Co.,2024-11-25,LOT-26510,4140,6.42
+MAT-00211,Alloy - Molybdenum,53654.8,Pacific Steel Supply,2024-11-02,LOT-40521,Industrial,2.1
+MAT-00212,Aluminum Wire,17695.3,Great Lakes Scrap Co.,2024-05-27,LOT-80715,2205,14.04
+MAT-00213,Alloy - Chromium,77375.5,Nordic Minerals AB,2024-07-11,LOT-42983,N/A,18.2
+MAT-00214,Limestone,96950.2,Atlantic Raw Materials,2024-08-05,LOT-66683,316L,22.48
+MAT-00215,Limestone,30714.6,Atlantic Raw Materials,2024-09-20,LOT-32192,N/A,4.17
+MAT-00216,Alloy - Manganese,64983.6,Rio Ferro Ltd.,2024-04-09,LOT-30977,17-4PH,3.41
+MAT-00217,Scrap Metal,53472.9,Midwest Alloys Corp.,2024-12-09,LOT-62068,17-4PH,17.61
+MAT-00218,Coke,49461.5,Global Metals Inc.,07/17/2024,LOT-48668,430,16.08
+MAT-00219,Coke,34147.3,Global Metals Inc.,2024-08-23,LOT-51739,410,19.47
+MAT-00220,Limestone,51751.5,Summit Mining Co.,2024-02-05,LOT-22998,1018,13.69
+MAT-00221,Alloy - Chromium,7015.0,Global Metals Inc.,2024-05-07,LOT-93867,304L,18.3
+MAT-00222,Alloy - Chromium,20430.2,Great Lakes Scrap Co.,2024-02-06,LOT-11345,2205,10.04
+MAT-00223,Aluminum Wire,7696.8,Atlantic Raw Materials,2024-03-30,LOT-83730,4140,12.12
+MAT-00224,Alloy - Chromium,46899.7,Nordic Minerals AB  ,2024-09-30,LOT-55058,Industrial,19.66
+MAT-00225,Alloy - Molybdenum,29937.6,Global Metals Inc.,2024-01-27,LOT-68840,2205,8.62
+MAT-00226,Ferrosilicon,18413.9,Pacific Steel Supply,2024-12-06,LOT-67954,420,20.09
+MAT-00227,Limestone,44973.4,Summit Mining Co.,2024-11-25,LOT-46444,A36,24.44
+MAT-00228,Ferrosilicon,2318.2,Global Metals Inc.,2024-07-17,LOT-46084,420,21.94
+MAT-00229,Alloy - Manganese,96378.5,Nordic Minerals AB,2024-09-29,LOT-45356,316L,16.85
+MAT-00230,Alloy - Nickel,2587.4,Midwest Alloys Corp.,2024-04-12,LOT-57653,316L,10.62
+MAT-00231,Coke,41378.2,Global Metals Inc.,2024-05-17,LOT-43833,4140,22.55
+MAT-00232,Alloy - Chromium,95820.1,Atlantic Raw Materials,2024-05-14,LOT-43652,4140,6.98
+MAT-00233,Coke,12107.3,Rio Ferro Ltd.,2024-05-16,LOT-19033,N/A,4.69
+MAT-00234,Alloy - Nickel,94665.3,Great Lakes Scrap Co.,2024-03-15,LOT-88368,410,24.18
+MAT-00235,Limestone,21504.7,Rio Ferro Ltd.,2024-02-19,LOT-44983,316L,8.92
+MAT-00236,Iron Ore,59348.8,Summit Mining Co.,2024-08-26,LOT-68347,304L,18.47
+MAT-00237,Alloy - Nickel,90724.7,Global Metals Inc.,2024-06-29,LOT-77953,410,7.83
+MAT-00238,Coke,97604.1,Rio Ferro Ltd.,2024-06-24,LOT-90340,N/A,19.73
+MAT-00239,Limestone,75711.9,Pacific Steel Supply,2024-12-24,LOT-91653,2205,7.97
+MAT-00240,Ferrosilicon,82291.4,Midwest Alloys Corp.,2024-08-20,LOT-19406,2205,
+MAT-00241,Alloy - Manganese,3497.5,Global Metals Inc.,2024-09-05,LOT-20328,2205,16.81
+MAT-00242,Coke,42101.8,Atlantic Raw Materials,2024-02-13,LOT-81492,430,8.9
+MAT-00243,Alloy - Chromium,84522.4,Rio Ferro Ltd.,2024-12-13,LOT-37109,4140,6.9
+MAT-00244,Coke,21310.8,Nordic Minerals AB,2024-03-23,LOT-38343,304L,9.07
+MAT-00245,Aluminum Wire,84385.9,Rio Ferro Ltd.,2024-04-14,LOT-25644,430,8.01
+MAT-00246,Limestone,86720.4,Rio Ferro Ltd.,2024-08-29,LOT-99528,430,3.29
+MAT-00247,Scrap Metal,20802.0,Atlantic Raw Materials,2024-12-13,LOT-30015,410,12.06
+MAT-00248,Iron Ore,16641.2,Nordic Minerals AB,2024-08-23,LOT-30744,410,15.8
+MAT-00249,Coke,93735.2,Summit Mining Co.,2024-09-13,LOT-11117,430,24.59
+MAT-00250,Alloy - Nickel,79859.3,Midwest Alloys Corp.,2024-05-05,LOT-20382,4140,18.5
+MAT-00251,Iron Ore,35295.9,Great Lakes Scrap Co.,2024-07-20,LOT-84495,2205,17.08
+MAT-00252,Coke,83619.7,Nordic Minerals AB,2024-12-05,LOT-36032,316L,21.29
+MAT-00253,Iron Ore,37192.1,Nordic Minerals AB,2024-03-12,LOT-96034,A36,23.86
+MAT-00254,Alloy - Manganese,87041.8,Nordic Minerals AB,2024-04-05,LOT-77484,A36,16.2
+MAT-00255,Limestone,93432.4,Global Metals Inc.,2024-06-22,LOT-72597,304L,3.83
+MAT-00256,Scrap Metal,22637.5,Summit Mining Co.,2024-12-02,LOT-25020,N/A,5.93
+MAT-00257,Scrap Metal,21098.8,Pacific Steel Supply,2024-05-06,LOT-97515,A36,2.64
+MAT-00258,Alloy - Molybdenum,81667.3,Pacific Steel Supply,2024-12-16,LOT-14923,304L,10.89
+MAT-00259,Alloy - Chromium,54893.9,Summit Mining Co.,2024-03-16,LOT-33202,420,9.83
+MAT-00260,Alloy - Molybdenum,71581.5,Summit Mining Co.,2024-11-08,LOT-52363,316L,1.33
+MAT-00261,Iron Ore,67113.4,Rio Ferro Ltd.,2024-09-10,LOT-71504,Industrial,12.72
+MAT-00262,Alloy - Molybdenum,37388.9,Atlantic Raw Materials,2024-07-24,LOT-90677,2205,2.99
+MAT-00263,Iron Ore,20234.0,Global Metals Inc.,2024-08-09,LOT-38882,17-4PH,
+MAT-00264,Iron Ore,46750.9,Rio Ferro Ltd.,2024-07-01,LOT-21010,2205,1.37
+MAT-00265,Aluminum Wire,11273.9,Rio Ferro Ltd.,2024-04-01,LOT-48323,A36,
+MAT-00266,Alloy - Manganese,75554.5,Nordic Minerals AB,2024-03-26,LOT-22740,4140,6.71
+MAT-00267,Alloy - Nickel,82037.9,Midwest Alloys Corp.,2024-06-09,LOT-11696,316L,
+MAT-00268,Ferrosilicon,27760.7,Global Metals Inc.,2024-08-20,LOT-18384,N/A,20.51
+MAT-00269,Scrap Metal,98620.7,Rio Ferro Ltd.,2024-02-20,LOT-72073,304L,5.75
+MAT-00270,Aluminum Wire,83631.4,Global Metals Inc.,2024-07-24,LOT-84530,2205,11.61
+MAT-00271,Alloy - Molybdenum,89394.7,Global Metals Inc.,2024-09-22,LOT-58941,A36,11.46
+MAT-00272,Ferrosilicon,33581.3,Nordic Minerals AB,2024-01-25,LOT-53247,430,6.92
+MAT-00273,Alloy - Manganese,35717.9,Summit Mining Co.,2024-02-28,LOT-83688,1018,4.73
+MAT-00274,Scrap Metal,10457.5,Summit Mining Co.  ,2024-10-23,LOT-10018,410,8.25
+MAT-00275,Coke,84989.7,Rio Ferro Ltd.,2024-10-18,LOT-42127,4140,3.53
+MAT-00276,Scrap Metal,72980.3,Rio Ferro Ltd.,2024-12-22,LOT-67580,2205,12.72
+MAT-00277,Limestone,11863.9,Atlantic Raw Materials,2024-11-29,LOT-83395,410,11.29
+MAT-00278,Limestone,95206.6,Global Metals Inc.,2024-02-11,LOT-66755,N/A,18.98
+MAT-00279,Aluminum Wire,55372.6,Summit Mining Co.,04/06/2024,LOT-72897,N/A,4.27
+MAT-00280,Aluminum Wire,92006.4,Global Metals Inc.,2024-10-03,LOT-89441,420,2.13
+MAT-00281,Alloy - Chromium,7075.0,Summit Mining Co.,2024-05-05,LOT-17835,430,8.12
+MAT-00282,Coke,49078.9,Midwest Alloys Corp.,2024-04-23,LOT-62909,N/A,10.74
+MAT-00283,Limestone,51726.4,Rio Ferro Ltd.  ,2024-02-27,LOT-30520,17-4PH,4.89
+MAT-00284,Alloy - Nickel,33289.7,Pacific Steel Supply,2024-02-08,LOT-18944,304L,2.39
+MAT-00285,Coke,72570.8,Great Lakes Scrap Co.,2024-06-08,LOT-38001,410,2.97
+MAT-00286,Ferrosilicon,92322.9,Pacific Steel Supply,2024-05-28,LOT-32121,2205,13.5
+MAT-00287,Alloy - Manganese,53965.6,Summit Mining Co.,2024-01-25,LOT-80473,17-4PH,3.11
+MAT-00288,Iron Ore,20784.8,Great Lakes Scrap Co.,2024-01-11,LOT-50773,2205,9.64
+MAT-00289,Alloy - Manganese,97996.4,Pacific Steel Supply,2024-11-28,LOT-58128,4140,11.76
+MAT-00290,Alloy - Molybdenum,49502.6,Great Lakes Scrap Co.,2024-08-31,LOT-79615,410,24.09
+MAT-00291,Scrap Metal,635.9,Great Lakes Scrap Co.,2024-01-24,LOT-83292,430,11.06
+MAT-00292,Scrap Metal,74739.5,Global Metals Inc.,2024-07-14,LOT-72932,A36,9.08
+MAT-00293,Coke,1000.7,Atlantic Raw Materials,2024-04-10,LOT-19729,304L,10.68
+MAT-00294,Scrap Metal,3991.1,Rio Ferro Ltd.,2024-12-18,LOT-41665,420,12.16
+MAT-00295,Alloy - Chromium,64845.0,Rio Ferro Ltd.,2024-12-18,LOT-15472,17-4PH,5.77
+MAT-00296,Limestone,45202.7,Summit Mining Co.,2024-07-13,LOT-65138,430,4.45
+MAT-00297,Alloy - Manganese,62894.4,Rio Ferro Ltd.,2024-01-21,LOT-79116,430,18.55
+MAT-00298,Iron Ore,18492.6,Great Lakes Scrap Co.,2024-09-03,LOT-77211,4140,10.69
+MAT-00299,Alloy - Nickel,14913.4,Summit Mining Co.,2024-02-18,LOT-35480,2205,20.72
+MAT-00300,Ferrosilicon,76637.0,Great Lakes Scrap Co.,2024-08-28,LOT-43192,A36,1.19
+MAT-00301,Ferrosilicon,34937.9,Great Lakes Scrap Co.,2024-11-27,LOT-37124,1018,12.42
+MAT-00302,Alloy - Nickel,14115.5,Summit Mining Co.,2024-02-13,LOT-32493,430,17.65
+MAT-00303,Limestone,68847.1,Atlantic Raw Materials,2024-04-04,LOT-56799,2205,5.15
+MAT-00304,Alloy - Molybdenum,52148.5,Summit Mining Co.,2024-10-29,LOT-88518,17-4PH,1.85
+MAT-00305,Alloy - Manganese,6720.0,Nordic Minerals AB,2024-02-19,LOT-22407,2205,9.3
+MAT-00306,Coke,24753.4,Rio Ferro Ltd.,2024-01-14,LOT-12784,1018,12.67
+MAT-00307,Scrap Metal,55924.1,Midwest Alloys Corp.  ,2024-07-04,LOT-55296,304L,11.32
+MAT-00308,Alloy - Molybdenum,34470.7,Rio Ferro Ltd.,2024-08-08,LOT-73308,304L,20.19
+MAT-00309,Iron Ore,43708.8,Midwest Alloys Corp.,2024-11-16,LOT-18193,2205,23.24
+MAT-00310,Alloy - Molybdenum,95455.8,Global Metals Inc.,2024-02-29,LOT-70034,2205,18.14
+MAT-00311,Limestone,54139.8,Pacific Steel Supply,2024-05-25,LOT-85434,N/A,19.2
+MAT-00312,Coke,91876.0,Rio Ferro Ltd.,2024-02-11,LOT-67286,316L,21.17
+MAT-00313,Alloy - Nickel,97540.4,Global Metals Inc.,2024-07-08,LOT-36439,N/A,5.81
+MAT-00314,Alloy - Chromium,33277.6,Atlantic Raw Materials,2024-06-15,LOT-88634,4140,19.36
+MAT-00315,Ferrosilicon,22014.6,Pacific Steel Supply,2024-07-22,LOT-43290,17-4PH,9.74
+MAT-00316,Alloy - Chromium,84531.9,Rio Ferro Ltd.,2024-12-10,LOT-25281,N/A,15.92
+MAT-00317,Limestone,93196.3,Atlantic Raw Materials,2024-01-11,LOT-13817,316L,19.64
+MAT-00318,Ferrosilicon,79770.7,Rio Ferro Ltd.,2024-11-24,LOT-95180,316L,4.58
+MAT-00319,Coke,36463.8,Global Metals Inc.,2024-02-18,LOT-69950,17-4PH,3.47
+MAT-00320,Alloy - Chromium,77950.1,Atlantic Raw Materials,2024-10-20,LOT-66178,2205,3.72
+MAT-00321,Aluminum Wire,9806.9,Atlantic Raw Materials,2024-04-29,LOT-84027,304L,10.84
+MAT-00322,Iron Ore,80342.7,Atlantic Raw Materials,2024-07-07,LOT-93010,410,21.77
+MAT-00323,Iron Ore,32888.5,Global Metals Inc.,2024-10-21,LOT-88699,A36,5.39
+MAT-00324,Alloy - Chromium,60907.7,Pacific Steel Supply,03/18/2024,LOT-37567,430,5.15
+MAT-00325,Alloy - Manganese,85754.4,Summit Mining Co.,2024-05-07,LOT-43035,420,24.46
+MAT-00326,Aluminum Wire,96370.0,Global Metals Inc.,2024-05-03,LOT-89641,17-4PH,10.72
+MAT-00327,Limestone,46613.9,Nordic Minerals AB,2024-07-02,LOT-24672,430,15.86
+MAT-00328,Limestone,15339.2,Rio Ferro Ltd.,2024-03-27,LOT-80905,N/A,
+MAT-00329,Alloy - Molybdenum,73618.8,Nordic Minerals AB,2024-05-25,LOT-91091,420,5.37
+MAT-00330,Alloy - Nickel,63432.2,Pacific Steel Supply,2024-02-04,LOT-15664,17-4PH,15.02
+MAT-00331,Ferrosilicon,71713.4,Midwest Alloys Corp.,10/21/2024,LOT-16029,304L,22.69
+MAT-00332,Ferrosilicon,73403.4,Nordic Minerals AB,2024-02-25,LOT-27256,430,16.46
+MAT-00333,Alloy - Molybdenum,36927.0,Midwest Alloys Corp.,2024-08-06,LOT-79070,1018,14.74
+MAT-00334,Coke,58401.5,Summit Mining Co.,2024-04-29,LOT-72455,Industrial,5.95
+MAT-00335,Coke,54900.3,Nordic Minerals AB,2024-10-28,LOT-62299,304L,3.01
+MAT-00336,Alloy - Nickel,4197.8,Pacific Steel Supply,2024-03-22,LOT-20460,410,1.09
+MAT-00337,Aluminum Wire,79040.0,Global Metals Inc.,2024-12-09,LOT-35186,N/A,20.8
+MAT-00338,Ferrosilicon,33387.7,Global Metals Inc.,2024-08-15,LOT-13571,410,8.62
+MAT-00339,Ferrosilicon,16079.5,Atlantic Raw Materials,2024-12-17,LOT-57788,410,21.11
+MAT-00340,Alloy - Nickel,15702.6,Rio Ferro Ltd.,2024-10-07,LOT-80789,316L,8.05
+MAT-00341,Alloy - Chromium,75277.9,Rio Ferro Ltd.,2024-11-04,LOT-33123,1018,11.46
+MAT-00342,Aluminum Wire,96932.7,Great Lakes Scrap Co.,2024-03-23,LOT-59835,2205,9.17
+MAT-00343,Alloy - Nickel,27995.5,Atlantic Raw Materials,2024-12-05,LOT-52672,2205,9.8
+MAT-00344,Limestone,34037.7,Great Lakes Scrap Co.,2024-01-29,LOT-99873,N/A,24.14
+MAT-00345,Coke,21419.5,Atlantic Raw Materials,2024-08-21,LOT-50933,2205,10.62
+MAT-00346,Alloy - Manganese,83669.3,Rio Ferro Ltd.,2024-11-11,LOT-63868,410,22.25
+MAT-00347,Limestone,16034.0,Nordic Minerals AB,2024-06-12,LOT-43227,17-4PH,22.58
+MAT-00348,Alloy - Molybdenum,26191.7,Rio Ferro Ltd.,2024-02-04,LOT-46898,2205,14.15
+MAT-00349,Scrap Metal,35670.5,Rio Ferro Ltd.,2024-05-06,LOT-78026,420,19.17
+MAT-00350,Scrap Metal,78238.4,Atlantic Raw Materials,2024-10-30,LOT-99455,4140,13.73
+MAT-00351,Limestone,80786.7,Global Metals Inc.,2024-06-14,LOT-14619,304L,9.42
+MAT-00352,Ferrosilicon,32789.5,Pacific Steel Supply,2024-10-16,LOT-24905,Industrial,6.55
+MAT-00353,Alloy - Molybdenum,78229.3,Global Metals Inc.,2024-01-03,LOT-96484,304L,7.06
+MAT-00354,Iron Ore,93053.9,Rio Ferro Ltd.,2024-08-30,LOT-28611,A36,13.37
+MAT-00355,Scrap Metal,88318.2,Pacific Steel Supply,2024-06-12,LOT-57378,410,5.16
+MAT-00356,Limestone,96448.7,Nordic Minerals AB,2024-05-06,LOT-94427,2205,4.48
+MAT-00357,Coke,73545.2,Rio Ferro Ltd.,2024-07-24,LOT-54094,420,20.98
+MAT-00358,Aluminum Wire,81608.1,Pacific Steel Supply,2024-11-05,LOT-66322,Industrial,
+MAT-00359,Coke,60738.0,Rio Ferro Ltd.,2024-07-08,LOT-66679,420,24.1
+MAT-00360,Alloy - Chromium,50112.3,Nordic Minerals AB,2024-04-18,LOT-40837,410,10.12
+MAT-00361,Coke,33204.0,Pacific Steel Supply,2024-01-09,LOT-80701,17-4PH,1.73
+MAT-00362,Alloy - Chromium,35657.3,Midwest Alloys Corp.,2024-09-28,LOT-86357,4140,14.37
+MAT-00363,Alloy - Molybdenum,56447.6,Atlantic Raw Materials,2024-06-12,LOT-74370,316L,3.17
+MAT-00364,Scrap Metal,85550.1,Great Lakes Scrap Co.  ,2024-04-24,LOT-95445,410,3.13
+MAT-00365,Alloy - Manganese,35252.4,Global Metals Inc.,2024-12-10,LOT-44309,Industrial,6.41
+MAT-00366,Alloy - Nickel,11680.0,Nordic Minerals AB,2024-07-29,LOT-78765,N/A,12.82
+MAT-00367,Limestone,85411.4,Global Metals Inc.,2024-07-05,LOT-38842,304L,5.63
+MAT-00368,Aluminum Wire,96780.6,Nordic Minerals AB,2024-11-30,LOT-13212,316L,16.97
+MAT-00369,Alloy - Molybdenum,72149.3,Rio Ferro Ltd.,2024-10-31,LOT-24234,1018,18.21
+MAT-00370,Scrap Metal,11642.4,Great Lakes Scrap Co.,2024-05-10,LOT-50763,A36,20.52
+MAT-00371,Alloy - Manganese,21648.1,Pacific Steel Supply,2024-06-09,LOT-88350,420,24.16
+MAT-00372,Alloy - Nickel,71794.0,Atlantic Raw Materials,2024-03-18,LOT-26194,410,5.58
+MAT-00373,Coke,6411.7,Pacific Steel Supply,2024-07-29,LOT-46958,420,11.82
+MAT-00374,Aluminum Wire,74948.4,Nordic Minerals AB,2024-06-02,LOT-90341,2205,11.43
+MAT-00375,Limestone,14983.7,Global Metals Inc.,2024-03-28,LOT-94033,1018,16.32
+MAT-00376,Alloy - Chromium,59494.2,Summit Mining Co.  ,2024-06-30,LOT-40064,410,5.42
+MAT-00377,Alloy - Manganese,83382.5,Rio Ferro Ltd.,2024-05-18,LOT-62714,316L,8.56
+MAT-00378,Scrap Metal,13048.8,Nordic Minerals AB  ,2024-10-03,LOT-22272,430,18.07
+MAT-00379,Iron Ore,17806.7,Atlantic Raw Materials,2024-01-03,LOT-47074,420,18.41
+MAT-00380,Alloy - Manganese,4779.6,Midwest Alloys Corp.  ,2024-08-18,LOT-28274,4140,20.1
+MAT-00381,Iron Ore,79095.0,Summit Mining Co.,2024-07-07,LOT-59359,430,16.82
+MAT-00382,Iron Ore,34362.1,Great Lakes Scrap Co.  ,2024-11-17,LOT-35190,430,12.53
+MAT-00383,Scrap Metal,86532.9,Nordic Minerals AB,2024-04-02,LOT-55507,4140,3.77
+MAT-00384,Alloy - Manganese,15056.2,Great Lakes Scrap Co.,2024-06-13,LOT-83510,A36,1.35
+MAT-00385,Coke,86923.6,Summit Mining Co.,2024-07-15,LOT-68356,17-4PH,21.27
+MAT-00386,Alloy - Molybdenum,9460.5,Rio Ferro Ltd.,2024-01-22,LOT-89198,1018,9.93
+MAT-00387,Scrap Metal,80594.8,Midwest Alloys Corp.,2024-08-14,LOT-46729,1018,11.44
+MAT-00388,Limestone,49966.6,Global Metals Inc.,2024-04-06,LOT-29089,304L,2.45
+MAT-00389,Limestone,76414.7,Pacific Steel Supply  ,2024-03-12,LOT-64630,A36,0.57
+MAT-00390,Ferrosilicon,23336.8,Rio Ferro Ltd.,2024-07-03,LOT-49169,410,21.78
+MAT-00391,Limestone,46689.3,Atlantic Raw Materials,2024-10-17,LOT-31572,2205,22.01
+MAT-00392,Iron Ore,55801.7,Summit Mining Co.,2024-02-10,LOT-83295,420,8.4
+MAT-00393,Limestone,34128.6,Rio Ferro Ltd.,2024-12-22,LOT-35565,316L,
+MAT-00394,Alloy - Molybdenum,92590.0,Global Metals Inc.,2024-05-03,LOT-16085,420,10.67
+MAT-00395,Limestone,91822.5,Summit Mining Co.,11/19/2024,LOT-89365,2205,9.02
+MAT-00396,Scrap Metal,24737.9,Midwest Alloys Corp.,2024-10-18,LOT-57218,410,20.16
+MAT-00397,Alloy - Molybdenum,56611.4,Nordic Minerals AB,2024-02-05,LOT-27477,430,24.01
+MAT-00398,Scrap Metal,61635.3,Summit Mining Co.,2024-09-30,LOT-58548,N/A,5.21
+MAT-00399,Scrap Metal,47014.0,Global Metals Inc.,2024-11-23,LOT-83434,17-4PH,17.64
+MAT-00400,Limestone,63439.6,Rio Ferro Ltd.,2024-08-23,LOT-84151,N/A,17.7
+MAT-00401,Limestone,12042.5,Atlantic Raw Materials,2024-10-05,LOT-30993,Industrial,22.46
+MAT-00402,Alloy - Nickel,45872.8,Pacific Steel Supply,2024-10-15,LOT-20063,Industrial,17.83
+MAT-00403,Aluminum Wire,94553.2,Rio Ferro Ltd.,2024-05-13,LOT-73977,420,17.43
+MAT-00404,Iron Ore,12636.3,Summit Mining Co.,2024-10-27,LOT-70483,4140,14.16
+MAT-00405,Alloy - Manganese,51379.8,Atlantic Raw Materials,2024-11-26,LOT-87919,304L,11.95
+MAT-00406,Alloy - Nickel,11108.8,Nordic Minerals AB,2024-07-04,LOT-25672,N/A,12.98
+MAT-00407,Alloy - Chromium,79788.4,Nordic Minerals AB,2024-12-17,LOT-40006,304L,1.04
+MAT-00408,Aluminum Wire,53445.7,Summit Mining Co.,2024-11-28,LOT-81444,304L,16.25
+MAT-00409,Alloy - Manganese,81176.1,Great Lakes Scrap Co.,2024-05-26,LOT-21088,420,24.54
+MAT-00410,Limestone,91456.6,Summit Mining Co.,2024-10-01,LOT-87247,304L,1.97
+MAT-00411,Ferrosilicon,91824.7,Global Metals Inc.,2024-03-19,LOT-10906,A36,7.17
+MAT-00412,Ferrosilicon,78497.5,Great Lakes Scrap Co.,2024-09-30,LOT-55002,430,19.17
+MAT-00413,Scrap Metal,69388.3,Nordic Minerals AB,2024-11-20,LOT-12012,1018,12.05
+MAT-00414,Alloy - Nickel,92776.0,Midwest Alloys Corp.,2024-10-13,LOT-85807,N/A,9.23
+MAT-00415,Alloy - Manganese,29301.6,Global Metals Inc.,2024-12-06,LOT-48167,17-4PH,1.57
+MAT-00416,Alloy - Manganese,47355.9,Midwest Alloys Corp.,2024-01-16,LOT-97525,Industrial,23.45
+MAT-00417,Aluminum Wire,85582.2,Rio Ferro Ltd.,2024-09-11,LOT-78422,1018,
+MAT-00418,Alloy - Chromium,28189.7,Midwest Alloys Corp.,2024-10-10,LOT-95386,1018,
+MAT-00419,Coke,38659.7,Atlantic Raw Materials,2024-10-06,LOT-11100,A36,14.06
+MAT-00420,Scrap Metal,62728.3,Summit Mining Co.,2024-03-15,LOT-65464,420,20.88
+MAT-00421,Iron Ore,95290.0,Atlantic Raw Materials,2024-08-23,LOT-98109,410,16.38
+MAT-00422,Alloy - Molybdenum,41493.9,Atlantic Raw Materials,2024-07-06,LOT-58520,430,4.85
+MAT-00423,Iron Ore,54729.6,Midwest Alloys Corp.  ,2024-05-26,LOT-83286,410,21.9
+MAT-00424,Coke,86394.1,Pacific Steel Supply,2024-05-18,LOT-94189,17-4PH,24.15
+MAT-00425,Limestone,12441.8,Great Lakes Scrap Co.,2024-01-16,LOT-46644,Industrial,5.38
+MAT-00426,Alloy - Chromium,65605.3,Pacific Steel Supply,2024-05-23,LOT-31886,N/A,5.45
+MAT-00427,Alloy - Nickel,21701.0,Summit Mining Co.,2024-03-07,LOT-74312,4140,
+MAT-00428,Coke,54718.1,Pacific Steel Supply,2024-08-10,LOT-45282,410,21.85
+MAT-00429,Limestone,19118.7,Summit Mining Co.,2024-03-05,LOT-55747,420,20.63
+MAT-00430,Ferrosilicon,49994.1,Rio Ferro Ltd.,2024-07-19,LOT-24445,17-4PH,9.89
+MAT-00431,Aluminum Wire,81826.4,Pacific Steel Supply,2024-09-23,LOT-15150,410,9.13
+MAT-00432,Iron Ore,63941.7,Midwest Alloys Corp.,2024-03-07,LOT-73236,1018,11.45
+MAT-00433,Scrap Metal,20130.8,Great Lakes Scrap Co.  ,2024-10-13,LOT-16116,4140,4.52
+MAT-00434,Alloy - Manganese,18852.6,Pacific Steel Supply,2024-06-30,LOT-95630,1018,
+MAT-00435,Limestone,58096.3,Great Lakes Scrap Co.,2024-12-12,LOT-76239,410,11.75
+MAT-00436,Iron Ore,8124.1,Summit Mining Co.,2024-12-16,LOT-63345,4140,7.33
+MAT-00437,Alloy - Chromium,68746.6,Great Lakes Scrap Co.  ,2024-03-13,LOT-55383,304L,6.16
+MAT-00438,Scrap Metal,16990.0,Great Lakes Scrap Co.,2024-01-03,LOT-55375,1018,17.36
+MAT-00439,Coke,29212.9,Global Metals Inc.,2024-06-06,LOT-97896,A36,23.37
+MAT-00440,Ferrosilicon,68337.5,Midwest Alloys Corp.,2024-10-11,LOT-80574,Industrial,18.43
+MAT-00441,Ferrosilicon,98746.1,Pacific Steel Supply,2024-05-03,LOT-41791,420,3.13
+MAT-00442,Iron Ore,7532.5,Rio Ferro Ltd.,2024-05-26,LOT-26555,4140,24.02
+MAT-00443,Alloy - Nickel,28216.5,Atlantic Raw Materials,2024-01-18,LOT-74657,1018,
+MAT-00444,Scrap Metal,95601.9,Midwest Alloys Corp.,2024-12-16,LOT-56233,420,16.67
+MAT-00445,Alloy - Chromium,1690.8,Atlantic Raw Materials,2024-10-16,LOT-29629,1018,
+MAT-00446,Limestone,15034.2,Midwest Alloys Corp.,2024-06-07,LOT-92497,A36,13.97
+MAT-00447,Limestone,51757.5,Rio Ferro Ltd.,2024-03-30,LOT-21305,316L,21.94
+MAT-00448,Aluminum Wire,32089.6,Nordic Minerals AB,2024-12-21,LOT-69953,316L,6.83
+MAT-00449,Iron Ore,42954.4,Rio Ferro Ltd.,2024-08-01,LOT-59543,420,4.39
+MAT-00450,Iron Ore,48792.4,Summit Mining Co.,2024-02-14,LOT-17705,4140,3.11
+MAT-00451,Alloy - Manganese,45088.5,Great Lakes Scrap Co.,2024-10-23,LOT-17708,1018,15.1
+MAT-00452,Limestone,32554.3,Nordic Minerals AB,2024-10-29,LOT-22598,420,8.17
+MAT-00453,Ferrosilicon,52714.9,Nordic Minerals AB,2024-09-25,LOT-22446,4140,15.75
+MAT-00454,Alloy - Manganese,20856.3,Great Lakes Scrap Co.,2024-04-02,LOT-74957,1018,3.32
+MAT-00455,Scrap Metal,86925.0,Global Metals Inc.,2024-11-03,LOT-79368,430,
+MAT-00456,Aluminum Wire,17292.9,Rio Ferro Ltd.,2024-11-05,LOT-33889,430,7.89
+MAT-00457,Limestone,83575.3,Atlantic Raw Materials,2024-05-28,LOT-45316,17-4PH,14.31
+MAT-00458,Scrap Metal,96145.9,Summit Mining Co.,2024-04-07,LOT-66021,316L,4.13
+MAT-00459,Alloy - Nickel,60075.9,Summit Mining Co.,2024-06-11,LOT-52978,2205,11.72
+MAT-00460,Alloy - Nickel,6314.6,Great Lakes Scrap Co.,2024-01-31,LOT-19458,17-4PH,24.42
+MAT-00461,Scrap Metal,39129.2,Global Metals Inc.,2024-10-18,LOT-86865,430,22.84
+MAT-00462,Aluminum Wire,63127.9,Summit Mining Co.,2024-06-24,LOT-96417,A36,5.32
+MAT-00463,Aluminum Wire,10415.1,Summit Mining Co.,2024-05-29,LOT-43579,430,15.47
+MAT-00464,Alloy - Nickel,57577.7,Nordic Minerals AB,2024-02-13,LOT-17844,17-4PH,6.15
+MAT-00465,Limestone,54967.2,Atlantic Raw Materials  ,2024-05-27,LOT-12135,4140,13.13
+MAT-00466,Ferrosilicon,82967.1,Rio Ferro Ltd.,2024-02-05,LOT-19889,410,1.99
+MAT-00467,Limestone,90414.0,Pacific Steel Supply,2024-10-03,LOT-52889,A36,12.51
+MAT-00468,Iron Ore,51894.0,Great Lakes Scrap Co.,2024-07-20,LOT-84178,430,3.25
+MAT-00469,Aluminum Wire,70675.1,Atlantic Raw Materials,2024-08-21,LOT-31286,Industrial,4.83
+MAT-00470,Iron Ore,46404.0,Global Metals Inc.,2024-04-21,LOT-47920,17-4PH,12.76
+MAT-00471,Alloy - Chromium,10567.5,Rio Ferro Ltd.  ,2024-11-04,LOT-10436,Industrial,21.67
+MAT-00472,Iron Ore,54092.8,Pacific Steel Supply  ,2024-09-18,LOT-51594,316L,3.27
+MAT-00473,Alloy - Nickel,32370.9,Rio Ferro Ltd.  ,2024-06-02,LOT-30330,2205,11.54
+MAT-00474,Iron Ore,68028.2,Pacific Steel Supply,2024-11-17,LOT-36164,4140,23.58
+MAT-00475,Limestone,17728.2,Summit Mining Co.,2024-05-01,LOT-95216,316L,14.25
+MAT-00476,Alloy - Nickel,34223.7,Pacific Steel Supply,2024-01-31,LOT-41168,N/A,19.01
+MAT-00477,Limestone,91675.9,Rio Ferro Ltd.,2024-08-11,LOT-95069,A36,17.66
+MAT-00478,Scrap Metal,26021.7,Summit Mining Co.,2024-10-18,LOT-66985,430,12.38
+MAT-00479,Alloy - Molybdenum,9939.0,Global Metals Inc.,2024-04-19,LOT-63889,420,21.94
+MAT-00480,Alloy - Molybdenum,20469.1,Summit Mining Co.,2024-02-05,LOT-34935,410,13.2
+MAT-00481,Alloy - Nickel,80493.1,Summit Mining Co.,2024-07-28,LOT-25971,410,13.1
+MAT-00482,Ferrosilicon,69681.9,Global Metals Inc.,2024-11-25,LOT-81814,A36,24.94
+MAT-00483,Ferrosilicon,12405.6,Great Lakes Scrap Co.,2024-12-23,LOT-59594,410,9.74
+MAT-00484,Scrap Metal,55098.5,Rio Ferro Ltd.,2024-08-12,LOT-24943,Industrial,24.24
+MAT-00485,Ferrosilicon,93185.2,Summit Mining Co.,2024-09-16,LOT-37573,420,13.39
+MAT-00486,Alloy - Molybdenum,81824.2,Nordic Minerals AB,2024-09-10,LOT-83135,316L,
+MAT-00487,Iron Ore,43522.3,Nordic Minerals AB  ,2024-03-07,LOT-13091,430,5.52
+MAT-00488,Alloy - Manganese,58396.9,Rio Ferro Ltd.,2024-06-06,LOT-92650,316L,16.62
+MAT-00489,Iron Ore,24574.6,Rio Ferro Ltd.,03/17/2024,LOT-75692,420,17.71
+MAT-00490,Alloy - Nickel,16221.5,Global Metals Inc.,2024-11-29,LOT-55203,430,7.27
+MAT-00491,Iron Ore,21601.8,Rio Ferro Ltd.,2024-06-26,LOT-59902,N/A,3.07
+MAT-00492,Alloy - Nickel,52606.9,Summit Mining Co.,2024-04-26,LOT-89820,430,4.49
+MAT-00493,Alloy - Nickel,5116.0,Great Lakes Scrap Co.  ,2024-01-08,LOT-67406,Industrial,11.47
+MAT-00494,Alloy - Manganese,63682.0,Great Lakes Scrap Co.,2024-04-07,LOT-41720,420,9.39
+MAT-00495,Alloy - Chromium,24795.0,Pacific Steel Supply,2024-01-02,LOT-54905,304L,2.23
+MAT-00496,Limestone,58576.7,Global Metals Inc.,2024-07-17,LOT-28119,410,6.86
+MAT-00497,Alloy - Chromium,94121.6,Rio Ferro Ltd.,2024-07-30,LOT-60031,410,12.98
+MAT-00498,Aluminum Wire,19602.5,Great Lakes Scrap Co.,2024-07-21,LOT-13914,2205,19.21
+MAT-00499,Alloy - Chromium,9745.4,Global Metals Inc.,2024-04-18,LOT-30296,420,12.22
